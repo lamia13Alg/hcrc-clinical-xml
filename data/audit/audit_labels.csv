@@ -1,0 +1,51 @@
+row,id,style,faithful,how_checked
+1,d71037ea-9732-2a09-8948-91e12c044979,A,1,hand-checked by first author (round 2)
+2,eed50a92-98c5-5173-066f-d3fcc23c7b37,A,1,"automatic passes only, not read by a human"
+3,d03fa130-7dc0-1463-61b6-2224a9f84d38,C,1,hand-checked by first author (round 2)
+4,27cca774-3306-e72e-c010-edc5fe37235b,A,1,"automatic passes only, not read by a human"
+5,7b06ee52-df9a-8487-0be6-dff27cc7d519,C,0,hand-checked by first author (round 1)
+6,79011278-a2db-978a-47b4-047a9890cf93,C,0,hand-checked by first author (round 1)
+7,d4c52864-d707-20b4-f5d6-f6fe83c0f90c,A,1,"automatic passes only, not read by a human"
+8,01ce818c-8f9f-924a-1db7-9925dbb3dfe3,C,1,"automatic passes only, not read by a human"
+9,a71f9d8c-e1c4-c4fd-5ee5-5f81377c4c26,A,1,"automatic passes only, not read by a human"
+10,161a011f-815c-6571-6932-6014a4f61352,C,0,hand-checked by first author (round 1)
+11,30f7dabc-cf65-1d28-0148-fcb1f0ae108b,A,0,hand-checked by first author (round 2)
+12,d5ccc11b-8f52-be82-1d8f-86b67bc393dc,C,1,"automatic passes only, not read by a human"
+13,d957d599-49e2-d9d3-1ccf-0489815b88f7,A,1,"automatic passes only, not read by a human"
+14,9bdd8be4-325f-9b16-8958-2cffb00a0919,C,0,hand-checked by first author (round 1)
+15,f9dd6522-9d7a-93cd-c9c9-4fe118627441,A,0,hand-checked by first author (round 1)
+16,5b74100e-eb50-3689-8e9e-5612a08dcea0,C,1,"automatic passes only, not read by a human"
+17,55133401-cd51-32bc-3046-82cb0a11d3da,C,0,hand-checked by first author (round 1)
+18,b71316ef-fc30-4605-9616-ef033ead4f32,A,1,"automatic passes only, not read by a human"
+19,b9ad3cfb-93b7-3715-5c18-1eb17f5f04e7,A,1,"automatic passes only, not read by a human"
+20,900239ad-d6a3-22f0-94f5-0557cddb4b3f,A,0,hand-checked by first author (round 2)
+21,fdd3d5e1-4161-1586-2ab6-b7a411d22da5,C,0,hand-checked by first author (round 1)
+22,1675291c-6b14-fd25-cfca-792d52b2ac4a,C,0,hand-checked by first author (round 2)
+23,ac25c3c2-ef45-4a62-5177-8124712ed270,A,1,"automatic passes only, not read by a human"
+24,99d263f7-e9f2-0b93-6943-0ed96a90d7bc,A,1,hand-checked by first author (round 2)
+25,6948b05e-02a5-e978-fa1d-04f5a273f4b7,C,1,hand-checked by first author (round 2)
+26,6275db11-d13f-3576-ca29-c3f6247ac2dc,A,1,"automatic passes only, not read by a human"
+27,11ea9e54-1cf1-655e-1207-2de06969874a,A,1,hand-checked by first author (round 2)
+28,0b9ae72a-4873-5d31-9d6c-d103cb4a42d0,A,0,hand-checked by first author (round 2)
+29,003b30a0-7fd2-f42c-df37-e66409b40bd1,A,1,"automatic passes only, not read by a human"
+30,e74367bd-7385-97dc-2c7f-251b4cd9fe29,A,1,hand-checked by first author (round 2)
+31,19aaec98-0e39-87a2-7141-0b3885e88f7a,A,0,hand-checked by first author (round 2)
+32,bc7a57a5-723b-b967-349f-e125f6fe9684,C,1,hand-checked by first author (round 1)
+33,ae44d54d-cbea-a17d-f345-ee7e0f5bb553,C,0,hand-checked by first author (round 1)
+34,a63936e9-4b45-da8f-b78b-dbaa7fc0722f,C,0,hand-checked by first author (round 1)
+35,91f05dd0-f3ab-08da-5bfd-f4fdf9dfe6a4,A,1,"automatic passes only, not read by a human"
+36,56f9aa9c-814a-a5fa-defa-c4f5540dc0a8,C,0,hand-checked by first author (round 1)
+37,b2a1c196-6e48-4a85-7d1c-381a90d2b8a4,C,1,hand-checked by first author (round 2)
+38,bdd48699-3e59-b78e-1e7f-1ea3f25170c7,A,1,"automatic passes only, not read by a human"
+39,f32a088b-988b-d7d5-008b-89ea4ed1fc48,A,1,hand-checked by first author (round 2)
+40,e4f66655-ed25-d87a-19ef-ce5102db92e2,C,0,hand-checked by first author (round 2)
+41,6415b890-b12c-2fe4-cdc6-454d62f49f80,C,1,hand-checked by first author (round 2)
+42,a5a0ef16-d2a9-dcff-fb56-0a2ad859e2a9,A,1,"automatic passes only, not read by a human"
+43,541c815b-f845-f154-e834-5305410bdf96,A,0,hand-checked by first author (round 2)
+44,eef78f9c-d4e7-ecde-5a51-aa8b4618edd9,A,1,"automatic passes only, not read by a human"
+45,3f225c94-627e-868c-66cb-11323d3df9d6,C,1,"automatic passes only, not read by a human"
+46,2c588417-7537-a68c-7c2d-e1a45847fcc9,C,1,hand-checked by first author (round 2)
+47,2d487497-28fb-9da5-6b45-e43b7afa8cb4,C,0,hand-checked by first author (round 1)
+48,12f92e98-365e-f968-38c9-6aac4fe5ae46,A,0,hand-checked by first author (round 2)
+49,6c30a7ac-3f17-007c-7d05-24be58ba81bf,A,1,"automatic passes only, not read by a human"
+50,c87e7cb3-e5d0-5606-2c67-8a72f3e42f3f,A,1,"automatic passes only, not read by a human"

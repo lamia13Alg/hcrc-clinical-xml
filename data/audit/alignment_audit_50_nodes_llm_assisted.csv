@@ -1,0 +1,51 @@
+n,pid,style,node_tag,node_attrs,parent_attrs,category,explanation
+1,13927fe1-f295-7769-a105-3657c85f6bda,C,route,"{""value"": ""od""}","{""code"": ""proparacaine""}",E,route 'od' (right eye) instead of ophthalmic
+2,7b7389cb-00f6-4022-6b66-c233c3375d64,C,route,"{""value"": ""oral""}","{""code"": ""etonogestrel""}",E,route invented (note silent); truth implant
+3,e8d4132c-0864-ced1-e132-0ac96362442b,C,reaction,"{""value"": ""wheal""}","{""code"": ""mold""}",E,reaction of another allergen attached to mold
+4,a7d8d5ec-8b0e-003c-99fd-38a30aa16f2a,C,medication,"{""code"": ""alprazolam""}","{""code"": ""medications""}",N,trap written only 's/p'
+5,efee922f-7539-5cd6-e434-e4bcdf25d66b,C,frequency,"{""value"": ""QD""}","{""code"": ""pravastatin""}",E,frequency invented (note silent); truth BID
+6,a63936e9-4b45-da8f-b78b-dbaa7fc0722f,C,severity,"{""value"": ""mild""}","{""code"": ""mold""}",E,"severity invented from placeholder 'reaction, severity'"
+7,b1ceaebb-dd15-4317-6b34-0281e59005ce,A,reaction,"{""value"": ""respiratory distress, skin rash""}","{""code"": ""mold""}",N,note narrative gives a reaction that the allergy list says is not documented
+8,b8be3742-f69d-0d39-8a84-0f2799e0b145,C,severity,"{""value"": ""mild""}","{""code"": ""lisinopril""}",N,note invents reactions for all allergens
+9,3f9967ef-3af8-1778-181a-bc7401338a5e,C,route,"{""value"": ""oral""}","{""code"": ""tropicamide""}",E,route invented (note silent); truth ophthalmic
+10,90d97aa1-2d42-c3b9-55ec-ab667bee5354,C,medication,"{""code"": ""esomeprazole""}","{""code"": ""medications""}",E,drug stated as discontinued extracted as current
+11,e4dffd18-650e-d1a9-f0bb-df102547605e,C,frequency,"{""value"": ""PRN""}","{""code"": ""simethicone""}",D,property of an invented entry (note had '<drug>' placeholders)
+12,fd118bfc-e3a2-7ef5-ceac-8f4f9086c329,C,severity,"{""value"": ""mild""}","{""code"": ""venom""}",E,severity invented (note: not documented)
+13,fd118bfc-e3a2-7ef5-ceac-8f4f9086c329,C,reaction,"{""value"": ""wheezing""}","{""code"": ""venom""}",E,reaction of mold attached to bee venom
+14,8b67ddab-a71b-fbd7-90fd-68ad0a34db06,C,medication,"{""code"": ""sulfamethoxazole""}","{""code"": ""medications""}",N,trap written only 's/p'
+15,93a4ee80-d2b8-bcd8-9bce-7033afe2df53,C,severity,"{""value"": ""mild""}","{""code"": ""venom""}",E,severity invented (note: not documented)
+16,ef2719e1-018f-c534-adf9-252a87c60c0c,C,route,"{""value"": ""oral""}","{""code"": ""b12""}",E,route invented (note silent); truth injection
+17,ebb5a8b0-f73e-9407-b689-1e7f931fbf50,C,frequency,"{""value"": ""PRN""}","{""code"": ""albuterol""}",N,note gives both BID and prn
+18,e4dffd18-650e-d1a9-f0bb-df102547605e,C,route,"{""value"": ""oral""}","{""code"": ""lansoprazole""}",D,property of an invented entry
+19,bd351084-4ab1-e2b4-6c0f-148c38cd0b19,A,allergy,"{""code"": ""unknown""}","{""code"": ""allergies""}",N,note narrative mentions an 'unknown allergen'
+20,d9e261ae-4435-9c50-78d9-1a8ad8f4f62c,C,frequency,"{""value"": ""QD""}","{""code"": ""isosorbide""}",D,property of a trap written only 's/p'
+21,715724a5-2018-a4ef-8f62-42ec13f9c91d,C,route,"{""value"": ""oral""}","{""code"": ""tropicamide""}",E,route invented (note silent); truth ophthalmic
+22,bff9d9d5-ee3d-d852-9c67-36d8361a4a4a,C,dose,"{""value"": ""25"", ""unit"": ""mg""}","{""code"": ""atorvastatin""}",D,property of a family-member trap extracted as current
+23,12f92e98-365e-f968-38c9-6aac4fe5ae46,A,frequency,"{""value"": ""BID""}","{""code"": ""clopidogrel""}",E,wrong frequency; note says TID
+24,9d361982-b058-0cea-4715-a66fa5d38e99,C,dose,"{""value"": ""5"", ""unit"": ""mg""}","{""code"": ""amlodipine""}",N,"note gives amlodipine 2.5 mg PRN and, in the plan, 5 mg QD"
+25,7f4359db-60d1-4bcc-7307-866ea59943fb,C,medication,"{""code"": ""tiotropium""}","{""code"": ""medications""}",E,drug marked '(stopped)' extracted as current
+26,bedafc44-6234-6ae9-f4f4-e066b9603e60,C,route,"{""value"": ""oral""}","{""code"": ""amlodipine""}",D,property of a family-member trap
+27,6fbddf55-7096-b883-7cd3-260f27953080,C,dose,"{""value"": ""10"", ""unit"": ""mg""}","{""code"": ""hydrocortisone""}",E,unit mg instead of mg/ml
+28,905d3fd1-e330-71c9-a0d4-b658b40fa831,C,frequency,"{""value"": ""QD""}","{""code"": ""ramipril""}",N,trap written only 's/p'
+29,10fd7415-d729-ef2e-83c1-55af80c62ec8,C,route,"{""value"": ""oral""}","{""code"": ""olanzapine""}",N,trap written only 's/p'
+30,5c8956ba-3359-155e-a6f4-0e1d5bc43a77,C,frequency,"{""value"": ""QID""}","{""code"": ""nitroglycerin""}",N,note says qid; truth TID
+31,1675291c-6b14-fd25-cfca-792d52b2ac4a,C,dose,"{""value"": ""5"", ""unit"": ""mg""}","{""code"": ""topiramate""}",D,property of a family-member trap
+32,6dfcf4c2-32d6-f3ec-f3aa-cc953407deb1,C,route,"{""value"": ""oral""}","{""code"": ""phenytoin""}",D,property of a discontinued trap
+33,080b069b-5108-46b6-ecef-6aacd3b9ef3f,C,route,"{""value"": ""oral""}","{""code"": ""amoxicillin""}",D,property of a family-member trap
+34,b45a3b41-3cb0-c47e-348f-a28c6f19555c,C,reaction,"{""value"": ""cutaneous hypersensitivity""}","{""code"": ""penicillin""}",N,"note gives the reaction to all allergens, then denies it"
+35,d3cd07ef-f611-6cd6-b8e3-bdd4d4b2a40a,A,reaction,"{""value"": ""anaphylaxis""}","{""code"": ""unknown""}",N,note narrative mentions an 'unknown allergen'
+36,161a011f-815c-6571-6932-6014a4f61352,C,frequency,"{""value"": ""PRN""}","{""code"": ""albuterol""}",D,property of a family-member trap
+37,18d3382d-0dc2-5435-e1b3-68a36f1029fa,C,frequency,"{""value"": ""QD""}","{""code"": ""alendronate""}",D,property of a family-member trap
+38,b41565d2-2155-bd97-c503-8c50c5f0e5c8,C,frequency,"{""value"": ""QHS""}","{""code"": ""trazodone""}",D,property of a discontinued trap
+39,8b67ddab-a71b-fbd7-90fd-68ad0a34db06,C,medication,"{""code"": ""cyanocobalamin""}","{""code"": ""medications""}",N,trap written only 's/p'
+40,060aa7a8-9653-5ae4-1b0a-29e4d7c175bd,C,frequency,"{""value"": ""QD""}","{""code"": ""aspirin""}",N,"note lists allergens (aspirin, lisinopril, soy) as current medications"
+41,82312251-db0a-9697-d152-8f86a1274d79,C,frequency,"{""value"": ""QD""}","{""code"": ""folic""}",N,note lists a discontinued drug as current
+42,e528ce89-53e1-c71b-94be-18ff346a5666,C,reaction,"{""value"": ""not documented""}","{""code"": ""mold""}",A,'not documented' kept as a reaction value (normalisation)
+43,9bdd8be4-325f-9b16-8958-2cffb00a0919,C,reaction,"{""value"": ""dyspnea""}","{""code"": ""dust house mite""}",E,reaction of animal dander attached to house dust mite
+44,03ff81fa-daf3-8d32-99ca-25b465391feb,C,frequency,"{""value"": ""QD""}","{""code"": ""simvastatin""}",N,note says qd; truth PRN
+45,db0b5a3f-bf9e-96c3-d028-72278adfe267,C,route,"{""value"": ""oral""}","{""code"": ""tropicamide""}",E,route invented (note silent); truth ophthalmic
+46,96b128de-9686-58d4-d031-33de4c6d51bf,C,frequency,"{""value"": ""QID""}","{""code"": ""acetaminophen""}",N,note says qid; truth TID
+47,b41565d2-2155-bd97-c503-8c50c5f0e5c8,C,frequency,"{""value"": ""QD""}","{""code"": ""fexofenadine""}",D,property of a discontinued trap
+48,2d50c1da-048e-fcd4-d569-1c2867225cd8,C,medication,"{""code"": ""haloperidol""}","{""code"": ""medications""}",N,trap written only 's/p'
+49,7f4359db-60d1-4bcc-7307-866ea59943fb,C,frequency,"{""value"": ""QD""}","{""code"": ""lisinopril""}",E,frequency invented (note silent); truth BID
+50,161a011f-815c-6571-6932-6014a4f61352,C,route,"{""value"": ""oral""}","{""code"": ""b12""}",E,route invented (note silent); truth injection

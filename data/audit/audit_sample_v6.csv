@@ -1,0 +1,1218 @@
+id,style,note,current_medications,allergies,traps,note_matches_truth (1/0),comment
+d71037ea-9732-2a09-8948-91e12c044979,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 45
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 10, 2023
+- **Attending Physician:** Dr. Jane Smith
+
+## Hospital Course
+John Doe was admitted to the hospital on October 1, 2023, for a routine appendectomy. Post-surgery, he developed mild postoperative pain, which was managed with acetaminophen 325 mg, taken orally, as needed (PRN). He also received meperidine hydrochloride 50 mg, taken orally, twice daily (BID) for pain management. No complications were noted during his hospital stay.
+
+## Medications at Discharge
+- **Acetaminophen 325 mg**
+  - **Route:** Oral
+  - **Frequency:** PRN
+- **Meperidine hydrochloride 50 mg**
+  - **Route:** Oral
+  - **Frequency:** BID
+- **Etonogestrel 68 mg**
+  - **Route:** Implant
+  - **Frequency:** PRN
+
+## Allergies
+- **No known allergies**
+
+## Patient History
+John Doe is a 45-year-old male with no significant past medical history. He is a non-smoker and drinks alcohol socially. He works as an accountant and leads a sedentary lifestyle. He has no history of chronic illnesses and is up-to-date with vaccinations. John has no known drug allergies and has not experienced any adverse reactions to medications in the past.
+
+## Discharge Instructions
+- Continue taking acetaminophen 325 mg, orally, as needed for pain.
+- Continue taking meperidine hydrochloride 50 mg, orally, twice daily for pain management.
+- The etonogestrel 68 mg implant should be checked for proper placement and function as needed.
+- Follow up with your primary care physician within one week.
+- Monitor for any signs of infection or unusual pain and report immediately if they occur.
+- Return to the hospital if you experience any severe side effects or complications.
+
+## Follow-Up
+- Primary Care Physician: Dr. Jane Smith, October 17, 2023
+- Gynecologist: Dr. Emily Johnson, October 24, 2023
+
+John Doe is expected to make a full recovery and return to his normal activities within a few weeks. He has been provided with detailed instructions on medication management and follow-up care.",acetaminophen 325 mg PRN oral; meperidine hydrochloride 50 mg BID oral; etonogestrel 68 mg PRN implant,none,none,,
+eed50a92-98c5-5173-066f-d3fcc23c7b37,A,"**Hospital Discharge Summary**
+
+**Patient Information:**
+- Name: John Doe
+- Age: 45
+- Gender: Male
+- Date of Admission: October 1, 2023
+- Date of Discharge: October 10, 2023
+
+**Chief Complaint:**
+John Doe was admitted for a mild allergic reaction and was treated with appropriate medications.
+
+**History of Present Illness:**
+John Doe presented to the emergency department with a mild allergic reaction characterized by a wheal on his forearm after consuming shellfish. He reported no other symptoms and had no known history of severe allergies. He was treated with antihistamines and discharged in stable condition.
+
+**Past Medical History:**
+- Mild hypertension
+- No history of asthma or other chronic illnesses
+
+**Medications:**
+- Astemizole 10 mg, route oral, frequency TID
+- Acetaminophen 325 mg, route oral, frequency QD
+
+**Allergies:**
+- Lisinopril: Reaction not documented, severity not documented
+- Shellfish: Reaction wheal, severity mild
+
+**Hospital Course:**
+John Doe was admitted for observation due to a mild allergic reaction. He was administered an antihistamine (not specified in the provided medications) and monitored for any signs of anaphylaxis. His condition improved, and he was discharged with instructions to avoid shellfish and to continue his current medications.
+
+**Discharge Instructions:**
+- Continue taking Astemizole 10 mg orally three times a day (TID).
+- Continue taking Acetaminophen 325 mg orally once a day (QD).
+- Avoid shellfish to prevent allergic reactions.
+- Monitor for any signs of allergic reactions and seek medical attention if symptoms worsen.
+- Follow up with your primary care physician in one week.
+
+**Signature:**
+Dr. Jane Smith, MD
+October 10, 2023
+
+**Note:** No other medications were administered during this hospital stay. The patient was discharged in stable condition with no complications.",astemizole 10 mg TID oral; acetaminophen 325 mg QD oral,lisinopril; shellfish (wheal),none,,
+d03fa130-7dc0-1463-61b6-2224a9f84d38,C,"Pt, 65yr male, C/O chest pain, s/p clopidogrel 75mg prn, simvastatin 20mg tid, ezetimibe 500mg, pioglitazone 10mg, ticagrelor 10mg family member, no known allergies. Discontinued ezetimibe, pioglitazone. No other meds. 
+
+Hx: HTN, DM, CAD. On clopidogrel 75mg prn, simvastatin 20mg tid, ticagrelor 10mg family member. Discontinued ezetimibe 500mg, pioglitazone 10mg. No known allergies. 
+
+Pt complains of chest pain, s/p clopidogrel 75mg prn, simvastatin 20mg tid, ticagrelor 10mg family member. Discontinued ezetimibe 500mg, pioglitazone 10mg. No known allergies. 
+
+Hx: HTN, DM, CAD. On clopidogrel 75mg prn, simvastatin 20mg tid, ticagrelor 10mg family member. Discontinued ezetimibe 500mg, pioglitazone 10mg. No known allergies. 
+
+Pt complains of chest pain, s/p clopidogrel 75mg prn, simvastatin 20mg tid, ticagrelor 10mg family member. Discontinued ezetimibe 500mg, pioglitazone 10mg. No known allergies. 
+
+Hx: HTN, DM, CAD. On clopidogrel 75mg prn, simvastatin 20mg tid, ticagrelor 10mg family member. Discontinued ezetimibe 500mg, pioglitazone 10mg. No known allergies. 
+
+Pt complains of chest pain, s/p clopidogrel 75mg prn, simvastatin 20mg tid, ticagrelor 10mg family member. Discontinued ezetimibe 500mg, pioglitazone 10mg. No known allergies. 
+
+Hx: HTN, DM, CAD. On clopidogrel 75mg prn, simvastatin 20mg tid, ticagrelor 10mg family member. Discontinued ezetimibe 500mg, pioglitazone 10mg. No known allergies. 
+
+Pt complains of chest pain, s/p clopidogrel 75mg prn, simvastatin 20mg tid, ticagrelor 10mg family member. Discontinued ezetimibe 500mg, pioglitazone 10mg. No known allergies. 
+
+Hx: HTN, DM, CAD. On clopidogrel 75mg prn, simvastatin 20mg tid, ticagrelor 10mg family member. Discontinued ezetimibe 500mg, pioglitazone 10mg. No known allergies. 
+
+Pt complains of chest pain, s/p clopidogrel 75mg prn, simvastatin 20mg tid, ticagrelor 10mg family member. Discontinued ezetimibe 500mg, pioglitazone 10mg. No known allergies. 
+
+Hx: HTN, DM, CAD.",clopidogrel 75 mg PRN oral; simvastatin 20 mg TID oral,none,ezetimibe 500 mg (stopped); pioglitazone 10 mg (stopped); ticagrelor 10 mg (family),,
+27cca774-3306-e72e-c010-edc5fe37235b,A,"**Hospital Discharge Summary**
+
+**Patient Information:**
+- Name: John Doe
+- Age: 45
+- Gender: Male
+- Date of Admission: October 1, 2023
+- Date of Discharge: October 5, 2023
+
+**Chief Complaint:**
+John Doe was admitted to the hospital with a moderate allergic reaction to wheat, presenting with diarrhea. He was treated and discharged in stable condition.
+
+**History of Present Illness:**
+John Doe presented to the emergency department with symptoms of diarrhea, abdominal cramping, and mild nausea after consuming a meal containing wheat. He reported no other symptoms and had no prior history of similar reactions.
+
+**Past Medical History:**
+- No significant past medical history
+- No surgeries
+- No chronic illnesses
+
+**Medications:**
+- Loratadine 5 mg, route oral, frequency PRN
+
+**Allergies:**
+- Wheat, reaction: diarrhea, severity: moderate
+
+**Hospital Course:**
+John Doe was treated with loratadine 5 mg orally as needed for his allergic reaction. He responded well to the medication, with symptoms resolving within 24 hours. He was advised to avoid wheat and other potential allergens in the future.
+
+**Discharge Instructions:**
+- Continue taking loratadine 5 mg orally as needed for any allergic reactions.
+- Avoid consuming wheat and other known allergens.
+- Follow up with your primary care physician within one week.
+- Return to the hospital if symptoms recur or worsen.
+
+**Signature:**
+Dr. Jane Smith, MD
+October 5, 2023
+
+**Summary:**
+John Doe, a 45-year-old male, was admitted with a moderate allergic reaction to wheat, presenting with diarrhea. He was treated with loratadine 5 mg orally as needed and discharged in stable condition. He was advised to avoid wheat and other allergens and to follow up with his primary care physician. No other medications or allergies were noted.",loratadine 5 mg PRN oral,wheat (diarrhea),none,,
+7b06ee52-df9a-8487-0be6-dff27cc7d519,C,"Pt is a 45yr male, 180cm, 90kg, non-smoker, no hx of DM, HTN, or DM. C/O severe pain in lower back, started 2 wks ago. Rx: meperidine 50mg qid, methadone 10mg prn, oxycodone 10mg qid, tramadol 50mg qd. Discontinued: valproate 10mg, glyburide 50mg. Family member on escitalopram 20mg. No known allergies. No recent travel or sick contacts. No recent surgeries. No history of drug abuse. No known drug allergies. No recent changes in diet or medications. No history of alcohol or substance abuse. No family history of cancer or genetic disorders. No recent weight loss or gain. No history of seizures or psychiatric illness. No recent changes in bowel habits or urinary symptoms. No history of recent trauma or injury. No history of recent infections or fevers. No history of recent blood transfusions or organ transplants. No history of recent dental procedures or oral infections. No history of recent eye or ear infections. No history of recent skin infections or rashes. No history of recent respiratory infections or symptoms. No history of recent gastrointestinal infections or symptoms. No history of recent urinary tract infections or symptoms. No history of recent sexually transmitted infections or symptoms. No history of recent pregnancy or childbirth. No history of recent vaccinations or immunizations. No history of recent blood pressure or heart rate measurements. No history of recent blood glucose or cholesterol measurements. No history of recent body temperature measurements. No history of recent respiratory rate measurements. No history of recent oxygen saturation measurements. No history of recent urine or stool tests. No history of recent imaging studies or procedures. No history of recent biopsies or tissue samples. No history of recent blood or tissue cultures. No history of recent allergy testing or skin testing. No history of recent endoscopy or colonoscopy. No history of recent endometrial biopsy or hysteroscopy. No history of recent mammography or breast ultrasound. No history of recent Pap smear or HPV testing. No history of recent prostate-specific antigen (PSA) testing. No history of recent prostate biopsy or transurethral resection of the prostate (TURP). No history of recent bone density testing or osteoporosis screening. No history of recent eye exams or vision testing. No history of recent hearing tests or audiometry. No history of recent balance or vestibular testing. No history of recent neurological testing or electromyography (EMG). No history of recent psychiatric testing or psychological evaluation. No history of recent substance abuse testing or toxicology screening. No history of recent pregnancy testing or prenatal care. No history of recent newborn screening or genetic testing. No history of recent immunizations or vaccinations. No history of recent blood transfusions or organ transplants. No history of recent dental procedures or oral infections. No history of recent eye or ear infections. No history of recent skin infections or rashes. No history of recent respiratory infections or symptoms. No history of recent gastrointestinal infections or symptoms. No history of recent urinary tract infections or symptoms. No history of recent sexually transmitted infections or symptoms. No history of recent pregnancy or childbirth. No history of recent vaccinations or immunizations. No history of recent blood pressure or heart rate measurements. No history of recent blood glucose or cholesterol measurements. No history of recent body temperature measurements.",meperidine hydrochloride 50 mg TID oral; methadone hydrochloride 10 mg PRN oral; abuse-deterrent 12 hr oxycodone hydrochloride 10 mg TID oral; tramadol hydrochloride 50 mg QD oral,none,valproate 10 mg (stopped); glyburide 50 mg (stopped); escitalopram 20 mg (family),,
+79011278-a2db-978a-47b4-047a9890cf93,C,"Pt: 45yr male, 5'10"", 180lbs, non-sm, no hx, c/o SOB, wheeze, prn albuterol 5mg/ml inhaler BID, s/p cefuroxime 20mg, s/p allopurinol 5mg, fam loratadine 100mg, no known allergies, no other meds, no unexpected drugs
+
+Hx: 2yr history of SOB, wheeze, no prior hospitalizations, no known allergies, no unexpected drugs
+
+Medications: albuterol 5mg/ml inhaled BID, s/p cefuroxime 20mg, s/p allopurinol 5mg, fam loratadine 100mg
+
+Pt presents with SOB, wheeze, prn albuterol 5mg/ml inhaler BID, s/p cefuroxime 20mg, s/p allopurinol 5mg, fam loratadine 100mg, no known allergies, no unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected drugs. No other meds. No unexpected drugs. No known allergies. No unexpected",albuterol 5 mg/ml BID inhaled,none,cefuroxime 20 mg (stopped); allopurinol 5 mg (stopped); loratadine 100 mg (family),,
+d4c52864-d707-20b4-f5d6-f6fe83c0f90c,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 65
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 10, 2023
+- **Attending Physician:** Dr. Jane Smith
+
+## Hospital Course
+John Doe was admitted to the hospital on October 1, 2023, for a routine follow-up for his chronic stable angina. He has a history of hypertension, hyperlipidemia, and a previous myocardial infarction (MI) occurring 5 years ago. During his stay, he was stable and required no additional interventions beyond routine monitoring and medication management.
+
+## Medications
+- **Simvastatin 10 mg**
+  - **Route:** Oral
+  - **Frequency:** PRN (as needed)
+- **Clopidogrel 75 mg**
+  - **Route:** Oral
+  - **Frequency:** PRN (as needed)
+- **Lisinopril 10 mg**
+  - **Route:** Oral
+  - **Frequency:** PRN (as needed)
+
+## Allergies
+- **No known allergies**
+
+## Patient History
+John Doe is a 65-year-old male with a medical history significant for hypertension, hyperlipidemia, and a myocardial infarction 5 years ago. He is currently on simvastatin 10 mg, clopidogrel 75 mg, and lisinopril 10 mg, taken orally as needed. He has no known allergies. He is a non-smoker and maintains a healthy diet and exercise regimen. He lives with his wife and has two adult children.
+
+## Discharge Plan
+John Doe is stable and ready for discharge. He will continue his current medications as prescribed. He is advised to follow up with his primary care physician within one week and to monitor for any signs of chest pain, shortness of breath, or other symptoms related to his cardiac condition. He is also encouraged to maintain his healthy lifestyle and to adhere to his medication regimen.
+
+## Follow-Up
+- **Primary Care Physician:** Dr. Jane Smith
+- **Date of Follow-Up:** October 17, 2023
+
+John Doe is discharged in stable condition with no complications during his hospital stay. He is provided with a detailed medication schedule and instructions for follow-up care.",simvastatin 10 mg PRN oral; clopidogrel 75 mg PRN oral; lisinopril 10 mg PRN oral,none,none,,
+01ce818c-8f9f-924a-1db7-9925dbb3dfe3,C,"Pt: 45 yr old male, no known allergies, discontinued alendronate 25 mg, discontinued naloxone 50 mg. Family member takes furosemide 20 mg. C/O: mild chest pain, shortness of breath. Hx: hypertension, hyperlipidemia, GERD. Meds: penicillin v potassium 250 mg PO TID. Exam: BP 140/90, HR 80, RR 18, Temp 98.6°F. Chest x-ray: no acute findings. EKG: normal sinus rhythm. Labs: normal CBC, lipid panel within normal limits. Rx: continue penicillin v potassium 250 mg PO TID. Adv: follow-up in 1 week. Prn: call if chest pain worsens or new symptoms develop.",penicillin v potassium 250 mg TID oral,none,alendronate 25 mg (stopped); naloxone 50 mg (stopped); furosemide 20 mg (family),,
+a71f9d8c-e1c4-c4fd-5ee5-5f81377c4c26,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 45
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 5, 2023
+
+## Chief Complaint
+John Doe was admitted to the hospital for a mild case of acute bronchitis. He presented with a persistent cough, mild fever, and general malaise.
+
+## Hospital Course
+John Doe was treated with supportive care, including hydration and rest. He was prescribed acetaminophen 325 mg, to be taken orally as needed (PRN) for fever and pain management. No other medications were administered during his stay.
+
+## Discharge Medications
+- **Acetaminophen 325 mg**
+  - **Route:** Oral
+  - **Frequency:** PRN
+
+## Allergies
+- **No known allergies**
+
+## Patient History
+John Doe is a 45-year-old male with no significant past medical history. He works as a school teacher and lives with his wife and two children. He is a non-smoker and drinks alcohol socially. John has no history of chronic illnesses and is up-to-date with vaccinations. He has no known drug allergies and has not taken any medications other than acetaminophen during his hospital stay.
+
+## Discharge Instructions
+- Continue taking acetaminophen 325 mg orally as needed for fever or pain.
+- Drink plenty of fluids and get adequate rest.
+- Monitor for any signs of worsening symptoms, such as increased fever, difficulty breathing, or chest pain, and seek medical attention if these occur.
+- Follow up with his primary care physician within one week of discharge.
+
+## Follow-Up
+- Primary Care Physician: Dr. Jane Smith, MD, October 12, 2023
+
+John Doe is expected to make a full recovery with proper rest and medication management. He is advised to avoid exposure to respiratory irritants and to practice good hand hygiene to prevent future infections.",acetaminophen 325 mg PRN oral,none,none,,
+161a011f-815c-6571-6932-6014a4f61352,C,"Pt: 32F, G3P2, 28yrs, no hx, c/o fatigue, weight loss, prn vit b12 5mg/ml, levonorgestrel 0.000833mg/hr, albuterol 50mg (fam), no known allergies, s/p oseltamivir 20mg, s/p torsemide 50mg, vit b12 5mg/ml, levonorgestrel 0.000833mg/hr, albuterol 50mg (fam), vit b12 5mg/ml, levonorgestrel 0.000833mg/hr, albuterol 50mg (fam), vit b12 5mg/ml, levonorgestrel 0.000833mg/hr, albuterol 50mg (fam), vit b12 5mg/ml, levonorgestrel 0.000833mg/hr, albuterol 50mg (fam), vit b12 5mg/ml, levonorgestrel 0.000833mg/hr, albuterol 50mg (fam), vit b12 5mg/ml, levonorgestrel 0.000833mg/hr, albuterol 50mg (fam), vit b12 5mg/ml, levonorgestrel 0.000833mg/hr, albuterol 50mg (fam), vit b12 5mg/ml, levonorgestrel 0.000833mg/hr, albuterol 50mg (fam), vit b12 5mg/ml, levonorgestrel 0.000833mg/hr, albuterol 50mg (fam), vit b12 5mg/ml, levonorgestrel 0.000833mg/hr, albuterol 50mg (fam), vit b12 5mg/ml, levonorgestrel 0.000833mg/hr, albuterol 50mg (fam), vit b12 5mg/ml, levonorgestrel 0.000833mg/hr, albuterol 50mg (fam), vit b12 5mg/ml, levonorgestrel 0.000833mg/hr, albuterol 50mg (fam), vit b12 5mg/ml, levonorgestrel 0.000833mg/hr, albuterol 50mg (fam), vit b12 5mg/ml, levonorgestrel 0.000833mg/hr, albuterol 50mg (fam), vit b12 5mg/ml, levonorgestrel 0.000833mg/hr, albuterol 50mg (fam), vit b12 5mg/ml, levonorgestrel 0.000833mg/hr, albuterol 50mg (fam), vit b12 5mg/ml, levonorgestrel 0.000833mg/hr, albuterol 50mg (fam), vit b12 5mg/ml, levonorgestrel 0.000833mg/hr, albuterol 50mg (fam), vit b12 5mg/ml, levonorgestrel 0.000833mg/hr, albuterol 50mg (fam), vit b12 5mg/ml, levonorgestrel 0.000833mg/hr, albuterol 50mg (fam), vit b12 5mg/ml, levonorgest",vitamin b12 5 mg/ml PRN injection; levonorgestrel 0.000833 mg/hr BID intrauterine,none,oseltamivir 20 mg (stopped); torsemide 50 mg (stopped); albuterol 50 mg (family),,
+30f7dabc-cf65-1d28-0148-fcb1f0ae108b,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 68
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 10, 2023
+- **Chief Complaint:** Routine follow-up for chronic hypertension and mild cognitive impairment
+
+## Medical History
+John Doe, a 68-year-old male, was admitted for a routine follow-up of his chronic hypertension and mild cognitive impairment. He has a history of hypertension, mild cognitive impairment, and has been on medication for the past 5 years. He has no history of diabetes, heart disease, or other chronic illnesses. He is a non-smoker and drinks alcohol occasionally.
+
+## Medications at Discharge
+- **Naproxen Sodium 220 mg**
+  - **Route:** Oral
+  - **Frequency:** PRN (as needed)
+  - **Indication:** Pain management
+
+- **Memantine Hydrochloride 2 mg/ml**
+  - **Route:** Oral
+  - **Frequency:** BID (twice daily)
+  - **Indication:** Mild cognitive impairment
+
+- **Lisinopril 10 mg**
+  - **Route:** Oral
+  - **Frequency:** BID (twice daily)
+  - **Indication:** Hypertension
+
+- **Amlodipine 2.5 mg**
+  - **Route:** Oral
+  - **Frequency:** TID (three times daily)
+  - **Indication:** Hypertension
+
+- **Tropicamide 5 mg/ml**
+  - **Route:** Ophthalmic
+  - **Frequency:** BID (twice daily)
+  - **Indication:** Pre-operative dilation of the pupil
+
+## Allergies
+- **No known allergies**
+
+## Discharge Instructions
+John Doe is to continue his current medications as prescribed. He should monitor his blood pressure regularly and report any significant changes to his primary care physician. He is advised to maintain a healthy diet, engage in regular physical activity, and avoid smoking and excessive alcohol consumption. He should also continue taking tropicamide 5 mg/ml ophthalmic solution BID as needed for pre-operative dilation of the pupil. Follow-up appointments with his primary care physician and neurologist are scheduled for one month and three months, respectively. He is to return to the hospital if he experiences any severe side effects or adverse reactions to his medications.",naproxen sodium 220 mg PRN oral; memantine hydrochloride 2 mg/ml BID oral; lisinopril 10 mg BID oral; amlodipine 2.5 mg TID oral; tropicamide 5 mg/ml BID ophthalmic,none,none,,
+d5ccc11b-8f52-be82-1d8f-86b67bc393dc,C,"Pt is a 55-year-old male, c/o fatigue, nausea, and mild abdominal pain. Hx of stage III colon cancer, treated with cisplatin 50 mg QD, paclitaxel 100 mg QD, and vitamin B12 5 mg/ml TID. Discontinued prednisolone 20 mg and ibuprofen 10 mg. Family member takes metoprolol 50 mg. No known allergies. Onset of symptoms 2 days ago, worsening. No recent travel or sick contacts. No history of alcohol or tobacco use. Vital signs stable. Physical exam unremarkable except mild epigastric tenderness. Labs pending. Plan to continue current oncology regimen and monitor symptoms. Consider GI consult if symptoms persist. Follow-up in 1 week or sooner if symptoms worsen.",vitamin b12 5 mg/ml TID injection; cisplatin 50 mg QD injection; paclitaxel 100 mg QD injection,none,prednisolone 20 mg (stopped); ibuprofen 10 mg (stopped); metoprolol 50 mg (family),,
+d957d599-49e2-d9d3-1ccf-0489815b88f7,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 45
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 10, 2023
+- **Attending Physician:** Dr. Jane Smith
+
+## Hospital Course
+John Doe was admitted to the hospital on October 1, 2023, for a routine follow-up of his epilepsy management. He has been on carbamazepine 20 mg/ml, taken orally twice daily (BID) for the past 6 months. During his stay, he reported no significant side effects or complications related to his medication. His vital signs remained stable, and he showed no signs of infection or other acute issues. He was discharged on October 10, 2023, in stable condition.
+
+## Medications
+- **Carbamazepine 20 mg/ml**
+  - **Dose:** 20 mg/ml
+  - **Route:** Oral
+  - **Frequency:** BID (twice daily)
+
+## Allergies
+- **No known allergies**
+
+## Patient History
+John Doe, a 45-year-old male, has a history of epilepsy diagnosed at age 30. He has been on carbamazepine 20 mg/ml for the past 6 months to manage his condition. He has no history of other chronic illnesses and leads a relatively healthy lifestyle. He does not smoke, drinks alcohol occasionally, and exercises regularly. His family history is unremarkable for any genetic disorders or chronic diseases.
+
+## Discharge Instructions
+- Continue taking carbamazepine 20 mg/ml, orally, twice daily.
+- Monitor for any signs of adverse reactions, such as dizziness, drowsiness, or skin rash.
+- Schedule a follow-up appointment with his neurologist in 1 month.
+- Maintain a healthy lifestyle, including regular exercise and a balanced diet.
+- Report any new symptoms or concerns to his healthcare provider immediately.
+
+## Signature
+- **Dr. Jane Smith**
+- **Date:** October 10, 2023
+
+This discharge summary provides a comprehensive overview of John Doe's hospital stay, current medication regimen, and discharge instructions. He is advised to continue his medication as prescribed and to monitor for any potential side effects. Follow-up care with his neurologist is essential for ongoing management of his epilepsy.",carbamazepine 20 mg/ml BID oral,none,none,,
+9bdd8be4-325f-9b16-8958-2cffb00a0919,C,"Pt is a 45yr male, pt presents with history of mold, house dust mite, animal dander, grass pollen, tree pollen, lisinopril, sulfamethoxazole/trimethoprim, aspirin, penicillin v, cow's milk, shellfish, tree nut allergies. Pt discontinued clindamycin 10 mg, montelukast 10 mg. Family member takes levofloxacin 20 mg. Pt on loratadine 5 mg BID, doxycycline hyclate 100 mg QD. No other meds. Pt reports dyspnea w/ animal dander, mild wheal r/t cow's milk, shellfish, tree nut. No other reactions documented. No other allergies. No other meds. No other history. No other Hx. No other c/o. No other s/p. No other PO. No other qd. No other bid. No other tid. No other prn. No other doses. No other drug. No other allergen. No other reaction. No other severity. No other Hx. No other c/o. No other s/p. No other PO. No other qd. No other bid. No other tid. No other prn. No other doses. No other drug. No other allergen. No other reaction. No other severity. No other Hx. No other c/o. No other s/p. No other PO. No other qd. No other bid. No other tid. No other prn. No other doses. No other drug. No other allergen. No other reaction. No other severity. No other Hx. No other c/o. No other s/p. No other PO. No other qd. No other bid. No other tid. No other prn. No other doses. No other drug. No other allergen. No other reaction. No other severity. No other Hx. No other c/o. No other s/p. No other PO. No other qd. No other bid. No other tid. No other prn. No other doses. No other drug. No other allergen. No other reaction. No other severity. No other Hx. No other c/o. No other s/p. No other PO. No other qd. No other bid. No other tid. No other prn. No other doses. No other drug. No other allergen. No other reaction. No other severity. No other Hx. No other c/o. No other s/p. No other PO. No other qd. No other bid. No other tid. No other prn. No other doses. No other drug. No other allergen. No other reaction. No other severity. No other Hx. No other c/o. No other s/p. No other PO. No other qd. No other bid. No other tid. No other prn. No other doses. No other drug. No other allergen. No other reaction. No other severity. No other Hx. No other c/o. No other s/p. No other PO. No other qd. No other bid. No other tid. No other prn. No other doses. No other drug. No other allergen. No other reaction. No other severity. No other Hx. No other c/o. No other s/p. No other PO.",loratadine 5 mg BID oral; doxycycline hyclate 100 mg QD other,mold; house dust mite; animal dander (dyspnea); grass pollen; tree pollen; lisinopril (acute kidney injury due to nephrotoxicity); sulfamethoxazole / trimethoprim (eruption of skin); aspirin; penicillin v; cow's milk (wheal); shellfish (wheal); tree nut (wheal),clindamycin 10 mg (stopped); montelukast 10 mg (stopped); levofloxacin 20 mg (family),,
+f9dd6522-9d7a-93cd-c9c9-4fe118627441,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 32
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 5, 2023
+
+## Chief Complaint
+John Doe was admitted for a routine follow-up of an intrauterine device (IUD) insertion. He presented for a scheduled removal of the levonorgestrel IUD.
+
+## History of Present Illness
+John Doe, a 32-year-old male, was admitted for a routine follow-up of an IUD insertion performed 6 months ago. He reported no complications or side effects since the procedure. He is scheduled for the removal of the levonorgestrel IUD.
+
+## Past Medical History
+- No significant past medical history.
+- No history of surgeries.
+- No chronic illnesses.
+
+## Medications
+- **Levonorgestrel 0.000833 mg/hr, route intrauterine, frequency TID**
+
+## Allergies
+- No known allergies.
+
+## Physical Examination
+- Vital signs: Blood pressure 120/80 mmHg, Heart rate 72 bpm, Respiratory rate 16 breaths per minute, Temperature 98.6°F.
+- General: Well-appearing, well-nourished, well-hydrated male in no acute distress.
+- HEENT: PERRLA, EOMI, no oropharyngeal erythema.
+- Cardiovascular: Regular rate and rhythm, no murmurs, rubs, or gallops.
+- Respiratory: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+- Abdomen: Soft, non-tender, no masses or organomegaly.
+- Genitourinary: No costovertebral angle tenderness, no suprapubic tenderness.
+- Extremities: No cyanosis, edema, or clubbing.
+
+## Diagnostic Studies
+- Pelvic ultrasound: No abnormalities noted, IUD in place as expected.
+
+## Treatment and Plan
+- Removal of levonorgestrel IUD.
+- Post-procedure instructions: No heavy lifting for 24 hours, monitor for signs of infection or excessive bleeding.
+- Follow-up appointment scheduled in 1 week.
+
+## Discharge Instructions
+- Continue levonorgestrel 0.000833 mg/hr, route intrauterine, frequency TID as previously prescribed.
+- Monitor for any signs of infection, such as fever, chills, or unusual discharge.
+- Return to the hospital if experiencing severe pain, heavy bleeding, or any other concerning symptoms.
+
+## Signature
+- Dr. Jane Smith, MD
+- October 5, 2023
+
+This discharge summary provides a comprehensive overview of John Doe's hospital stay, including his current medication regimen and allergy status. He is to continue his levonorgestrel IUD as previously prescribed and follow up as instructed.",levonorgestrel 0.000833 mg/hr TID intrauterine,none,none,,
+5b74100e-eb50-3689-8e9e-5612a08dcea0,C,"Patient is a 45-year-old male, pt presents with chronic back pain, hx of hypertension, and hyperlipidemia. C/o recent increase in pain severity. S/p levothyroxine 500 mg, discontinued 3 months ago. S/p sulfamethoxazole 500 mg, discontinued 2 months ago. Family member on valproate 100 mg. Meds: naproxen sodium 220 mg PO BID, simvastatin 20 mg PO TID, ferrous sulfate 325 mg PO PRN, hydrochlorothiazide 25 mg PO BID, lisinopril 10 mg PO QD, amlodipine 2.5 mg PO BID, ibuprofen 200 mg PO QD. No known allergies. Recent increase in back pain, no new rashes, no shortness of breath, no GI symptoms. Physical exam: BP 140/90, HR 78, no edema. Labs: normal CBC, elevated LDL. Plan: Continue current meds, consider increasing ibuprofen to 400 mg QD if pain persists, follow-up in 1 week.",naproxen sodium 220 mg BID oral; simvastatin 20 mg TID oral; ferrous sulfate 325 mg PRN oral; hydrochlorothiazide 25 mg BID oral; lisinopril 10 mg QD oral; amlodipine 2.5 mg BID oral; ibuprofen 200 mg QD oral,none,levothyroxine 500 mg (stopped); sulfamethoxazole 500 mg (stopped); valproate 100 mg (family),,
+55133401-cd51-32bc-3046-82cb0a11d3da,C,"Pt: 45 yr old male, c/o fatigue, shortness of breath, and mild chest discomfort. Hx: HTN, DM, hyperlipidemia. S/P: recent MI. Meds: vitamin B12 5 mg/ml, simvastatin 10 mg, penicillin v potassium 500 mg, ramipril 5 mg (family member). No known allergies. Discontinued: sildenafil 500 mg, levothyroxine 50 mg. Family history: father with CAD, mother with DM.
+
+Pt presents with fatigue, SOB, and mild chest discomfort. Vitals: BP 150/90, HR 85, RR 18, Temp 98.6°F. Physical exam: mild bilateral lower extremity edema, no jugular venous distention, lungs clear to auscultation, heart sounds normal without murmurs. Labs: HbA1c 7.2%, LDL 120 mg/dL, HDL 40 mg/dL, Triglycerides 200 mg/dL, Creatinine 1.1 mg/dL, eGFR 60 mL/min/1.73m². EKG shows no acute changes.
+
+Plan: Continue simvastatin 10 mg TID, penicillin v potassium 500 mg QD, vitamin B12 5 mg/ml PRN, and ramipril 5 mg. Advise patient to monitor symptoms and report any worsening. Schedule follow-up in 1 week. Educate patient on lifestyle modifications for hypertension and diabetes management. No new medications prescribed.",vitamin b12 5 mg/ml PRN injection; simvastatin 10 mg TID oral; penicillin v potassium 500 mg QD oral,none,sildenafil 500 mg (stopped); levothyroxine 50 mg (stopped); ramipril 5 mg (family),,
+b71316ef-fc30-4605-9616-ef033ead4f32,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 65
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 10, 2023
+- **Attending Physician:** Dr. Jane Smith
+
+## Medical History
+John Doe, a 65-year-old male, was admitted to the hospital on October 1, 2023, for a routine follow-up of his chronic stable angina. He has a history of hypertension, hyperlipidemia, and type 2 diabetes mellitus. His medications include leucovorin, clopidogrel, simvastatin, and acetaminophen. He has no known allergies.
+
+## Hospital Course
+John was admitted for a comprehensive evaluation of his cardiovascular status and to optimize his medication regimen. He underwent a series of diagnostic tests, including an ECG, echocardiogram, and lipid profile. His medications were reviewed and adjusted as necessary.
+
+## Medications at Discharge
+- **Leucovorin 100 mg**
+  - **Route:** Injection
+  - **Frequency:** BID (twice daily)
+- **Clopidogrel 75 mg**
+  - **Route:** Oral
+  - **Frequency:** BID (twice daily)
+- **Simvastatin 20 mg**
+  - **Route:** Oral
+  - **Frequency:** PRN (as needed)
+- **Acetaminophen 325 mg**
+  - **Route:** Oral
+  - **Frequency:** QD (once daily)
+
+## Allergies
+- **No known allergies**
+
+## Discharge Instructions
+John Doe is to continue his current medication regimen as prescribed. He is advised to monitor his blood pressure and blood glucose levels regularly. He should follow a heart-healthy diet, engage in regular physical activity, and avoid smoking. A follow-up appointment with his primary care physician is scheduled for October 20, 2023. He is also referred to a cardiologist for further evaluation and management of his angina.
+
+## Summary
+John Doe was admitted for a routine follow-up of his chronic stable angina. His medications were reviewed and adjusted as necessary. He is to continue his current medication regimen and follow a heart-healthy lifestyle. A follow-up appointment with his primary care physician and a cardiologist is scheduled. No unexpected medications or allergies were noted during his hospital stay.",leucovorin 100 mg BID injection; clopidogrel 75 mg BID oral; simvastatin 20 mg PRN oral; acetaminophen 325 mg QD oral,none,none,,
+b9ad3cfb-93b7-3715-5c18-1eb17f5f04e7,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 65
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 7, 2023
+- **Chief Complaint:** Routine follow-up for hypertension and hyperlipidemia management
+
+## Medical History
+John Doe, a 65-year-old male, was admitted for routine follow-up of hypertension and hyperlipidemia. He has a history of hypertension and hyperlipidemia, managed with simvastatin, hydrochlorothiazide, and lisinopril. He has no known allergies and no history of adverse reactions to medications.
+
+## Hospital Course
+John Doe was admitted for a routine follow-up visit. His vital signs were stable, and there were no acute issues during his stay. He reported adherence to his medication regimen and no new symptoms. His blood pressure and lipid profile were within target ranges.
+
+## Medications
+- **Simvastatin 10 mg**
+  - **Route:** Oral
+  - **Frequency:** Twice daily (BID)
+- **Hydrochlorothiazide 25 mg**
+  - **Route:** Oral
+  - **Frequency:** Twice daily (BID)
+- **Lisinopril 10 mg**
+  - **Route:** Oral
+  - **Frequency:** Twice daily (BID)
+
+## Discharge Plan
+John Doe is to continue his current medication regimen. He is advised to monitor his blood pressure and lipid levels at home and follow up with his primary care physician in one month. He is also encouraged to maintain a healthy diet, regular exercise, and avoid alcohol and smoking.
+
+## Follow-Up
+- **Primary Care Physician:** Dr. Jane Smith, MD
+- **Date of Follow-Up:** October 14, 2023
+
+## Discharge Instructions
+- Continue taking simvastatin 10 mg, hydrochlorothiazide 25 mg, and lisinopril 10 mg as prescribed.
+- Monitor blood pressure and lipid levels at home.
+- Schedule a follow-up appointment with your primary care physician in one month.
+- Maintain a healthy lifestyle, including a balanced diet and regular exercise.
+- Avoid alcohol and smoking.
+
+## Allergies
+- **No known allergies**
+
+John Doe is discharged in stable condition with no complications. He is advised to adhere to his medication regimen and follow-up with his primary care physician as scheduled.",simvastatin 10 mg BID oral; hydrochlorothiazide 25 mg BID oral; lisinopril 10 mg BID oral,none,none,,
+900239ad-d6a3-22f0-94f5-0557cddb4b3f,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 45
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 5, 2023
+- **Attending Physician:** Dr. Jane Smith
+
+## Hospital Course
+John Doe was admitted to the hospital on October 1, 2023, for a mild case of community-acquired pneumonia. He was treated with a course of antibiotics and supportive care. His condition improved steadily, and he was discharged on October 5, 2023, with no complications.
+
+## Medications at Discharge
+- **Acetaminophen 325 mg**
+  - **Route:** Oral
+  - **Frequency:** PRN (as needed)
+  - **Indication:** Pain management and fever reduction
+
+- **Albuterol 5 mg/ml**
+  - **Route:** Inhaled
+  - **Frequency:** TID (three times a day)
+  - **Indication:** Management of asthma symptoms
+
+## Allergies
+- **No known allergies**
+
+## Patient History
+John Doe is a 45-year-old male with a history of mild asthma, which he manages with albuterol as needed. He has no significant past medical history other than asthma. He is a non-smoker and works as a school teacher. He lives with his wife and two children. John has no known drug allergies and has not experienced any adverse reactions to medications in the past.
+
+## Discharge Instructions
+- Continue taking acetaminophen 325 mg orally as needed for pain or fever.
+- Use albuterol 5 mg/ml inhaler three times a day for asthma symptoms.
+- Monitor for any signs of respiratory distress or worsening symptoms.
+- Follow up with his primary care physician within one week.
+- Return to the hospital if experiencing severe symptoms or if there is no improvement.
+
+## Follow-Up
+- Primary Care Physician: Dr. Jane Smith, October 12, 2023
+- Asthma Specialist: Dr. Robert Brown, October 15, 2023
+
+John Doe is advised to maintain good hydration, rest, and avoid exposure to respiratory irritants. He is to continue his regular asthma management plan and follow up with his healthcare providers as scheduled.",acetaminophen 325 mg PRN oral; albuterol 5 mg/ml TID inhaled,none,none,,
+fdd3d5e1-4161-1586-2ab6-b7a411d22da5,C,"Pt, 45yr male, C/O chest pain, s/p nitrofurantoin, s/p prasugrel, no known allergies, vit b12 5 mg/ml qd, fam member torsemide 500 mg qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd, vit b12 5 mg/ml qd",vitamin b12 5 mg/ml QD injection,none,nitrofurantoin 25 mg (stopped); prasugrel 500 mg (stopped); torsemide 500 mg (family),,
+1675291c-6b14-fd25-cfca-792d52b2ac4a,C,"Pt: 45yr male, non-smoker, no known allergies, no known drug allergies. Hx: Hypertension, hyperlipidemia. C/O: Chest pain, shortness of breath. S/P: Stable, no recent hospitalizations. Meds: Naproxen sodium 220mg PO PRN, Lisinopril 10mg PO PRN, Topiramate 5mg PO (family member). Discontinued: Fluvastatin 50mg, Isosorbide 10mg. Family history: Father with diabetes, mother with breast cancer. Social history: Drinks alcohol socially, denies illicit drug use. Review of systems: Negative except as noted in Hx. Physical exam: BP 140/90, HR 80, RR 16, Temp 98.6°F. Labs: Lipid panel within normal limits, HbA1c 5.8%. EKG: Normal sinus rhythm, no ST changes. Chest X-ray: Clear lung fields, no acute findings. Assessment: Stable angina, hypertension, hyperlipidemia. Plan: Continue current meds, consider adding a beta-blocker for angina, follow-up in 3 months. No new meds prescribed.",naproxen sodium 220 mg PRN oral; lisinopril 10 mg PRN oral,none,fluvastatin 50 mg (stopped); isosorbide 10 mg (stopped); topiramate 5 mg (family),,
+ac25c3c2-ef45-4a62-5177-8124712ed270,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 45
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 10, 2023
+- **Attending Physician:** Dr. Jane Smith
+
+## Hospital Course
+John Doe was admitted to the hospital on October 1, 2023, for a severe bacterial infection. He was diagnosed with a Streptococcus pneumoniae infection, which required intravenous antibiotics. After a 5-day course of intravenous antibiotics, his condition improved significantly. He was then transitioned to oral antibiotics and discharged on October 10, 2023.
+
+## Medications
+- **Penicillin V Potassium**
+  - **Dose:** 500 mg
+  - **Route:** Oral
+  - **Frequency:** Once daily (QD)
+
+## Allergies
+- **No known allergies**
+
+## Patient History
+John Doe, a 45-year-old male, presented with symptoms of high fever, chills, productive cough, and chest pain. He has a history of Type 2 diabetes, managed with diet and exercise. He has no history of smoking or alcohol abuse. He works as a school teacher and lives with his wife and two children. He has no significant past medical history other than his diabetes.
+
+## Discharge Instructions
+- Continue taking Penicillin V Potassium 500 mg orally once daily.
+- Monitor blood glucose levels regularly and follow a diabetic-friendly diet.
+- Complete the full course of antibiotics to prevent recurrence.
+- Schedule a follow-up appointment with your primary care physician in two weeks.
+- Return to the hospital if you experience any signs of infection, such as fever, chills, or increased cough.
+
+## Follow-Up
+- **Primary Care Physician:** Dr. Jane Smith
+- **Date:** October 24, 2023
+
+John Doe is expected to make a full recovery with proper medication adherence and follow-up care.",penicillin v potassium 500 mg QD oral,none,none,,
+99d263f7-e9f2-0b93-6943-0ed96a90d7bc,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 32
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 5, 2023
+- **Attending Physician:** Dr. Jane Smith
+
+## Hospital Course
+John Doe was admitted to the hospital on October 1, 2023, for a routine follow-up of a minor surgical procedure performed on his left knee. The surgery was uneventful, and he was discharged on October 3, 2023, with no complications. He was prescribed ibuprofen 200 mg, route oral, frequency QD (once daily) for pain management and levonorgestrel 0.000833 mg/hr, route intrauterine, frequency PRN (as needed) for contraception.
+
+## Current Medications
+- **Ibuprofen 200 mg**
+  - **Route:** Oral
+  - **Frequency:** QD (once daily)
+- **Levonorgestrel 0.000833 mg/hr**
+  - **Route:** Intrauterine
+  - **Frequency:** PRN (as needed)
+
+## Allergies
+- **None**
+
+## Patient History
+John Doe is a 32-year-old male with no significant past medical history. He works as a software engineer and leads a generally healthy lifestyle. He has no history of chronic illnesses, surgeries, or hospitalizations. John is a non-smoker and drinks alcohol socially. He has no known drug allergies and has not experienced any adverse reactions to medications in the past.
+
+## Discharge Instructions
+- Continue taking ibuprofen 200 mg orally once daily for pain management.
+- Insert levonorgestrel 0.000833 mg/hr intrauterine as needed for contraception.
+- Monitor for any signs of adverse reactions, although no known allergies are present.
+- Follow up with your primary care physician in one week for a routine check-up.
+- Return to the hospital if you experience severe pain, fever, or any other concerning symptoms.
+
+## Signature
+- **Dr. Jane Smith**
+- **Date:** October 5, 2023
+
+This discharge summary provides a comprehensive overview of John Doe's hospital stay, current medications, and discharge instructions. No known allergies were reported, and he is advised to continue his medications as prescribed and to monitor for any adverse reactions.",ibuprofen 200 mg QD oral; levonorgestrel 0.000833 mg/hr PRN intrauterine,none,none,,
+6948b05e-02a5-e978-fa1d-04f5a273f4b7,C,"Pt: 32F, T2DM, BMI 28, no known allergies, no current meds except etonogestrel 68mg TID implant, discontinued bupropion 50mg, discontinued ramipril 5mg, family member on valsartan 20mg. C/O recent weight gain, fatigue, and mild dyspnea. S/P well-controlled diabetes, hypertension. No recent surgeries or hospitalizations. No history of smoking, alcohol, or illicit drug use. Family history of cardiovascular disease. Medications: etonogestrel 68mg TID implant, valsartan 20mg family member. Physical exam: BP 130/85, HR 78, RR 16, Temp 98.6°F, no edema, lungs clear, heart sounds normal. Labs: HbA1c 6.8%, fasting glucose 110 mg/dL, lipid panel within normal limits. EKG normal sinus rhythm. No acute distress. Plan: Continue etonogestrel 68mg TID implant, monitor weight, blood pressure, and glucose levels. Advise lifestyle modifications for weight management. Follow-up in 3 months or sooner if symptoms worsen.",etonogestrel 68 mg TID implant,none,bupropion 50 mg (stopped); ramipril 5 mg (stopped); valsartan 20 mg (family),,
+6275db11-d13f-3576-ca29-c3f6247ac2dc,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 45
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 8, 2023
+- **Attending Physician:** Dr. Jane Smith
+
+## Hospital Course
+John Doe was admitted to the hospital on October 1, 2023, for a severe bacterial infection. He was diagnosed with a urinary tract infection (UTI) and was started on cephalexin 500 mg, taken orally once daily (QD). His condition improved significantly over the course of his hospital stay, and he was discharged on October 8, 2023, with no complications.
+
+## Medications
+- **Cephalexin 500 mg**
+  - **Route:** Oral
+  - **Frequency:** QD (once daily)
+
+## Allergies
+- **No known allergies**
+
+## Patient History
+John Doe is a 45-year-old male with a history of recurrent UTIs. He has no significant past medical history other than the current infection. He is a non-smoker and drinks alcohol socially. He works as an accountant and leads a sedentary lifestyle. He has no known drug allergies and is not currently taking any other medications.
+
+## Discharge Instructions
+- Continue taking cephalexin 500 mg orally once daily for a total of 7 days.
+- Drink plenty of fluids to help flush out the urinary system.
+- Monitor for any signs of infection, such as fever, chills, or worsening symptoms, and seek medical attention if they occur.
+- Follow up with your primary care physician in one week to ensure complete recovery.
+
+## Follow-Up
+- **Primary Care Physician:** Dr. Jane Smith
+- **Date of Follow-Up:** October 15, 2023
+
+John Doe is advised to return to the hospital if he experiences any adverse reactions to the medication or if his symptoms do not improve. He is encouraged to maintain good hygiene practices and stay hydrated to prevent future infections.",cephalexin 500 mg QD oral,none,none,,
+11ea9e54-1cf1-655e-1207-2de06969874a,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 32
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 5, 2023
+
+## Chief Complaint
+John Doe was admitted for a routine follow-up of an intrauterine device (IUD) insertion. He presented with no acute issues and was in stable condition.
+
+## History of Present Illness
+John Doe was admitted for a follow-up visit after the insertion of an intrauterine device (IUD) containing levonorgestrel 0.000729 mg/hr, which was placed three weeks prior. He reported no complications or side effects since the procedure.
+
+## Past Medical History
+- No significant past medical history.
+- No surgeries or hospitalizations prior to this admission.
+
+## Medications
+- **Levonorgestrel 0.000729 mg/hr**: Intrauterine device, TID (three times a day)
+
+## Allergies
+- No known allergies.
+
+## Physical Examination
+- Vital signs were stable: Blood pressure 120/80 mmHg, Heart rate 72 bpm, Respiratory rate 16 breaths per minute, Temperature 98.6°F.
+- General physical and neurological examinations were unremarkable.
+- Intrauterine device placement was confirmed to be in the correct position.
+
+## Diagnostic Tests
+- Pelvic ultrasound confirmed the presence and correct placement of the levonorgestrel IUD.
+- No other abnormalities were noted.
+
+## Treatment and Plan
+- John Doe was advised to continue monitoring for any signs of IUD expulsion or complications.
+- He was instructed to return for a follow-up visit in three months or sooner if he experiences any symptoms such as abnormal bleeding, severe pain, or signs of infection.
+
+## Discharge Instructions
+- Continue taking levonorgestrel 0.000729 mg/hr IUD as prescribed.
+- Monitor for any signs of IUD expulsion, infection, or other complications.
+- Return to the clinic for a follow-up visit in three months or sooner if symptoms occur.
+
+## Follow-Up
+- Follow-up appointment scheduled for October 15, 2023.
+
+## Signature
+- Dr. Jane Smith, MD
+- October 5, 2023
+
+This discharge summary provides a comprehensive overview of John Doe's hospital stay, current medication, and follow-up plan. No other medications or allergies were noted during this visit.",levonorgestrel 0.000729 mg/hr TID intrauterine,none,none,,
+0b9ae72a-4873-5d31-9d6c-d103cb4a42d0,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 45
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 5, 2023
+- **Attending Physician:** Dr. Jane Smith
+
+## Hospital Course
+John Doe was admitted to the hospital on October 1, 2023, for a mild case of acute bronchitis. He presented with a productive cough, mild fever, and shortness of breath. Initial treatment included supportive care, hydration, and rest. He was discharged on October 5, 2023, with no complications.
+
+## Medications
+- **Acetaminophen 325 mg**
+  - **Route:** Oral
+  - **Frequency:** TID (three times a day)
+
+## Allergies
+- **No known allergies**
+
+## Patient History
+John Doe is a 45-year-old male with no significant past medical history. He is a non-smoker and works as a software engineer. He has no history of chronic illnesses and leads an active lifestyle. John has no known drug allergies and has not been exposed to any known allergens. He has no family history of significant medical conditions.
+
+## Discharge Instructions
+- Continue taking Acetaminophen 325 mg orally three times a day as needed for fever or pain.
+- Monitor for any signs of respiratory distress, such as increased shortness of breath, persistent cough, or fever.
+- Follow up with his primary care physician within one week.
+- Return to the hospital if symptoms worsen or if he experiences any adverse reactions to the medication.
+
+## Follow-Up
+- Primary Care Physician: Dr. Jane Smith, October 12, 2023
+- No further follow-up required unless symptoms recur or worsen.
+
+## Signature
+- Dr. Jane Smith, October 5, 2023
+
+This discharge summary provides a clear and concise overview of John Doe's hospital stay, current medications, and follow-up instructions. No other medications or allergies were noted during his stay.",acetaminophen 325 mg TID oral,none,none,,
+003b30a0-7fd2-f42c-df37-e66409b40bd1,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 45
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 5, 2023
+- **Attending Physician:** Dr. Jane Smith
+
+## Hospital Course
+John Doe was admitted to the hospital on October 1, 2023, for a mild case of acute bronchitis. He presented with a productive cough, mild fever, and shortness of breath. Initial treatment included supportive care, hydration, and rest. He was discharged on October 5, 2023, with no complications.
+
+## Medications
+- **Acetaminophen 325 mg**
+  - **Route:** Oral
+  - **Frequency:** PRN (as needed)
+
+## Allergies
+- **No known allergies**
+
+## Patient History
+John Doe is a 45-year-old male with no significant past medical history. He is a non-smoker and works as a software engineer. He has no history of chronic illnesses and leads an active lifestyle. John has no known drug allergies and has not been exposed to any known allergens. He has no family history of significant medical conditions.
+
+## Discharge Instructions
+- Continue taking Acetaminophen 325 mg orally as needed for fever or pain.
+- Monitor for any signs of respiratory distress or worsening symptoms.
+- Follow up with his primary care physician within one week.
+- Return to the hospital if experiencing severe symptoms, such as high fever, difficulty breathing, or chest pain.
+
+## Follow-Up
+- Primary Care Physician: Dr. Jane Smith, October 12, 2023
+- No further follow-up required unless symptoms recur or worsen.
+
+## Signature
+- Dr. Jane Smith, October 5, 2023
+
+This discharge summary provides a clear and concise overview of John Doe's hospital stay, current medications, and follow-up instructions. No other medications or allergies were noted during his stay.",acetaminophen 325 mg PRN oral,none,none,,
+e74367bd-7385-97dc-2c7f-251b4cd9fe29,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 45
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 10, 2023
+- **Attending Physician:** Dr. Jane Smith
+
+## Hospital Course
+John Doe was admitted to the hospital on October 1, 2023, for a 3-day observation due to mild anemia and fatigue. Initial blood tests confirmed iron deficiency anemia. He was started on ferrous sulfate 325 mg, taken orally once daily (QD). During his stay, he reported no adverse reactions to the medication. His symptoms improved significantly, and he was discharged on October 10, 2023, with instructions to continue ferrous sulfate 325 mg QD.
+
+## Current Medications
+- **Ferrous sulfate 325 mg**
+  - **Route:** Oral
+  - **Frequency:** Once daily (QD)
+
+## Allergies
+- **None**
+
+## Patient History
+John Doe, a 45-year-old male, presented with complaints of fatigue and weakness over the past month. He has a history of working in construction, which involves heavy physical labor. He has no significant past medical history and does not take any other medications. He has no known allergies and does not consume alcohol or use recreational drugs. He is a non-smoker and maintains a balanced diet. His family history is unremarkable for any hereditary conditions.
+
+## Discharge Instructions
+- Continue taking ferrous sulfate 325 mg orally once daily.
+- Follow a diet rich in iron, including foods like red meat, beans, and leafy green vegetables.
+- Schedule a follow-up appointment with his primary care physician in 4 weeks to reassess his iron levels.
+- Return to the hospital if he experiences any adverse reactions, severe fatigue, or if his symptoms worsen.
+
+## Follow-Up
+- Primary Care Physician: Dr. Jane Smith
+- Appointment Date: October 24, 2023
+
+John Doe is advised to monitor his symptoms and adhere to the prescribed medication regimen. He is expected to make a full recovery with continued management of his iron levels.",ferrous sulfate 325 mg QD oral,none,none,,
+19aaec98-0e39-87a2-7141-0b3885e88f7a,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 45
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 5, 2023
+- **Attending Physician:** Dr. Jane Smith
+
+## Hospital Course
+John Doe was admitted to the hospital on October 1, 2023, with a diagnosis of acute bacterial sinusitis. He presented with symptoms of facial pain, nasal congestion, and purulent nasal discharge. A complete blood count (CBC) and sinus X-rays confirmed the diagnosis. He was started on a course of antibiotics and pain management.
+
+## Medications
+- **Amoxicillin 500 mg**
+  - **Route:** Oral
+  - **Frequency:** TID (three times a day)
+- **Ibuprofen 100 mg**
+  - **Route:** Oral
+  - **Frequency:** BID (twice a day)
+
+## Allergies
+- **None**
+
+## Patient History
+John Doe has a history of seasonal allergies but no other significant medical history. He is a non-smoker and drinks alcohol socially. He works as an accountant and leads a sedentary lifestyle. He has no known drug allergies and has not been hospitalized previously for any other condition.
+
+## Discharge Instructions
+- Continue taking Amoxicillin 500 mg orally three times a day for a total of 10 days.
+- Continue taking Ibuprofen 100 mg orally twice a day as needed for pain relief.
+- Complete the full course of antibiotics even if symptoms improve before finishing the medication.
+- Follow up with his primary care physician in one week or sooner if symptoms worsen or new symptoms develop.
+- Return to the hospital if he experiences any severe allergic reactions, such as difficulty breathing, swelling of the face or throat, or hives.
+
+## Follow-Up
+- Primary Care Physician: Dr. Jane Smith, October 12, 2023
+- ENT Specialist: Dr. Robert Brown, October 19, 2023
+
+John Doe is advised to maintain good hydration, rest, and avoid exposure to allergens. He is to monitor his symptoms and report any concerns to his primary care physician. He is discharged in stable condition with no complications.",amoxicillin 500 mg TID oral; ibuprofen 100 mg BID oral,none,none,,
+bc7a57a5-723b-b967-349f-e125f6fe9684,C,"Pt is a 65yr old male, hx of HTN, DM, and CHF. C/O SOB, dyspnea, and chest pain. S/P: stable on current meds. Allergies: aspirin (reaction: not documented, severity: not documented). Discontinued meds: fexofenadine 5mg, digoxin 500mg. Family member on galantamine 10mg. Meds: hydrocortisone 10mg/ml, chlorpheniramine maleate 4mg, clopidogrel 75mg, simvastatin 20mg, lisinopril 10mg, hydrochlorothiazide 25mg, amlodipine 2.5mg BID. PRN meds: hydrocortisone, chlorpheniramine, clopidogrel, lisinopril, amlodipine. No other meds or allergies. No new meds added. No changes to current regimen. Follow-up in 1 week. No new findings. No changes to current meds. No new allergies. No new meds. No changes to current regimen. No new findings. No changes to current meds. No new allergies. No new meds. No changes to current regimen. No new findings. No changes to current meds. No new allergies. No new meds. No changes to current regimen. No new findings. No changes to current meds. No new allergies. No new meds. No changes to current regimen. No new findings. No changes to current meds. No new allergies. No new meds. No changes to current regimen. No new findings. No changes to current meds. No new allergies. No new meds. No changes to current regimen. No new findings. No changes to current meds. No new allergies. No new meds. No changes to current regimen. No new findings. No changes to current meds. No new allergies. No new meds. No changes to current regimen. No new findings. No changes to current meds. No new allergies. No new meds. No changes to current regimen. No new findings. No changes to current meds. No new allergies. No new meds. No changes to current regimen. No new findings. No changes to current meds. No new allergies. No new meds. No changes to current regimen. No new findings. No changes to current meds. No new allergies. No new meds. No changes to current regimen. No new findings. No changes to current meds. No new allergies. No new meds. No changes to current regimen. No new findings. No changes to current meds. No new allergies. No new meds. No changes to current regimen. No new findings. No changes to current meds. No new allergies. No new meds. No changes to current regimen. No new findings. No changes to current meds. No new allergies. No new meds. No changes to current regimen. No new findings. No changes to current meds. No new allergies. No new meds. No changes to current regimen. No new findings. No changes to current meds. No new allergies. No new meds. No changes to current regimen. No new findings. No changes to current meds. No new allergies. No new meds. No changes to current regimen. No new findings. No changes to current meds. No new allergies. No new meds. No changes to current regimen. No new findings. No changes to current meds. No new allergies. No new meds. No changes to",hydrocortisone 10 mg/ml PRN topical; chlorpheniramine maleate 4 mg PRN oral; clopidogrel 75 mg PRN oral; simvastatin 20 mg BID oral; lisinopril 10 mg PRN oral; amlodipine 2.5 mg BID oral; hydrochlorothiazide 25 mg QD oral,aspirin,fexofenadine 5 mg (stopped); digoxin 500 mg (stopped); galantamine 10 mg (family),,
+ae44d54d-cbea-a17d-f345-ee7e0f5bb553,C,"Pt is a 32-year-old female, c/o mild dyspnea and fatigue. Hx of mild asthma, hypertension, and vitamin B12 deficiency. S/p levonorgestrel 0.000813 mg/hr, budesonide 0.25 mg/ml, amlodipine 2.5 mg, and vitamin B12 5 mg/ml. No known allergies. Discontinued nifedipine 100 mg and irbesartan 25 mg. Family member on ticagrelor 20 mg. No other meds. On BID budesonide, QD amlodipine, and TID vitamin B12. No recent changes in meds. No new symptoms. No recent travel or sick contacts. No history of smoking or alcohol use. No recent weight loss, fever, or night sweats. Physical exam unremarkable. Vitals stable. Lungs clear to auscultation. No edema. No rashes. No neurological deficits. Labs pending. Plan to follow up in 1 week. No new meds prescribed. No discharge meds. No follow-up tests ordered. No referrals made. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No patient education provided. No",levonorgestrel 0.000813 mg/hr QD intrauterine; budesonide 0.25 mg/ml BID inhaled; amlodipine 2.5 mg QD oral; vitamin b12 5 mg/ml TID injection,none,nifedipine 100 mg (stopped); irbesartan 25 mg (stopped); ticagrelor 20 mg (family),,
+a63936e9-4b45-da8f-b78b-dbaa7fc0722f,C,"Pt: 45yr male, pt, hx: mold allergy, aspirin allergy, s/p verapamil, s/p glimepiride, c/o mild pruritus, s/p chlorpheniramine maleate 2 mg/ml qd, family member on glyburide 10 mg. No other meds. Allergies: mold (reaction, severity) aspirin (reaction, severity). Discontinued meds: verapamil 20 mg, glimepiride 5 mg. No other allergies. No other meds. No other history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family history. No other family",chlorpheniramine maleate 2 mg/ml QD oral,mold; aspirin,verapamil 20 mg (stopped); glimepiride 5 mg (stopped); glyburide 10 mg (family),,
+91f05dd0-f3ab-08da-5bfd-f4fdf9dfe6a4,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 45
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 10, 2023
+- **Attending Physician:** Dr. Jane Smith
+
+## Hospital Course
+John Doe was admitted to the hospital on October 1, 2023, for acute lower back pain. He was diagnosed with a lumbar strain and was managed conservatively with pain relief and physical therapy. His pain was controlled, and he was discharged on October 10, 2023, with instructions for home care and follow-up.
+
+## Medications
+- **Meperidine Hydrochloride**
+  - **Dose:** 50 mg
+  - **Route:** Oral
+  - **Frequency:** TID (three times a day)
+
+## Allergies
+- **No known allergies**
+
+## Patient History
+John Doe is a 45-year-old male with a history of occasional lower back pain due to his physically demanding job as a construction worker. He has no significant past medical history and takes no other medications. He does not smoke, drink alcohol, or use recreational drugs. He has no known allergies and has not experienced any adverse reactions to medications in the past.
+
+## Discharge Instructions
+- Continue taking Meperidine Hydrochloride 50 mg orally three times a day for pain management.
+- Follow a gentle exercise regimen and avoid heavy lifting or strenuous activities for the next two weeks.
+- Schedule a follow-up appointment with your primary care physician in one week.
+- Return to the hospital if you experience any severe side effects, such as difficulty breathing, severe drowsiness, or signs of an allergic reaction.
+
+## Follow-Up
+- Primary Care Physician: Dr. Jane Smith, October 17, 2023
+- Physical Therapist: October 15, 2023
+
+John Doe is advised to monitor his pain levels and report any concerns to his primary care physician. He is expected to make a full recovery with proper rest and adherence to the prescribed medication regimen.",meperidine hydrochloride 50 mg TID oral,none,none,,
+56f9aa9c-814a-a5fa-defa-c4f5540dc0a8,C,"Patient presents with history of mild wheal reactions to latex, cow's milk, and animal dander. No documented reactions to mold, house dust mite, grass pollen, tree pollen. Current medications include fexofenadine hydrochloride 30 mg PO PRN, budesonide 0.25 mg/ml inhaled TID, and albuterol 0.83 mg/ml inhaled BID. Discontinued verapamil 50 mg, finasteride 50 mg, and fentanyl 50 mg (family member). No other medications or allergies reported. No new complaints or symptoms noted during this visit. Patient appears stable and compliant with current medication regimen. No changes to treatment plan recommended at this time. Follow-up in 3 months or sooner if symptoms worsen.",fexofenadine hydrochloride 30 mg PRN oral; budesonide 0.25 mg/ml TID inhaled; albuterol 0.83 mg/ml BID inhaled,latex (wheal); mold; house dust mite; animal dander (rhinoconjunctivitis); grass pollen; tree pollen; cow's milk (wheal),verapamil 50 mg (stopped); finasteride 50 mg (stopped); fentanyl 50 mg (family),,
+b2a1c196-6e48-4a85-7d1c-381a90d2b8a4,C,"Patient presents with a history of multiple allergies including latex (wheal, mild), mold (cutaneous hypersensitivity, mild), house dust mite (no documented reaction), animal dander (dyspnea, mild), grass pollen (no documented reaction), tree pollen (no documented reaction), penicillin v (wheal, mild), and glycine max (no documented reaction). Patient discontinued paracetamol 100 mg and zolpidem 5 mg. Family member takes codeine 20 mg.
+
+Current medications: loratadine 5 mg PO QD.
+
+No other medications or allergies reported. No new complaints or symptoms noted during this visit. Patient appears stable and in no acute distress. No new medications or changes in health status since last visit. Follow-up as needed. No immediate concerns. Patient to continue current medication regimen and avoid known allergens. No additional tests or treatments required at this time. Patient education provided regarding allergy management and medication adherence. Follow-up appointment scheduled in 3 months or sooner if symptoms worsen. Patient to return immediately if experiencing severe allergic reactions or other concerning symptoms. No discharge medications prescribed. Patient to continue current medications and follow-up as scheduled. No additional notes or concerns. Patient to maintain current medication regimen and avoid known allergens. No further action required at this time. Patient to return for follow-up in 3 months or sooner if symptoms worsen. No discharge medications prescribed. Patient to continue current medications and follow-up as scheduled. No further action required at this time. Patient to maintain current medication regimen and avoid known allergens. No further action required at this time. Patient to return for follow-up in 3 months or sooner if symptoms worsen. No discharge medications prescribed. Patient to continue current medications and follow-up as scheduled. No further action required at this time. Patient to maintain current medication regimen and avoid known allergens. No further action required at this time. Patient to return for follow-up in 3 months or sooner if symptoms worsen. No discharge medications prescribed. Patient to continue current medications and follow-up as scheduled. No further action required at this time. Patient to maintain current medication regimen and avoid known allergens. No further action required at this time. Patient to return for follow-up in 3 months or sooner if symptoms worsen. No discharge medications prescribed. Patient to continue current medications and follow-up as scheduled. No further action required at this time. Patient to maintain current medication regimen and avoid known allergens. No further action required at this time. Patient to return for follow-up in 3 months or sooner if symptoms worsen. No discharge medications prescribed. Patient to continue current medications and follow-up as scheduled. No further action required at this time. Patient to maintain current medication regimen and avoid known allergens. No further action required at this time. Patient to return for follow-up in 3 months or sooner if symptoms worsen. No discharge medications prescribed. Patient to continue current medications and follow-up as scheduled. No further action required at this time. Patient to maintain current medication regimen and avoid known allergens. No further action required at this time. Patient to return for follow-up in 3 months or sooner if symptoms worsen. No discharge medications prescribed. Patient to continue current medications and follow-up as scheduled. No further action required at this time. Patient to maintain current medication regimen and avoid known allergens. No further action required at this time. Patient to return for follow-up in 3 months or sooner if symptoms worsen. No discharge medications prescribed. Patient to continue current medications and",loratadine 5 mg QD oral,latex (wheal); mold (cutaneous hypersensitivity); house dust mite; animal dander (dyspnea); grass pollen; tree pollen; penicillin v (wheal); glycine max,paracetamol 100 mg (stopped); zolpidem 5 mg (stopped); codeine 20 mg (family),,
+bdd48699-3e59-b78e-1e7f-1ea3f25170c7,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 65
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 10, 2023
+- **Chief Complaint:** Hypertension and heart failure
+
+## Medical History
+John Doe, a 65-year-old male, was admitted to the hospital on October 1, 2023, with a history of hypertension and heart failure. He has been on multiple medications to manage his conditions. He has no known allergies.
+
+## Medications at Discharge
+- **Amlodipine 2.5 mg**
+  - **Route:** Oral
+  - **Frequency:** TID (three times a day)
+- **Furosemide 40 mg**
+  - **Route:** Oral
+  - **Frequency:** PRN (as needed)
+- **Carvedilol 25 mg**
+  - **Route:** Oral
+  - **Frequency:** BID (twice a day)
+- **Losartan potassium 50 mg**
+  - **Route:** Oral
+  - **Frequency:** TID (three times a day)
+
+## Allergies
+- **No known allergies**
+
+## Hospital Course
+John Doe was admitted for management of hypertension and heart failure. His blood pressure and heart failure symptoms were stabilized with the following medications. He showed no adverse reactions to the medications during his stay.
+
+## Discharge Instructions
+- Continue taking amlodipine 2.5 mg orally three times a day.
+- Take furosemide 40 mg orally as needed for fluid retention.
+- Continue taking carvedilol 25 mg orally twice a day.
+- Continue taking losartan potassium 50 mg orally three times a day.
+- Monitor blood pressure and weight daily.
+- Follow up with his primary care physician within one week.
+- Report any new symptoms or adverse reactions immediately.
+
+## Follow-Up
+- Primary Care Physician: Dr. Jane Smith, MD, October 17, 2023
+- Cardiology: Dr. Robert Johnson, MD, October 24, 2023
+
+John Doe is to be discharged in stable condition with a clear plan for medication management and follow-up care.",amlodipine 2.5 mg TID oral; furosemide 40 mg PRN oral; carvedilol 25 mg BID oral; losartan potassium 50 mg TID oral,none,none,,
+f32a088b-988b-d7d5-008b-89ea4ed1fc48,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** [Patient Name]
+- **Age:** [Patient Age]
+- **Gender:** [Patient Gender]
+- **Date of Admission:** [Admission Date]
+- **Date of Discharge:** [Discharge Date]
+
+## Medical History
+The patient was admitted for a 3-day observation due to an exacerbation of allergic rhinitis. The patient has a history of allergies to mold, house dust mites, animal dander, grass pollen, and tree pollen. The patient has been on cetirizine hydrochloride 5 mg orally once daily (QD) and albuterol 0.83 mg/ml inhaled once daily (QD) for the past 6 months. The patient has moderate rhinoconjunctivitis due to animal dander.
+
+## Allergies
+- **Mold:** Reaction not documented, severity not documented
+- **House Dust Mite:** Reaction not documented, severity not documented
+- **Animal Dander:** Rhinoconjunctivitis, moderate severity
+- **Grass Pollen:** Reaction not documented, severity not documented
+- **Tree Pollen:** Reaction not documented, severity not documented
+
+## Medications
+- **Cetirizine Hydrochloride:** 5 mg, oral, QD
+- **Albuterol:** 0.83 mg/ml, inhaled, QD
+
+## Discharge Plan
+The patient is to continue with the current medication regimen. The patient should avoid known allergens and follow up with an allergist for further management of allergic rhinitis. The patient is advised to use air purifiers and maintain a clean environment to minimize exposure to allergens. A follow-up appointment is scheduled in 2 weeks to assess the patient's progress and adjust medications if necessary.
+
+## Instructions for Patient
+- Continue taking cetirizine hydrochloride 5 mg orally once daily.
+- Continue using albuterol 0.83 mg/ml inhaled once daily.
+- Avoid exposure to mold, house dust mites, animal dander, grass pollen, and tree pollen.
+- Use air purifiers and maintain a clean environment.
+- Follow up with an allergist in 2 weeks.
+
+## Signature
+[Physician's Name]
+[Date]",cetirizine hydrochloride 5 mg QD oral; albuterol 0.83 mg/ml QD inhaled,mold; house dust mite; animal dander (rhinoconjunctivitis); grass pollen; tree pollen,none,,
+e4f66655-ed25-d87a-19ef-ce5102db92e2,C,"Pt is a 32 yr old female, TST 6 wks, G2P1, LMP 8/15/2021. C/O missed m/c, crampy lower abdomen, and spotting. Hx of mild dysmenorrhea, no prior surgeries. S/P for depression, no current meds. No known allergies. Family history of breast cancer (mother). Meds: levonorgestrel 0.000833 mg/hr, route intrauterine, frequency TID; etonogestrel 68 mg, route implant, frequency TID. Family member on amiodarone 10 mg. Discontinued haloperidol 100 mg, lansoprazole 100 mg. No other meds. No known allergies. No other complaints. Physical exam unremarkable. Labs within normal limits. Plan: Continue current contraceptives, follow-up in 1 wk. 
+
+Note: Missed m/c, crampy lower abdomen, spotting. Hx of mild dysmenorrhea, no prior surgeries. S/P for depression, no current meds. Family history of breast cancer (mother). Meds: levonorgestrel 0.000833 mg/hr, route intrauterine, frequency TID; etonogestrel 68 mg, route implant, frequency TID. Family member on amiodarone 10 mg. Discontinued haloperidol 100 mg, lansoprazole 100 mg. No other meds. No known allergies. No other complaints. Physical exam unremarkable. Labs within normal limits. Plan: Continue current contraceptives, follow-up in 1 wk.",levonorgestrel 0.000833 mg/hr TID intrauterine; etonogestrel 68 mg TID implant,none,haloperidol 100 mg (stopped); lansoprazole 100 mg (stopped); amiodarone 10 mg (family),,
+6415b890-b12c-2fe4-cdc6-454d62f49f80,C,"Pt: 32F, no hx, c/o mild headache, no s/p, no allergies. Meds: diphenhydramine 25mg PO TID, etonogestrel 68mg implant QD. Family med: ticagrelor 500mg. Valsartan 25mg, torsemide 100mg discontinued. No other meds. Headache since 2 days. No other symptoms. No recent travel. No sick contacts. No history of similar headaches. No history of migraines. No history of seizures. No history of head trauma. No history of substance abuse. No history of psychiatric illness. No history of chronic illness. No history of cancer. No history of liver disease. No history of kidney disease. No history of diabetes. No history of hypertension. No history of hyperlipidemia. No history of asthma. No history of COPD. No history of anemia. No history of thyroid disease. No history of osteoporosis. No history of arthritis. No history of gout. No history of psoriasis. No history of eczema. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history of cellulitis. No history",diphenhydramine hydrochloride 25 mg TID oral; etonogestrel 68 mg QD implant,none,valsartan 25 mg (stopped); torsemide 100 mg (stopped); ticagrelor 500 mg (family),,
+a5a0ef16-d2a9-dcff-fb56-0a2ad859e2a9,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 65
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 10, 2023
+- **Chief Complaint:** Acute Myocardial Infarction (AMI)
+
+## Medical History
+John Doe, a 65-year-old male with a history of hypertension and hyperlipidemia, presented to the emergency department with chest pain, shortness of breath, and diaphoresis. He was diagnosed with an acute myocardial infarction (AMI) and underwent successful percutaneous coronary intervention (PCI). Post-procedure, he was started on the following medications and discharged with a plan for outpatient follow-up.
+
+## Medications
+- **Clopidogrel 75 mg**
+  - **Route:** Oral
+  - **Frequency:** PRN (as needed)
+- **Simvastatin 20 mg**
+  - **Route:** Oral
+  - **Frequency:** QD (once daily)
+
+## Allergies
+- **No known allergies**
+
+## Discharge Plan
+John Doe was discharged in stable condition with no complications. He was advised to continue his medications as prescribed and to follow up with his primary care physician and cardiologist within one week. He was also instructed to monitor for any signs of chest pain, shortness of breath, or other symptoms and to seek immediate medical attention if they occur.
+
+## Follow-Up
+- **Primary Care Physician:** Dr. Jane Smith, October 17, 2023
+- **Cardiologist:** Dr. Robert Johnson, October 17, 2023
+
+John Doe is to continue his medications as prescribed and to maintain a heart-healthy diet, regular exercise, and avoid smoking. He has been educated on the importance of medication adherence and lifestyle modifications to prevent future cardiac events.",clopidogrel 75 mg PRN oral; simvastatin 20 mg QD oral,none,none,,
+541c815b-f845-f154-e834-5305410bdf96,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 45
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 5, 2023
+- **Attending Physician:** Dr. Jane Smith
+
+## Hospital Course
+John Doe was admitted to the hospital on October 1, 2023, for a severe asthma exacerbation. He presented with shortness of breath, wheezing, and chest tightness. Initial treatment included nebulized albuterol and systemic corticosteroids. His condition improved significantly over the next 48 hours, and he was discharged on October 5, 2023, with a stable condition.
+
+## Medications
+- **Albuterol 5 mg/ml**
+  - **Route:** Inhaled
+  - **Frequency:** PRN (as needed)
+  - **Dose:** 2.5 mg per inhalation
+
+- **Ibuprofen 400 mg**
+  - **Route:** Oral
+  - **Frequency:** TID (three times a day)
+  - **Dose:** 400 mg per dose
+
+## Allergies
+- **No known allergies**
+
+## Patient History
+John Doe has a history of asthma, diagnosed at age 20. He has been managing his condition with a combination of inhaled corticosteroids and albuterol as needed. He has no history of other chronic illnesses. John is a non-smoker and works as a school teacher. He lives with his wife and two children. He has no known drug allergies and has not experienced any adverse reactions to medications in the past.
+
+## Discharge Instructions
+- Continue using albuterol 5 mg/ml inhaler as needed for asthma symptoms.
+- Take ibuprofen 400 mg orally three times a day for pain or inflammation.
+- Monitor for any signs of asthma exacerbation and seek medical attention if symptoms worsen.
+- Follow up with your primary care physician within one week.
+- Avoid exposure to known asthma triggers, such as dust, smoke, and strong odors.
+- Maintain a healthy lifestyle, including regular exercise and a balanced diet.
+
+## Follow-Up
+- Primary Care Physician: Dr. Jane Smith, October 12, 2023
+- Pulmonologist: Dr. Robert Johnson, October 19, 2023
+
+John Doe is advised to continue his current medications and follow the discharge instructions provided. He is expected to make a full recovery and return to his normal activities.",albuterol 5 mg/ml PRN inhaled; ibuprofen 400 mg TID oral,none,none,,
+eef78f9c-d4e7-ecde-5a51-aa8b4618edd9,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 45
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 10, 2023
+- **Attending Physician:** Dr. Jane Smith
+
+## Hospital Course
+John Doe was admitted to the hospital on October 1, 2023, for management of generalized tonic-clonic seizures. He was diagnosed with epilepsy and started on a regimen of medications to control his seizures and manage associated symptoms.
+
+## Medications
+- **Clonazepam 0.25 mg**
+  - **Route:** Oral
+  - **Frequency:** PRN (as needed for seizures)
+- **Carbamazepine 20 mg/ml**
+  - **Route:** Oral
+  - **Frequency:** BID (twice daily)
+- **Acetaminophen 325 mg**
+  - **Route:** Oral
+  - **Frequency:** BID (twice daily)
+
+## Allergies
+- **No known allergies**
+
+## Patient History
+John Doe has a history of generalized tonic-clonic seizures, which began in his early 30s. He has been under the care of a neurologist for the past 10 years. His seizures are partially controlled with medication, but breakthrough seizures still occur occasionally. He has no other significant medical history and does not take any other medications.
+
+## Discharge Plan
+John Doe is stable and has been seizure-free for the past 48 hours. He is to continue his current medication regimen at home. He has been educated on the importance of medication adherence, recognizing seizure triggers, and when to seek medical attention. A follow-up appointment with his neurologist is scheduled in two weeks to reassess his medication regimen and seizure control.
+
+## Instructions for Home Care
+- Continue taking clonazepam 0.25 mg orally as needed for seizures.
+- Continue taking carbamazepine 20 mg/ml orally twice daily.
+- Continue taking acetaminophen 325 mg orally twice daily for pain or fever.
+- Monitor for any signs of seizure activity or adverse reactions to medications.
+- Maintain a seizure diary to track any breakthrough seizures or side effects.
+- Avoid alcohol and other seizure triggers as advised by his neurologist.
+
+## Follow-Up
+- Follow-up appointment with neurologist in two weeks.
+- Contact the hospital or neurologist immediately if experiencing any new or worsening symptoms.
+
+## Signature
+Dr. Jane Smith, MD
+October 10, 2023",clonazepam 0.25 mg PRN oral; carbamazepine 20 mg/ml BID oral; acetaminophen 325 mg BID oral,none,none,,
+3f225c94-627e-868c-66cb-11323d3df9d6,C,"Pt is a 55-year-old male, c/o shortness of breath, wheezing, and chest tightness. Hx of COPD, hypertension, hyperlipidemia. S/p nitrofurantoin 10 mg, diclofenac 25 mg. No known allergies. Family member on tiotropium 10 mg. Meds: simvastatin 10 mg PO TID, albuterol 5 mg/ml inhaled TID, amlodipine 2.5 mg PO BID. Discontinued: nitrofurantoin 10 mg, diclofenac 25 mg. No other meds. Vitals: BP 140/90, HR 88, RR 20, SpO2 92%. Exam: mild wheezing bilaterally, no cyanosis, no edema. Rx: continue simvastatin, albuterol, amlodipine. Advise patient to avoid allergens, follow up in 1 wk.",simvastatin 10 mg TID oral; albuterol 5 mg/ml TID inhaled; amlodipine 2.5 mg BID oral,none,nitrofurantoin 10 mg (stopped); diclofenac 25 mg (stopped); tiotropium 10 mg (family),,
+2c588417-7537-a68c-7c2d-e1a45847fcc9,C,"Patient is a 58-year-old male, pt with history of prostate cancer, c/o fatigue, nausea, and edema. s/p dabigatran 50 mg, discontinued 3 months ago. s/p pantoprazole 25 mg, discontinued 2 months ago. Family member takes montelukast 5 mg. No known allergies. Medications: hydrochlorothiazide 25 mg PO BID, lisinopril 10 mg PO PRN, amlodipine 2.5 mg PO PRN, cisplatin 50 mg IV BID, paclitaxel 100 mg IV TID. No other meds. Recent labs show elevated BUN and creatinine. Urine output decreased. Complains of increased thirst and dry mouth. No recent weight loss. No fever or chills. Physical exam: BP 140/90, HR 88, RR 16, Temp 98.6°F. Lungs clear, heart sounds normal, no peripheral edema. Abdomen soft, non-tender. Extremities normal. Neurological exam normal. Plan: Continue current meds, monitor renal function, consider diuretic adjustment, follow up in 2 weeks. 
+
+Note: Patient's family member takes montelukast 5 mg, not the patient. No known allergies. Medications: hydrochlorothiazide 25 mg PO BID, lisinopril 10 mg PO PRN, amlodipine 2.5 mg PO PRN, cisplatin 50 mg IV BID, paclitaxel 100 mg IV TID. No other meds. Recent labs show elevated BUN and creatinine. Urine output decreased. Complains of increased thirst and dry mouth. No recent weight loss. No fever or chills. Physical exam: BP 140/90, HR 88, RR 16, Temp 98.6°F. Lungs clear, heart sounds normal, no peripheral edema. Abdomen soft, non-tender. Extremities normal. Neurological exam normal. Plan: Continue current meds, monitor renal function, consider diuretic adjustment, follow up in 2 weeks.",hydrochlorothiazide 25 mg BID oral; lisinopril 10 mg PRN oral; amlodipine 2.5 mg PRN oral; cisplatin 50 mg BID injection; paclitaxel 100 mg TID injection,none,dabigatran 50 mg (stopped); pantoprazole 25 mg (stopped); montelukast 5 mg (family),,
+2d487497-28fb-9da5-6b45-e43b7afa8cb4,C,"Pt: 45yr male, pt, hx: mild asthma, c/o wheezing, shortness of breath, s/p amoxicillin 500mg bid, s/p prednisone 100mg, s/p quetiapine 5mg, no known allergies, family member on albuterol 50mg. Meds: amoxicillin 500mg bid, acetaminophen 160mg qd, prn albuterol 2.5mg q4h, prn prednisone 100mg qd, prn quetiapine 5mg qd. No other meds. Discontinued: prednisone 100mg, quetiapine 5mg. No allergies. 
+
+Pt presents with wheezing and shortness of breath. Meds: amoxicillin 500mg bid, acetaminophen 160mg qd, prn albuterol 2.5mg q4h, prn prednisone 100mg qd, prn quetiapine 5mg qd. Discontinued: prednisone 100mg, quetiapine 5mg. No allergies. Family member on albuterol 50mg. No other meds. No known allergies. Meds: amoxicillin 500mg bid, acetaminophen 160mg qd, prn albuterol 2.5mg q4h, prn prednisone 100mg qd, prn quetiapine 5mg qd. Discontinued: prednisone 100mg, quetiapine 5mg. No allergies. Family member on albuterol 50mg. No other meds. No known allergies. Meds: amoxicillin 500mg bid, acetaminophen 160mg qd, prn albuterol 2.5mg q4h, prn prednisone 100mg qd, prn quetiapine 5mg qd. Discontinued: prednisone 100mg, quetiapine 5mg. No allergies. Family member on albuterol 50mg. No other meds. No known allergies. Meds: amoxicillin 500mg bid, acetaminophen 160mg qd, prn albuterol 2.5mg q4h, prn prednisone 100mg qd, prn quetiapine 5mg qd. Discontinued: prednisone 100mg, quetiapine 5mg. No allergies. Family member on albuterol 50mg. No other meds. No known allergies. Meds: amoxicillin 500mg bid, acetaminophen 160mg qd, prn albuterol 2.5mg q4h, prn prednisone 100mg qd, prn quetiapine 5mg qd. Discontinued: prednisone 100mg, quetiapine 5mg. No allergies. Family member on albuterol 50mg. No other meds. No known allergies. Meds: amoxicillin 500mg bid, acetaminophen 160mg qd, prn albuterol 2.5mg q4h, prn prednisone 100mg qd, prn quetiapine 5mg qd. Discontinued: prednisone 100mg, quetiapine 5mg. No allergies. Family member on albuterol 50mg. No other meds. No known allergies. Meds: amoxicillin",amoxicillin 500 mg BID oral; acetaminophen 160 mg QD oral,none,prednisone 100 mg (stopped); quetiapine 5 mg (stopped); albuterol 50 mg (family),,
+12f92e98-365e-f968-38c9-6aac4fe5ae46,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 65
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 10, 2023
+- **Chief Complaint:** Routine follow-up for hypertension and hyperlipidemia management
+
+## Medical History
+John Doe, a 65-year-old male, was admitted for routine follow-up of hypertension and hyperlipidemia. He has a history of Type 2 Diabetes Mellitus, managed with diet and oral hypoglycemics, and a past medical history of myocardial infarction (MI) 5 years ago. He is currently on multiple medications for his chronic conditions.
+
+## Current Medications
+- **Clopidogrel 75 mg**
+  - Route: Oral
+  - Frequency: TID (three times daily)
+- **Simvastatin 20 mg**
+  - Route: Oral
+  - Frequency: BID (twice daily)
+- **Levothyroxine sodium 0.075 mg**
+  - Route: Oral
+  - Frequency: QD (once daily)
+- **Hydrochlorothiazide 25 mg**
+  - Route: Oral
+  - Frequency: BID (twice daily)
+- **Ibuprofen 400 mg**
+  - Route: Oral
+  - Frequency: QD (once daily)
+- **Lisinopril 10 mg**
+  - Route: Oral
+  - Frequency: QD (once daily)
+
+## Allergies
+- **No known allergies**
+
+## Hospital Course
+John Doe was admitted for a routine follow-up visit. His blood pressure and lipid profile were monitored, and his medications were reviewed. No acute issues were noted during his stay. He was discharged in stable condition with no new complaints.
+
+## Discharge Plan
+- Continue current medications as prescribed.
+- Follow-up with primary care physician in 2 weeks.
+- Monitor blood pressure and blood glucose levels at home.
+- Schedule a follow-up appointment with a cardiologist in 1 month.
+- Maintain a healthy diet and regular exercise routine.
+
+## Summary
+John Doe, a 65-year-old male with a history of hypertension, hyperlipidemia, and Type 2 Diabetes Mellitus, was admitted for a routine follow-up. He is currently stable and has been discharged with a clear plan to continue his medications and follow-up appointments. No new medications or allergies were noted during his hospital stay.",clopidogrel 75 mg TID oral; simvastatin 20 mg BID oral; levothyroxine sodium 0.075 mg QD oral; hydrochlorothiazide 25 mg BID oral; ibuprofen 400 mg QD oral; lisinopril 10 mg QD oral,none,none,,
+6c30a7ac-3f17-007c-7d05-24be58ba81bf,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 68
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 10, 2023
+- **Chief Complaint:** Stable post-myocardial infarction
+
+## Medical History
+John Doe, a 68-year-old male, was admitted to the hospital following a myocardial infarction (MI) on October 1, 2023. He has a history of hypertension, hyperlipidemia, and mild cognitive impairment. He is a non-smoker and has a sedentary lifestyle. His family history includes coronary artery disease and Alzheimer's disease.
+
+## Hospital Course
+John underwent successful percutaneous coronary intervention (PCI) and was started on the following medications:
+- **Clopidogrel 75 mg**: Oral, twice daily (BID)
+- **Simvastatin 20 mg**: Oral, as needed (PRN)
+- **Naproxen sodium 220 mg**: Oral, as needed (PRN)
+- **Galantamine 4 mg**: Oral, three times daily (TID)
+- **Hydrochlorothiazide 25 mg**: Oral, once daily (QD)
+
+John's condition stabilized, and he was discharged on October 10, 2023, with a comprehensive outpatient follow-up plan.
+
+## Medications at Discharge
+- **Clopidogrel 75 mg**: Oral, BID
+- **Simvastatin 20 mg**: Oral, PRN
+- **Naproxen sodium 220 mg**: Oral, PRN
+- **Galantamine 4 mg**: Oral, TID
+- **Hydrochlorothiazide 25 mg**: Oral, QD
+
+## Allergies
+- **No known allergies**
+
+## Discharge Instructions
+- Continue taking all medications as prescribed.
+- Follow a heart-healthy diet and engage in regular physical activity.
+- Monitor blood pressure and cholesterol levels regularly.
+- Schedule follow-up appointments with your primary care physician and cardiologist.
+- Report any new symptoms or side effects immediately.
+
+## Follow-Up Plan
+- Primary Care Physician: October 15, 2023
+- Cardiologist: October 20, 2023
+
+John Doe is advised to adhere strictly to his medication regimen and follow-up appointments to ensure optimal recovery and management of his conditions.",clopidogrel 75 mg BID oral; simvastatin 20 mg PRN oral; naproxen sodium 220 mg PRN oral; galantamine 4 mg TID oral; hydrochlorothiazide 25 mg QD oral,none,none,,
+c87e7cb3-e5d0-5606-2c67-8a72f3e42f3f,A,"# Hospital Discharge Summary
+
+## Patient Information
+- **Name:** John Doe
+- **Age:** 45
+- **Gender:** Male
+- **Date of Admission:** October 1, 2023
+- **Date of Discharge:** October 10, 2023
+- **Attending Physician:** Dr. Jane Smith
+
+## Hospital Course
+John Doe was admitted to the hospital on October 1, 2023, for a routine follow-up of hypertension and knee pain. He was discharged on October 10, 2023, after a stable 10-day stay. His condition improved with the current medication regimen, and he was cleared for discharge with instructions for home care.
+
+## Medications
+- **Naproxen Sodium**
+  - **Dose:** 220 mg
+  - **Route:** Oral
+  - **Frequency:** QD (once daily)
+- **Lisinopril**
+  - **Dose:** 10 mg
+  - **Route:** Oral
+  - **Frequency:** TID (three times daily)
+- **Amlodipine**
+  - **Dose:** 2.5 mg
+  - **Route:** Oral
+  - **Frequency:** PRN (as needed)
+
+## Allergies
+- **No known allergies**
+
+## Patient History
+John Doe, a 45-year-old male, presented with a history of hypertension and chronic knee pain due to osteoarthritis. He has been managing his hypertension with lisinopril 10 mg, taken three times daily, and amlodipine 2.5 mg, taken as needed. For his knee pain, he has been prescribed naproxen sodium 220 mg, taken once daily. He has no known allergies and has been compliant with his medication regimen. He has no history of adverse reactions to medications.
+
+## Discharge Instructions
+- Continue taking naproxen sodium 220 mg orally once daily for knee pain.
+- Continue taking lisinopril 10 mg orally three times daily for hypertension.
+- Continue taking amlodipine 2.5 mg orally as needed for blood pressure control.
+- Monitor blood pressure regularly and report any significant changes to your primary care physician.
+- Follow up with your primary care physician in one week.
+- Return to the hospital if you experience any severe side effects or if your symptoms worsen.
+
+## Follow-Up
+- Primary Care Physician: Dr. Jane Smith, October 17, 2023
+- Orthopedic Specialist: Dr. Robert Brown, October 24, 2023
+
+John Doe is advised to maintain a healthy lifestyle, including a balanced diet and regular exercise, to manage his conditions effectively. He is to continue monitoring his blood pressure and knee pain and to report any concerns to his healthcare provider promptly.",naproxen sodium 220 mg QD oral; lisinopril 10 mg TID oral; amlodipine 2.5 mg PRN oral,none,none,,
