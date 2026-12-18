@@ -18,6 +18,7 @@ All patients are synthetic (Synthea). No real patient data are used or included.
 | `results/leak_free/` | Result files behind every number in the paper |
 | `results/with_terminology_signal/` | Earlier results that used the terminology signal, kept for Section 4.6 only |
 | `figures/` | Figure 1 and the script that draws it |
+| `scripts/` | The round-3 analysis of Section 4.7 |
 | `tests/` | Unit tests for the package |
 
 ## Reproducing the results
@@ -32,6 +33,8 @@ The experiments were run on Kaggle (notebooks 1 and 2 on 2 × NVIDIA T4 GPUs, no
 
    Then Run All (about 55 min). Outputs: `final_results_v6.json`, `clean_subset_results_v6.json`, `revision_results_v6.json`, `revision2_results_v6.json`.
 
+4. **Section 4.7** (CPU, about 5 minutes): with the four benchmark files in `data/benchmark/`, run `python scripts/revision3_analysis.py` from the repository root. It writes `revision3_results_v6.json` and `split_manifest.csv` to `results/leak_free/`.
+
 Model checkpoints were downloaded from Hugging Face at run time; their revision hashes were not recorded. Seeds are fixed in the notebooks (`SEED = 42` for the main analysis, 2026 and 2027 for the revision cells).
 
 ## Where each result in the paper comes from
@@ -42,6 +45,8 @@ Model checkpoints were downloaded from Hugging Face at run time; their revision 
 | Table 3, by-style shares, gradient boosting, stronger shift and clip bounds | `results/leak_free/revision_results_v6.json` | `summary`, `shift` |
 | Table 4, ablation, omissions, oracle weights, calibration size, review load, alignment cost, frequency excluded | `results/leak_free/revision2_results_v6.json` | `comparators`, `ablation`, `omissions`, `shift_oracle`, `calibration_size`, `review_load`, `alignment`, `frequency_excluded` |
 | Table 5 | `results/leak_free/final_results_v6.json` | `proposition3` |
+| Table 6 and Section 4.7 (critical errors, risk per split, δ = 0.05, omissions by type, grid size) | `results/leak_free/revision3_results_v6.json` | `factorial`, `critical_loss_control`, `risk_distribution_pathmin_logistic`, `theorem2_delta`, `omissions_by_type`, `grid_size` |
+| Membership of the 100 shared splits of Section 4.7 | `results/leak_free/split_manifest.csv` | one row per split, document and partition |
 | Clean-subset results | `results/leak_free/run_log.txt` | sections "on the CLEAN subset" |
 | Audit (Section 3.9) | `data/audit/audit_labels.csv` | `faithful`, `how_checked` |
 
