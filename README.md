@@ -16,9 +16,9 @@ All patients are synthetic (Synthea). No real patient data are used or included.
 | `data/audit/` | The 50-note audit sample, its labels, and the 50-node alignment review |
 | `data/benchmark/` | Place for the benchmark files produced by notebooks 1 and 2 (see that folder's README) |
 | `results/leak_free/` | Result files behind every number in the paper |
-| `results/with_terminology_signal/` | Earlier results that used the terminology signal, kept for Section 4.6 only |
+| `results/with_terminology_signal/` | Results with the terminology signal, for Section 4.6 only (`final_results_v6.json` on the shared splits; the other files are from version 1.2.0) |
 | `figures/` | Figure 1 and the script that draws it |
-| `scripts/` | The analyses of Section 4.7 (release rules, critical errors, omissions, traps, two-sided calibration) |
+| `scripts/` | Release rules, critical errors, traps and two-sided calibration (`revision3_analysis.py`, `traps_and_two_sided.py`); completeness check, note-faithful reference, selective risk and label budget (`revision5_analysis.py`) |
 | `tests/` | Unit tests for the package |
 
 ## Reproducing the results
@@ -33,11 +33,13 @@ The experiments were run on Kaggle (notebooks 1 and 2 on 2 × NVIDIA T4 GPUs, no
 
    Then Run All (about 1 h on a two-core CPU; set `OMP_NUM_THREADS=1` if two runs share the machine). Outputs: `final_results_v6.json`, `clean_subset_results_v6.json`, `revision_results_v6.json`, `revision2_results_v6.json`.
 
-4. **Section 4.7** (CPU, about 10 minutes): with the four benchmark files in `data/benchmark/`, run `python scripts/revision3_analysis.py` and then `python scripts/traps_and_two_sided.py` from the repository root. They write `revision3_results_v6.json`, `split_manifest.csv` and `traps_two_sided_results_v6.json` to `results/leak_free/`.
+4. **Release rules, critical errors, traps** (CPU, about 10 minutes): with the four benchmark files in `data/benchmark/`, run `python scripts/revision3_analysis.py` and then `python scripts/traps_and_two_sided.py` from the repository root. They write `revision3_results_v6.json`, `split_manifest.csv` and `traps_two_sided_results_v6.json` to `results/leak_free/`.
+
+5. **Omissions, note-faithful reference, selective risk, label budget** (CPU, about 10 minutes): run `python scripts/revision5_analysis.py selective,label_budget revision5_results_v6.json` and `python scripts/revision5_analysis.py completeness,note_faithful revision5b_results_v6.json`. Running the script without arguments does all four parts into `revision5_results_v6.json`.
 
 Every analysis uses a grid of 1,001 thresholds (`hcrc.calibrate.default_grid`).
 
-Model checkpoints were downloaded from Hugging Face at run time; their revision hashes were not recorded. Seeds are fixed in the notebooks (`SEED = 42` for the main analysis, 2026 and 2027 for the revision cells).
+Model checkpoints were downloaded from Hugging Face at run time; their revision hashes were not recorded. Every analysis uses one series of 100 random splits drawn with seed 2028 (`SEED`, `R_SEED`, `R2_SEED` in the notebook and cells, `SEED3` in the scripts), so all tables compare methods on the same splits; `results/leak_free/split_manifest.csv` lists them. The shift scenario draws its own hospitals from the same seed. Versions up to 1.2.0 used seeds 42, 2026, 2027 and 2028 for different analyses.
 
 ## Where each result in the paper comes from
 
@@ -47,9 +49,11 @@ Model checkpoints were downloaded from Hugging Face at run time; their revision 
 | Table 3, by-style shares, gradient boosting, stronger shift and clip bounds | `results/leak_free/revision_results_v6.json` | `summary`, `shift` |
 | Table 4, ablation, omissions, oracle weights, calibration size, review load, alignment cost, frequency excluded | `results/leak_free/revision2_results_v6.json` | `comparators`, `ablation`, `omissions`, `shift_oracle`, `calibration_size`, `review_load`, `alignment`, `frequency_excluded` |
 | Table 5 | `results/leak_free/final_results_v6.json` | `proposition3` |
-| Table 6 and Section 4.7 (critical errors, risk per split, δ = 0.05, omissions by type, grid size) | `results/leak_free/revision3_results_v6.json` | `factorial`, `critical_loss_control`, `risk_distribution_pathmin_logistic`, `theorem2_delta`, `omissions_by_type`, `grid_size` |
-| Trap medications and two-sided calibration (Section 4.7) | `results/leak_free/traps_two_sided_results_v6.json` | `traps_released_at_alpha`, `two_sided` |
-| Membership of the 100 shared splits of Section 4.7 | `results/leak_free/split_manifest.csv` | one row per split, document and partition |
+| Table E.1 and Section 4.7 (release rules, critical errors, risk per split, δ = 0.05, omissions by type, grid size) | `results/leak_free/revision3_results_v6.json` | `factorial`, `critical_loss_control`, `risk_distribution_pathmin_logistic`, `theorem2_delta`, `omissions_by_type`, `grid_size` |
+| Trap medications and two-sided calibration (Section 4.7, Appendix E.2) | `results/leak_free/traps_two_sided_results_v6.json` | `traps_released_at_alpha`, `two_sided` |
+| Completeness check and joint loss (Section 4.8, Table 6, Appendix E.3); note-faithful reference (Section 4.9, Appendix E.4) | `results/leak_free/revision5b_results_v6.json` | `completeness`, `note_faithful` |
+| Selective risk and label budget (Section 4.9, Appendix E.5) | `results/leak_free/revision5_results_v6.json` | `selective`, `label_budget` |
+| Membership of the 100 shared splits | `results/leak_free/split_manifest.csv` | one row per split, document and partition |
 | Clean-subset results | `results/leak_free/run_log.txt` | sections "on the CLEAN subset" |
 | Audit (Section 3.9) | `data/audit/audit_labels.csv` | `faithful`, `how_checked` |
 

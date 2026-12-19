@@ -11,7 +11,7 @@ from hcrc.calibrate import (default_grid, loss_matrices, released_share, crc_thr
                             weighted_crc_threshold)
 
 assert "clean_set" in globals(), "run the clean-subset cell first (it defines clean_set)"
-R_REPS, R_SEED = 100, 2026
+R_REPS, R_SEED = 100, 2028
 GRID = default_grid()
 ALPHAS_R = (0.02, 0.03, 0.04, 0.05, 0.06)
 t0 = time.time()

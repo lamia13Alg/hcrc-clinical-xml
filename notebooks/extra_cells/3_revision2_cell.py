@@ -14,7 +14,7 @@ from hcrc.synthea import normalize
 from hcrc.tree import FlatTree, signature
 
 assert "clean_set" in globals() and "records_with_style" in globals(), "run the clean-subset and revision cells first"
-R2_REPS, R2_SEED = 100, 2027
+R2_REPS, R2_SEED = 100, 2028
 GRID = default_grid()
 AL = (0.03, 0.04, 0.05, 0.10)
 t0 = time.time()
