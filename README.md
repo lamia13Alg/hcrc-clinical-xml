@@ -18,7 +18,7 @@ All patients are synthetic (Synthea). No real patient data are used or included.
 | `results/leak_free/` | Result files behind every number in the paper |
 | `results/with_terminology_signal/` | Earlier results that used the terminology signal, kept for Section 4.6 only |
 | `figures/` | Figure 1 and the script that draws it |
-| `scripts/` | The round-3 analysis of Section 4.7 |
+| `scripts/` | The analyses of Section 4.7 (release rules, critical errors, omissions, traps, two-sided calibration) |
 | `tests/` | Unit tests for the package |
 
 ## Reproducing the results
@@ -31,9 +31,11 @@ The experiments were run on Kaggle (notebooks 1 and 2 on 2 × NVIDIA T4 GPUs, no
    - `0_no_terminology_cell.py` directly **below the first code cell**. It disables the terminology signal, which used names from the reference records. Every number in the paper comes from runs with this cell.
    - `1_clean_subset_cell.py`, `2_revision_cell.py` and `3_revision2_cell.py` at the end, in this order.
 
-   Then Run All (about 55 min). Outputs: `final_results_v6.json`, `clean_subset_results_v6.json`, `revision_results_v6.json`, `revision2_results_v6.json`.
+   Then Run All (about 1 h on a two-core CPU; set `OMP_NUM_THREADS=1` if two runs share the machine). Outputs: `final_results_v6.json`, `clean_subset_results_v6.json`, `revision_results_v6.json`, `revision2_results_v6.json`.
 
-4. **Section 4.7** (CPU, about 5 minutes): with the four benchmark files in `data/benchmark/`, run `python scripts/revision3_analysis.py` from the repository root. It writes `revision3_results_v6.json` and `split_manifest.csv` to `results/leak_free/`.
+4. **Section 4.7** (CPU, about 10 minutes): with the four benchmark files in `data/benchmark/`, run `python scripts/revision3_analysis.py` and then `python scripts/traps_and_two_sided.py` from the repository root. They write `revision3_results_v6.json`, `split_manifest.csv` and `traps_two_sided_results_v6.json` to `results/leak_free/`.
+
+Every analysis uses a grid of 1,001 thresholds (`hcrc.calibrate.default_grid`).
 
 Model checkpoints were downloaded from Hugging Face at run time; their revision hashes were not recorded. Seeds are fixed in the notebooks (`SEED = 42` for the main analysis, 2026 and 2027 for the revision cells).
 
@@ -46,6 +48,7 @@ Model checkpoints were downloaded from Hugging Face at run time; their revision 
 | Table 4, ablation, omissions, oracle weights, calibration size, review load, alignment cost, frequency excluded | `results/leak_free/revision2_results_v6.json` | `comparators`, `ablation`, `omissions`, `shift_oracle`, `calibration_size`, `review_load`, `alignment`, `frequency_excluded` |
 | Table 5 | `results/leak_free/final_results_v6.json` | `proposition3` |
 | Table 6 and Section 4.7 (critical errors, risk per split, δ = 0.05, omissions by type, grid size) | `results/leak_free/revision3_results_v6.json` | `factorial`, `critical_loss_control`, `risk_distribution_pathmin_logistic`, `theorem2_delta`, `omissions_by_type`, `grid_size` |
+| Trap medications and two-sided calibration (Section 4.7) | `results/leak_free/traps_two_sided_results_v6.json` | `traps_released_at_alpha`, `two_sided` |
 | Membership of the 100 shared splits of Section 4.7 | `results/leak_free/split_manifest.csv` | one row per split, document and partition |
 | Clean-subset results | `results/leak_free/run_log.txt` | sections "on the CLEAN subset" |
 | Audit (Section 3.9) | `data/audit/audit_labels.csv` | `faithful`, `how_checked` |

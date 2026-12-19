@@ -11,7 +11,7 @@ import numpy as np
 from scipy.stats import binom
 
 
-def default_grid(m: int = 201) -> np.ndarray:
+def default_grid(m: int = 1001) -> np.ndarray:
     """Ascending thresholds; the last one (> 1) accepts nothing (zero loss)."""
     return np.append(np.linspace(0.0, 1.0, m), 1.0 + 1e-9)
 

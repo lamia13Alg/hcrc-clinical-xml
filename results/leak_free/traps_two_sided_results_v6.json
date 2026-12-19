@@ -1,0 +1,152 @@
+{
+ "Qwen2.5-7B-Instruct": {
+  "traps_in_documents": 804,
+  "traps_extracted_as_current": 93,
+  "traps_extracted_share": 0.11567164179104478,
+  "traps_released_at_alpha": {
+   "0.03": {
+    "released_over_extracted": 0.07272727272727272,
+    "released_over_all_traps": 0.008355714712026261
+   },
+   "0.05": {
+    "released_over_extracted": 0.7331168831168832,
+    "released_over_all_traps": 0.08422858848105043
+   },
+   "0.1": {
+    "released_over_extracted": 1.0,
+    "released_over_all_traps": 0.11489107729036109
+   }
+  },
+  "two_sided": {
+   "0.03|0.2": {
+    "compatible_share": 0.0,
+    "L_mean_when_compatible": null,
+    "U_mean_when_compatible": null,
+    "released_share_when_compatible": null
+   },
+   "0.03|0.3": {
+    "compatible_share": 0.02,
+    "L_mean_when_compatible": 0.03995590625061683,
+    "U_mean_when_compatible": 0.301116334942949,
+    "released_share_when_compatible": 0.7087668553535286
+   },
+   "0.03|0.5": {
+    "compatible_share": 0.05,
+    "L_mean_when_compatible": 0.0327226477069826,
+    "U_mean_when_compatible": 0.3896460509635912,
+    "released_share_when_compatible": 0.6385870184151575
+   },
+   "0.05|0.2": {
+    "compatible_share": 0.53,
+    "L_mean_when_compatible": 0.05163290918837934,
+    "U_mean_when_compatible": 0.13420952589363322,
+    "released_share_when_compatible": 0.8673006633623648
+   },
+   "0.05|0.3": {
+    "compatible_share": 0.82,
+    "L_mean_when_compatible": 0.04716265446525804,
+    "U_mean_when_compatible": 0.16964656332311434,
+    "released_share_when_compatible": 0.8315604301996059
+   },
+   "0.05|0.5": {
+    "compatible_share": 0.85,
+    "L_mean_when_compatible": 0.04653003145294586,
+    "U_mean_when_compatible": 0.17634700168546363,
+    "released_share_when_compatible": 0.8256597850049068
+   },
+   "0.1|0.2": {
+    "compatible_share": 1.0,
+    "L_mean_when_compatible": 0.07868300258503974,
+    "U_mean_when_compatible": 1.3915682528190542e-05,
+    "released_share_when_compatible": 0.9999878526116884
+   },
+   "0.1|0.3": {
+    "compatible_share": 1.0,
+    "L_mean_when_compatible": 0.07868300258503974,
+    "U_mean_when_compatible": 1.3915682528190542e-05,
+    "released_share_when_compatible": 0.9999878526116884
+   },
+   "0.1|0.5": {
+    "compatible_share": 1.0,
+    "L_mean_when_compatible": 0.07868300258503974,
+    "U_mean_when_compatible": 1.3915682528190542e-05,
+    "released_share_when_compatible": 0.9999878526116884
+   }
+  }
+ },
+ "granite-3.3-8b-instruct": {
+  "traps_in_documents": 804,
+  "traps_extracted_as_current": 82,
+  "traps_extracted_share": 0.10199004975124377,
+  "traps_released_at_alpha": {
+   "0.03": {
+    "released_over_extracted": 0.06359011627906977,
+    "released_over_all_traps": 0.006527902118770516
+   },
+   "0.05": {
+    "released_over_extracted": 0.5370639534883721,
+    "released_over_all_traps": 0.055132796180244706
+   },
+   "0.1": {
+    "released_over_extracted": 0.7787063953488372,
+    "released_over_all_traps": 0.07993882423157267
+   }
+  },
+  "two_sided": {
+   "0.03|0.2": {
+    "compatible_share": 0.0,
+    "L_mean_when_compatible": null,
+    "U_mean_when_compatible": null,
+    "released_share_when_compatible": null
+   },
+   "0.03|0.3": {
+    "compatible_share": 0.01,
+    "L_mean_when_compatible": 0.06352701020493945,
+    "U_mean_when_compatible": 0.2622428784800789,
+    "released_share_when_compatible": 0.7321255257198318
+   },
+   "0.03|0.5": {
+    "compatible_share": 0.02,
+    "L_mean_when_compatible": 0.04700771695551089,
+    "U_mean_when_compatible": 0.385046385617323,
+    "released_share_when_compatible": 0.6087380198011646
+   },
+   "0.05|0.2": {
+    "compatible_share": 0.17,
+    "L_mean_when_compatible": 0.0626962462739613,
+    "U_mean_when_compatible": 0.1850163279286641,
+    "released_share_when_compatible": 0.8181944373478597
+   },
+   "0.05|0.3": {
+    "compatible_share": 0.58,
+    "L_mean_when_compatible": 0.05354387547270844,
+    "U_mean_when_compatible": 0.21572990853222104,
+    "released_share_when_compatible": 0.7809820140970778
+   },
+   "0.05|0.5": {
+    "compatible_share": 0.81,
+    "L_mean_when_compatible": 0.04809750763185448,
+    "U_mean_when_compatible": 0.25227625613096677,
+    "released_share_when_compatible": 0.7407894239869885
+   },
+   "0.1|0.2": {
+    "compatible_share": 1.0,
+    "L_mean_when_compatible": 0.090049944173465,
+    "U_mean_when_compatible": 0.08380635748841132,
+    "released_share_when_compatible": 0.9140988151708576
+   },
+   "0.1|0.3": {
+    "compatible_share": 1.0,
+    "L_mean_when_compatible": 0.090049944173465,
+    "U_mean_when_compatible": 0.08380635748841132,
+    "released_share_when_compatible": 0.9140988151708576
+   },
+   "0.1|0.5": {
+    "compatible_share": 1.0,
+    "L_mean_when_compatible": 0.090049944173465,
+    "U_mean_when_compatible": 0.08380635748841132,
+    "released_share_when_compatible": 0.9140988151708576
+   }
+  }
+ }
+}

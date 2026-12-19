@@ -1,0 +1,1644 @@
+{
+ "n_clean": 410,
+ "clean_ids": [
+  "003b30a0-7fd2-f42c-df37-e66409b40bd1",
+  "010d736c-d81f-3cd7-c12c-8ac4921888f6",
+  "0126af27-a469-d3f6-eed8-af0a1c46dad8",
+  "019cda32-2557-7f65-2cc7-785839725ee1",
+  "01ce818c-8f9f-924a-1db7-9925dbb3dfe3",
+  "0290a99f-1fe6-c34c-1b68-fcc053ba1236",
+  "02e8a145-6422-3c9c-aee4-6d2f5afbfa16",
+  "032000cf-30b4-7e9b-cbc7-297a9e0e6aef",
+  "0399299d-024a-c139-e8b4-6ae7c67bc004",
+  "03e733d5-721a-3740-11f3-dc05fc74c8ed",
+  "058d6ef0-0b15-99d8-9c4c-b6a6b187bdff",
+  "080b069b-5108-46b6-ecef-6aacd3b9ef3f",
+  "0859291e-e7c6-078e-344c-eb0b85976448",
+  "08d65f8d-3561-01de-64dc-99eb9b35c375",
+  "0a80947b-a6e7-a756-d2cf-448a3e3cd5f2",
+  "0aaa4ba6-ec08-72bd-2190-eb7009b40e0c",
+  "0b6b1053-30a9-439c-ffa0-4ca19a70c0c3",
+  "0b9ae72a-4873-5d31-9d6c-d103cb4a42d0",
+  "0d6a874a-279a-257b-e1be-561449de44f0",
+  "0eeaee3c-5a43-4a59-0641-33d5a169b6cd",
+  "0f00a4c3-f6b5-b50e-24d8-554138a1bc64",
+  "0f07fc79-9416-3271-4532-326867da365c",
+  "0fed2443-9479-996b-6031-af23e5026104",
+  "102ce685-32cd-8a9f-d42e-823daff4a9bd",
+  "1091a225-aa9a-19e8-0550-f4ad6f9f815d",
+  "11ea9e54-1cf1-655e-1207-2de06969874a",
+  "120ef489-e49a-010f-e5b0-b1d1f17f6414",
+  "12675505-2da5-095e-f79c-7d28023da88b",
+  "12f92e98-365e-f968-38c9-6aac4fe5ae46",
+  "132074e8-9d74-8f18-0e61-4734cdd9f956",
+  "148d5f62-4056-4e88-d999-af251eef9eef",
+  "156d7e5f-0d94-651f-aa5b-598faa999fb0",
+  "15c4e9f2-24ff-3101-9368-3fc5f5bd4656",
+  "1675291c-6b14-fd25-cfca-792d52b2ac4a",
+  "179faead-d106-032a-00aa-674d53b71faa",
+  "17cb5ccc-4c1f-9747-f535-e57cd464679d",
+  "18cbb615-420a-8641-133c-af71cbb769be",
+  "19aaec98-0e39-87a2-7141-0b3885e88f7a",
+  "19bd99e5-45d6-8adb-2d12-ac3c88645035",
+  "1a965d90-6476-30d5-4ae6-a8ace70d483b",
+  "1b260b8e-663e-b045-0254-a62b69f468e5",
+  "1be7d604-e5c9-4c1e-332d-a1f011b4e7bd",
+  "1d55f8ae-f39b-a58c-49e6-bcc2e1903615",
+  "1fee85c9-7061-f223-eda9-a18dc7a51473",
+  "1ffa429d-4447-d14e-e081-9297df87f91c",
+  "20526ee7-17ba-b863-b5f1-776defcde2e6",
+  "2133cc41-d2d7-9f54-a5bd-346b5709303b",
+  "21c95adf-9e40-5410-2029-b52e73209f4e",
+  "2211941d-b22d-9aab-e1fb-b00082202b9c",
+  "222f918a-02ed-12bd-f2ae-ca70a0d54aab",
+  "2388187a-155e-474a-cb1e-64ecffde728b",
+  "23c94034-f050-04d5-c5a3-2d42bf3ccc7f",
+  "24279c3b-8088-78d2-7e3d-316a7591dde8",
+  "2474b3ff-db68-b836-9215-b947f832b0ca",
+  "24f27ab5-b47f-0e8d-20a4-df2b1af80e68",
+  "2503f21b-df26-a5c8-cda1-1f0386991ca7",
+  "25494748-602d-a952-32c2-3cb41ab13b0e",
+  "25f2b1e8-809d-dfd9-af30-688aeb0e9bd1",
+  "265323f0-0943-a199-743c-a72aa8e15a45",
+  "27af11aa-2603-d62b-1b8a-1803394a6633",
+  "27cca774-3306-e72e-c010-edc5fe37235b",
+  "28976b61-3174-1505-a777-39bcbfe1aaad",
+  "289d9a59-53a2-19f3-dd2e-e570f6d14042",
+  "28b47f66-6118-d9ca-eee8-ab4dc6fc2fe2",
+  "28dc95ea-454e-cf3c-20f1-76f5d0fed736",
+  "28fe5454-0301-961c-85a0-b1f787314069",
+  "294b84dd-0309-41d1-ecce-150dd01a6c40",
+  "29a638b7-ee8f-0f2e-d5c8-09af96f1a930",
+  "2bbd76b7-e9a4-0597-7752-c228b9ffe6c1",
+  "2c35b5f8-b221-9e42-c5a2-6ae72598e125",
+  "2c588417-7537-a68c-7c2d-e1a45847fcc9",
+  "2d055ee5-b453-45ff-6a53-8e05892b6567",
+  "2d20e4a5-a8a1-5b87-c48f-a3d56eca1442",
+  "2d7fbcd4-29fd-e54b-e279-5356f74ea703",
+  "2ded915e-a6d7-9315-7bea-33ca94d5cef5",
+  "2deee42b-bc97-11cf-e5c9-541193b6b840",
+  "303b4bc9-8e43-bda6-e0e2-27121d9df270",
+  "30eb8a8c-56e4-d0fc-df32-29180ec0e783",
+  "30f7dabc-cf65-1d28-0148-fcb1f0ae108b",
+  "322ab5c6-5846-ac1e-38cc-48b8cb441e20",
+  "322d2eb8-0c80-96f1-ef96-062b9d87ae43",
+  "3236b1f8-2bc1-3e38-c539-a29407c6a206",
+  "335f5e30-54ea-97ea-156f-ceec54b68ee4",
+  "337d2cd0-ed14-1231-4bad-09ba5bd25734",
+  "33a6f1a7-d1b3-1369-ac63-9e2ece58eb33",
+  "33c23b76-6c80-cfa8-d836-43c198c4cd9e",
+  "346c747a-f14d-f67f-7d3e-c2c9ab91f8b5",
+  "351bf4e1-3a6b-4f06-5b67-b4ee093df8e9",
+  "3532e404-94f6-7bc9-2740-0f94a182b4f0",
+  "35432f52-0690-837a-6fd1-15f6aedc30dc",
+  "355d5f82-4db9-11d6-d651-c97f876baf87",
+  "356a05d5-08f1-799a-deaa-71088abd9d8f",
+  "35b353dd-402b-571a-d67a-af0a104d0854",
+  "368b436b-071f-f268-ac84-dabb57b63ac5",
+  "388b6d2f-258d-8d75-bcac-065e8da57bcb",
+  "38c4eef1-2f0f-336a-2d3a-8a62d5ef151c",
+  "39bdbcaa-0f4c-539e-f559-87b06ad232a3",
+  "3a0268da-7888-d772-28bf-997be55d51c1",
+  "3a2e786b-d48a-cc5d-8905-afff4f264437",
+  "3becc9ed-9c41-7a52-a96b-25b71dfd51d8",
+  "3f225c94-627e-868c-66cb-11323d3df9d6",
+  "3f63dcce-8427-5a25-89a4-99f68322639c",
+  "3f9967ef-3af8-1778-181a-bc7401338a5e",
+  "404b5911-ec7a-162f-d447-5c533a92da6c",
+  "40f101c6-9dcd-0798-099d-8f0c88ddf08e",
+  "4395a9bc-a279-9cd5-40ef-cbbdba34ee74",
+  "440cfb11-d96f-7a6a-19ae-545a5bef9261",
+  "44a8241a-cf43-a2d0-e07b-f6258aacb5a0",
+  "457505cc-b6e8-59ce-8f0e-9ce51229e227",
+  "46f06816-af4f-e873-bb01-a4909be66c20",
+  "47128282-168d-0ddb-157d-7e93cd7fd3f4",
+  "47bcdce7-cea0-0382-dea0-6518a115b7b5",
+  "47c1333a-4ed9-e6cf-dff8-1777a198c7fb",
+  "47d390c6-a1a2-1a80-dd1d-9722c7b24159",
+  "4811b87b-49e6-d9a0-8707-7f0a2de19387",
+  "48cfee32-4afc-3239-160b-2b213f115fff",
+  "49c6d4e6-553c-45b4-598c-f2e9b8ae216a",
+  "4a3660b4-9af6-5fbb-5d47-895d40fac0ce",
+  "4df1861f-225e-d45e-73ed-68984154d3ef",
+  "4ecf1f12-43e9-454e-eaf0-ea266128842b",
+  "4fc484ab-35b9-b005-e677-abdc4e71922c",
+  "50493d0f-5411-bdb1-f53f-3a3d5e563724",
+  "50906c85-a433-ea50-f98a-bb5012e04ddd",
+  "50ad813c-cbc2-47aa-eaaa-8694cbcd66c9",
+  "5107a1a0-bb87-0dd5-de72-2e568f2b7350",
+  "51a285b2-b4cc-88fa-34aa-a4c6e5726cfa",
+  "51b91092-77f6-c109-889e-80f7b682a5c5",
+  "520e6e72-a964-eaf5-8495-b41c77eff668",
+  "5224d174-5d86-af27-bee4-df1b08b044f6",
+  "5225ae36-4204-9098-5389-0d3ab35910a0",
+  "5231b84a-d200-7881-98b9-100cd0c7a7ec",
+  "5241d531-b357-da4b-e2ba-59f1904623e8",
+  "53db48dc-0c8a-222a-02dd-10e7cd22c690",
+  "541c815b-f845-f154-e834-5305410bdf96",
+  "55454546-83f7-218a-0510-1acfa3ed3127",
+  "55f9b0e5-3b94-1db8-0177-8cfc56a77140",
+  "571b7a8b-a860-77c7-4000-c278169b7e54",
+  "583ab65e-8262-f764-96b4-8ec18cc960e3",
+  "58419e9c-3033-28bb-df36-c30b68f82997",
+  "58ade662-d5da-76d9-5a8e-ef5accec0c46",
+  "59480f54-3aeb-bfc8-8398-4c4f8785dc39",
+  "5b74100e-eb50-3689-8e9e-5612a08dcea0",
+  "5ba0a3f3-32f7-02b1-ec6a-8f568923954c",
+  "5c39a9da-6fb0-3cbb-0181-add875529d46",
+  "5c4fe487-ca90-2050-6316-6a8acb2f8c2e",
+  "5ccc84a9-e80b-784a-bb29-d13302695d3f",
+  "5d89c38b-6e3e-8f74-c442-2110640acd05",
+  "5e688e99-61b3-5c88-3f60-21df8aaced27",
+  "6047419c-a879-7748-7d02-5875cb8c9a89",
+  "606fc820-cb30-871e-cab3-1a24e0464166",
+  "60807554-c3d5-cf54-425e-8ec6c6560fca",
+  "60dc2a3a-3c8c-4dd0-023d-7eb699db5345",
+  "61c5163b-b872-703e-0b5d-4085a3491289",
+  "6275db11-d13f-3576-ca29-c3f6247ac2dc",
+  "6275deb4-e6fe-ed17-ced2-7d7f9117215a",
+  "628cc530-9840-deaa-5533-a01307c9f283",
+  "63ca8664-36cb-a8a6-962f-dfd852b68dd5",
+  "6482017e-b4c2-28c7-9ec3-fa8464bf49f2",
+  "64d261e3-b2ea-88aa-4679-9cc9c39734a7",
+  "6536fb7b-8181-57c9-ad08-c5a2c853aa17",
+  "689549f5-c80a-e591-1e1a-57866b1ece46",
+  "6948b05e-02a5-e978-fa1d-04f5a273f4b7",
+  "6a3f0e16-1736-eb3c-179b-e9dd7b92f929",
+  "6ab8d168-18db-b425-d455-4ab3bdd92d14",
+  "6bb007b9-8692-0656-5d87-7fe7db858543",
+  "6c30a7ac-3f17-007c-7d05-24be58ba81bf",
+  "6c56f201-20c5-05fc-0fdd-c613ce93b885",
+  "6de3fef5-24fc-b99d-09b3-cb149aee3178",
+  "6fbb9837-33df-afc3-7230-f90656a6caa1",
+  "71618ae8-996c-79b1-100a-386ae37dd384",
+  "73ac59db-fa16-3efc-de40-5ef39dfb8594",
+  "75067a17-df27-c741-e64d-d4ac2a37ce57",
+  "757aa994-5ced-0c4e-89e9-18d47741da25",
+  "75ed7c26-a149-be20-a945-cb7bdab9791f",
+  "79021b82-f370-50bb-c5a1-7333816d683f",
+  "7c9b01e3-39e9-3690-4099-4a5babdf8b25",
+  "7d4093b3-1347-f99f-d300-8d6927cbde88",
+  "7e2e8efa-31c7-a59b-45bb-47b05e5c2632",
+  "7e5ef194-7a64-dec9-07c3-43dab97ef9da",
+  "7e9f22be-4a63-3512-e65c-c28f2189e109",
+  "7f50d0ba-ca6b-eaa7-d4f7-50dc977f2e50",
+  "7f8a36ca-70ae-9ec0-0024-b1b227822480",
+  "7feffb5f-afdf-efd7-8154-781a71bb7d3e",
+  "81fd5c88-44e9-6c72-ab37-40e4b25f83f3",
+  "8250cfa2-76bc-2aa3-eeb4-0c3d36aa44d1",
+  "828e8ab2-a22d-3b75-f493-83913cb18be1",
+  "83cf6620-7bed-0435-5108-eae1ffa26a66",
+  "84ee9557-3a51-6d4a-3392-5688de324bc2",
+  "8508d703-f06e-694b-17a2-2e52afd0257f",
+  "85120612-3f5b-8f1e-2fa1-f20f630afcd3",
+  "8635d560-82ad-1d64-9a41-cc7a8000b073",
+  "864bc08a-600a-2547-b9e1-9eb2c03273d0",
+  "869668f8-3af3-bb56-526d-d4de8cf6fc8b",
+  "86fac348-75d9-8525-a2bc-0c34fb0e2785",
+  "8992a603-0298-24e8-7298-e8c179623f60",
+  "899ec039-263a-c4f0-9dd6-5ea8ddbf1156",
+  "8af794e7-e5e9-0dc1-3eaf-59cfc1bad320",
+  "8bc636bb-0a59-6e6f-393e-2bd8acd7ef93",
+  "8c15cab2-d1db-a2bf-8f49-56763b535951",
+  "8c66201f-6b9e-3897-6c42-863ac99910ba",
+  "8c9658c1-37b5-c9fc-2510-1190835eca52",
+  "8cc81fed-3131-979a-fcf2-4a25ae2c55e6",
+  "8d062ee1-f816-36c1-9c79-b33d877a0f10",
+  "8e358a6e-0590-2bb7-d6cf-a74900f6abb7",
+  "8e6f1056-7af7-9eab-f985-c9c9c13e0095",
+  "8f65985d-f090-a703-440e-67de99fbc4e4",
+  "8fcba208-3cbc-150a-a1cd-391bba1167ad",
+  "8ff4c75f-accb-8b99-dcc2-2e73e73cda25",
+  "90cc6828-5206-8b01-3e59-c90a1d0d8b49",
+  "9116ecc2-ba5e-fc0d-a617-597a98054a67",
+  "9164a852-f8bf-833f-52db-9ff03d01bc1b",
+  "91f05dd0-f3ab-08da-5bfd-f4fdf9dfe6a4",
+  "922fb35e-148d-9e82-7e65-bfa05e3b3515",
+  "926a9af2-0ebc-88fd-8a6b-5caa7107729c",
+  "9291fd88-398c-6212-0bf5-e2bf877402cb",
+  "929fdbf9-4801-37e1-fd1f-929a91f61e49",
+  "92af1769-f021-9382-d06b-752899ed8350",
+  "92cf63a9-9fc0-2d83-bf4a-339c6f2d1537",
+  "941f4546-0854-903d-4d61-c533703ce4d2",
+  "94ae0d2c-31b4-2926-c0b2-68aad9c842b7",
+  "954c5032-ff0a-b6d2-ebe2-5b25a2579a5b",
+  "96a88082-137f-80a2-5283-862ed9b56be9",
+  "96b6d552-da61-e5e6-8dbc-2168f17d2a29",
+  "98343291-14f8-0562-cf4e-914701dc23a6",
+  "989ac671-9a5d-a7e8-9b9f-971100082224",
+  "994d6249-48af-8064-c677-0fb58b1b59a8",
+  "99851a74-01cc-d156-3765-84c3affa68d5",
+  "99d263f7-e9f2-0b93-6943-0ed96a90d7bc",
+  "9a6523f8-c08c-d0fb-52cb-aaebfb554777",
+  "9c5fc104-ad4f-8ff4-29b6-52d84920036e",
+  "9cafbfd6-214e-43ce-e1de-6437263b8240",
+  "9cc93ba3-d7e8-6633-bee5-24488343909b",
+  "9d3551b7-0a4f-1874-320c-36e470808932",
+  "9d6a1668-7c30-8305-9858-d94dfde3b736",
+  "9f10defe-3bb8-e9d5-fa6e-1243474e6bff",
+  "9fec6b77-e456-1d4a-46b4-684ed0002c44",
+  "a025492d-8368-f119-fbb7-53509a3b4499",
+  "a05202c2-dad6-6846-4dfe-423fa1736e02",
+  "a0884917-bb0a-70c2-6ed5-f9d5692ba3bb",
+  "a0f5efbc-e39e-5f4d-1cba-a637b2490242",
+  "a190cf43-e1d7-6f44-9397-344405a4fcb1",
+  "a1e4d5b0-1512-073b-c684-02aa89cec791",
+  "a296a2ba-b1ad-a3c5-d172-aa3dfdbcdab9",
+  "a2fb233f-60e0-b477-cd38-af3923f792a3",
+  "a30db668-fcdb-311c-0bea-f25670b44e56",
+  "a4bff8f8-bf78-e4cf-0705-878f82437cca",
+  "a56f7570-fa42-cebe-bded-330118a4268c",
+  "a5775c52-8ae5-e37c-3539-7113903ec772",
+  "a5a0ef16-d2a9-dcff-fb56-0a2ad859e2a9",
+  "a66ac766-26d6-8ac4-7b06-c8db052a4252",
+  "a71f9d8c-e1c4-c4fd-5ee5-5f81377c4c26",
+  "a79d2d29-3ab6-f3bc-2722-58f350c6ee92",
+  "a7b613e0-663f-6c5a-9312-889c96fa0eb4",
+  "a8b77356-e4fb-9bbf-54e4-f6fe8d92348c",
+  "a91b8c87-a196-d0c5-5427-4f8c166df16f",
+  "a9cfce0c-dd21-b944-d737-14345759ea7b",
+  "aa07ed35-0a84-d90c-7b8a-d14c4483fa8d",
+  "aa384bf6-a21d-e3de-4801-190935faafce",
+  "aa5fba77-1931-cf0a-ee58-b26e2a5f1363",
+  "aa616abe-1761-0c9a-7959-07544679dafd",
+  "ac25c3c2-ef45-4a62-5177-8124712ed270",
+  "acc0c2da-f3d5-758e-364e-41993c8bfbb8",
+  "ad048fab-ae8c-05c5-b5f8-0df0f9e05226",
+  "ad27f9cb-0e01-7165-32e1-7c652d095bd3",
+  "aeb5310c-e6cd-8bc4-7a41-6353a077665a",
+  "b08cd82f-4b6b-b670-c053-a2adc43ff838",
+  "b1ceaebb-dd15-4317-6b34-0281e59005ce",
+  "b1d5fa44-b05e-c8e0-2da7-d674395b86a8",
+  "b1d83b24-437d-9139-3ea3-f8e8ab615e0e",
+  "b231daae-b146-b343-dc0d-2172104700c2",
+  "b274b53d-66eb-0cfe-9d2c-0da7e3d0aa26",
+  "b29d1f23-f89f-e67a-02ba-1cbaa88b6300",
+  "b2a9b73f-23b7-a3e3-45e1-6c1c78aa77ee",
+  "b2fcda71-d06e-c6e5-5c35-250faf44e8f9",
+  "b329ef8d-a18b-a62f-aa37-7b5ca4504f4b",
+  "b47b258f-735b-a8c0-16e3-b100a13ac7bd",
+  "b498abf6-f911-4399-fe9a-7de57f51f5a5",
+  "b4de9023-c9b1-bdeb-3f81-3e0ac32f326e",
+  "b54dbcf4-7a87-407a-9b3a-90ae4d8cd678",
+  "b5924e84-5d48-32f8-3f3b-053008eac1c0",
+  "b5ee0b3b-3b60-64aa-f342-09c729f7c791",
+  "b66ca153-7486-ddf1-87fa-f0723433a2c6",
+  "b6a1cac9-8873-36a7-e726-4aad8a07d44d",
+  "b71316ef-fc30-4605-9616-ef033ead4f32",
+  "b7ed3321-6d80-aa81-4a37-29064cf253bd",
+  "b87e25cd-79f0-6f32-83cc-98f2e12d8abe",
+  "b9ad3cfb-93b7-3715-5c18-1eb17f5f04e7",
+  "b9aec9d8-f0e8-9a7f-661e-bf5496a0117d",
+  "ba1b42b4-92e3-f252-12c2-e5e413a98f00",
+  "ba3fd53a-437f-1714-8ec7-11cd21f031de",
+  "ba419d35-0dfe-8af7-347c-eebf02485a56",
+  "ba467ad8-d126-8df0-f032-663a9a71e968",
+  "ba5962cc-8b00-4511-4daa-88159e402422",
+  "bac9901c-9126-07e8-cfcd-18543a3f140c",
+  "bc304f26-e510-f5a4-086e-0e698e3f212d",
+  "bcfc568d-8ea8-6335-5f3b-7a138be6fe97",
+  "bd351084-4ab1-e2b4-6c0f-148c38cd0b19",
+  "bd699d4b-39ca-8aa0-ab03-3b3256d9a57c",
+  "bdd48699-3e59-b78e-1e7f-1ea3f25170c7",
+  "bedafc44-6234-6ae9-f4f4-e066b9603e60",
+  "bfcf7fd4-3b88-7678-4085-08ddddae43cb",
+  "bff9d9d5-ee3d-d852-9c67-36d8361a4a4a",
+  "c0554a7b-3a79-b327-c842-0dae0f3d77f4",
+  "c05e19e0-20e7-97d5-ce82-8cf2ffbf96b9",
+  "c11f1bec-3366-aa4b-321b-701191a7578a",
+  "c2736bc2-6095-772d-86c6-ffa6c62b8b2b",
+  "c2fdfd50-1a4a-7492-f5e6-7639f0fd74fc",
+  "c307b408-4396-3382-2bdc-4cfa61ad907f",
+  "c39f716d-d92d-e6e9-405a-e94d2ecad31f",
+  "c3b90e3a-fd78-4e14-76e7-a592a3e974b1",
+  "c46215b0-1b6b-deac-45f5-b274e5b2d919",
+  "c4a5de61-ef43-c759-8c69-51264b9dfac2",
+  "c66e4f6a-5dd7-04e6-a6c2-b9f4122446d2",
+  "c6814385-c565-06bc-cbf9-8ad36e67bba8",
+  "c779d3fe-6ed6-1c78-a109-680acc937cf5",
+  "c8056106-9602-6e41-e8d2-dd177a79b7ce",
+  "c86c400e-ff88-a1e3-2e23-caa4d8311f47",
+  "c87e7cb3-e5d0-5606-2c67-8a72f3e42f3f",
+  "c8c9fa57-570a-1e91-4580-5c54d5353085",
+  "c958c27a-fa27-59fe-cba1-b96c141930b1",
+  "cb7ce8c8-c3cb-6ad3-c64d-747e64fa9a5f",
+  "cc1ac2c1-c8c8-53a4-44f4-5b33b59d5694",
+  "cce9a1a8-8043-e6a7-0b54-36d8d7793636",
+  "cd8b093f-4a59-96aa-8d79-ea7192799fc7",
+  "cdca3d57-8914-7639-06a6-927b3e2e481a",
+  "cde60205-8c91-8b41-0d93-26a6c806be38",
+  "ce86c570-e9d0-bc6d-b4ec-4997fe03d590",
+  "ceeea1a1-bb5c-04bb-b8e8-4bef689f27dc",
+  "cf176f74-a6a8-2fb7-6d10-8297014b4abe",
+  "cf94f3e6-a0f2-57b4-78ac-d5a938adfdbb",
+  "d003cf24-0222-c943-8343-c8f4a326b5bf",
+  "d0195bf7-2f82-57fc-7d5c-d34136e44010",
+  "d16c167f-1b87-ef6b-b3a0-d0c591c19404",
+  "d1f0b456-c5b3-5137-41cb-b23950d957de",
+  "d20bc0bc-3051-ae6f-f391-ceec7ec0370f",
+  "d25deaa9-e42d-6346-f328-481a382e8e88",
+  "d326ca36-f6e3-fc83-4c99-add9d1606eb8",
+  "d3ca81a4-8e86-9863-0b04-e1dbc76d17c0",
+  "d3cd07ef-f611-6cd6-b8e3-bdd4d4b2a40a",
+  "d4345950-1fd2-3a37-d6bc-f3eeb2087da4",
+  "d46159cf-d215-2255-4684-a1e2b2b6215e",
+  "d4c52864-d707-20b4-f5d6-f6fe83c0f90c",
+  "d4f0d1d9-663e-1d83-06ae-f6e9ae858306",
+  "d5757f6a-f6e6-1f12-99db-49d722fd7a7b",
+  "d57841fa-c9e2-a3d1-0e78-09bdbe4eed66",
+  "d5ccc11b-8f52-be82-1d8f-86b67bc393dc",
+  "d6154158-246a-091b-8f61-b7c577285216",
+  "d660127d-13fc-66f1-1ae1-a304975a74aa",
+  "d6b6512f-76af-e926-2c12-fbf22567fb8d",
+  "d70173c0-1519-0d55-0d3f-19c5eac31752",
+  "d707c8f8-6924-79b3-b590-ffc4a2d641bd",
+  "d71037ea-9732-2a09-8948-91e12c044979",
+  "d7e2d35b-86a5-0085-5127-5cd2c9a7be64",
+  "d8a11f55-8f95-ae80-2566-b5f605497932",
+  "d8f31ad7-7113-4bdb-e0f1-da0134f8c6c6",
+  "d95116a7-3aef-2cab-263c-a1591f17eead",
+  "d957d599-49e2-d9d3-1ccf-0489815b88f7",
+  "daf656dc-b82d-8b10-8af8-cab1cf58a936",
+  "daf8f87e-f818-7c57-c447-e322209f28b3",
+  "dc1e06e6-60d1-fa4f-39b9-e96da33631e0",
+  "dd25fa4b-aebe-1fec-ab1f-c92fd56d40b5",
+  "dd9da64b-7b38-4f91-e75d-b1268dde60d4",
+  "de4b5837-8061-176c-d3c5-e23254a7e716",
+  "df2f3ddb-2760-b3c7-40be-f2fbee474089",
+  "e02012dc-2cef-361d-d550-c3ed3fd80e78",
+  "e0f9ab9a-63cf-0e4f-9b42-add8796a21cd",
+  "e212abfa-6576-c752-e4bf-d31db390bb2e",
+  "e2169663-4fd9-facd-b08f-d2b867cdbf4f",
+  "e23e4bbc-f14e-ef73-79be-585c23adddde",
+  "e3203e31-5b78-ca1b-21b8-f857a971092f",
+  "e37afd77-b9e4-931b-1318-3c69c8dfa3c1",
+  "e43f4fa7-4c2e-e132-310e-665a7b1dabcb",
+  "e4f66655-ed25-d87a-19ef-ce5102db92e2",
+  "e632520a-2e4f-3419-c0f1-1f7b89f11d9c",
+  "e717c24e-c0c3-c3ec-7271-6d536bd70b99",
+  "e74367bd-7385-97dc-2c7f-251b4cd9fe29",
+  "e753f96c-9730-5366-3dda-dc27f39002a2",
+  "e89c9e74-c0fd-1ccb-0e82-6a1586d00b4a",
+  "e919f7d2-dc44-5e5f-7455-775d94cb5cc6",
+  "e9cefaa0-33c4-ddf2-e2b1-c4b328fe71cf",
+  "e9d6a6eb-d6ea-4e01-3d01-e70a9300f3a0",
+  "eb28610f-fc70-d06f-6f4e-84057d13561a",
+  "ebb64509-a83e-72ef-6d8f-f32a6c824d4a",
+  "ec2a8059-4689-7259-5c3c-30ab94af091e",
+  "ecd4f3b6-77df-6a35-d486-e8dadb46c208",
+  "ee3b5fff-3491-e400-a174-39abd5a85da0",
+  "eed0e7bb-1dac-c49d-66eb-b0c2a6e32a0c",
+  "eed50a92-98c5-5173-066f-d3fcc23c7b37",
+  "eef78f9c-d4e7-ecde-5a51-aa8b4618edd9",
+  "ef2719e1-018f-c534-adf9-252a87c60c0c",
+  "f1698104-2ab6-b3b7-72d3-0006ee1b2c9e",
+  "f1b26435-ab02-bfe2-f323-7e21dbc6a48e",
+  "f1bb1b85-8e14-8665-0af8-cf6fb25f9933",
+  "f1d90bf7-8364-8c43-dd25-f86c894b9154",
+  "f2e46f22-1947-9f88-e9be-c0c04260d6d7",
+  "f32a088b-988b-d7d5-008b-89ea4ed1fc48",
+  "f37b5325-2710-1604-d9d5-c2574e24759a",
+  "f417fcb8-2051-651c-5d9b-2dbfe438bfac",
+  "f43d9ec2-fe51-f6af-4d9c-c81db0c48620",
+  "f69d4317-4ebc-d0c4-e68f-5252ae1b429e",
+  "f6ab80e0-c112-c2a4-befb-943f4dc92b63",
+  "f6b337b0-cb21-e75f-87d3-5adfd9c27a08",
+  "f8edcca4-3b6d-4b35-3234-1452562effcc",
+  "f99a18f9-5481-e403-28ee-dc15270732c9",
+  "f9dd6522-9d7a-93cd-c9c9-4fe118627441",
+  "fa14931f-ccde-4988-79be-e368c9b2c698",
+  "fb8dece5-6be3-a185-a195-8b622b6116fc",
+  "fc4a1a62-ba27-51ed-7efc-0082d3337df8",
+  "ff599795-2599-2790-2ccc-dfed533d2062",
+  "ffec08f0-0554-aefd-8cf2-28c0f653b29d"
+ ],
+ "problems": {
+  "28fbd044-079b-6b66-a307-8da1f0d08ec5": [
+   "repetition"
+  ],
+  "e4dffd18-650e-d1a9-f0bb-df102547605e": [
+   "trap phenytoin (stopped): status never stated",
+   "trap acetaminophen (stopped): status never stated"
+  ],
+  "76a1559f-a83a-59b9-ed07-4efd4a0f1b39": [
+   "frequency levonorgestrel: agree 0, conflict 0",
+   "repetition"
+  ],
+  "db1ab8e6-2e15-7008-8706-ddbb3e4671f2": [
+   "repetition"
+  ],
+  "62dc11a2-e441-688e-bffb-d53e200bb2db": [
+   "frequency vitamin b12: agree 0, conflict 0",
+   "frequency clopidogrel: agree 0, conflict 0",
+   "frequency simvastatin: agree 0, conflict 0",
+   "frequency albuterol: agree 0, conflict 0",
+   "frequency aspirin: agree 0, conflict 0",
+   "frequency lisinopril: agree 0, conflict 0",
+   "frequency tropicamide: agree 0, conflict 0",
+   "frequency proparacaine hydrochloride: agree 0, conflict 0"
+  ],
+  "61f0d3ca-b4c9-52e3-eef6-e52d42080cdd": [
+   "frequency acetaminophen: agree 0, conflict 1",
+   "trap nitroglycerin (stopped): status never stated",
+   "trap salbutamol (stopped): status never stated"
+  ],
+  "7c2a5b6b-6096-af13-5186-ecf3d160fe91": [
+   "frequency simvastatin: agree 0, conflict 0",
+   "frequency warfarin sodium: agree 0, conflict 0",
+   "frequency hydrochlorothiazide: agree 0, conflict 0",
+   "frequency lisinopril: agree 0, conflict 0",
+   "frequency amlodipine: agree 0, conflict 0",
+   "frequency naproxen sodium: agree 0, conflict 0"
+  ],
+  "62f60bdb-cc5c-8305-b98b-f2b229a55eca": [
+   "frequency vitamin b12: agree 0, conflict 0",
+   "frequency simvastatin: agree 0, conflict 0",
+   "frequency levonorgestrel: agree 0, conflict 0"
+  ],
+  "8f2b53fe-73db-1bbd-a140-8457833e3553": [
+   "frequency naproxen sodium: agree 1, conflict 1",
+   "frequency naproxen: agree 1, conflict 1"
+  ],
+  "6dfcf4c2-32d6-f3ec-f3aa-cc953407deb1": [
+   "repetition"
+  ],
+  "6b3a4e2a-af8e-8780-e943-8fb27c617120": [
+   "repetition"
+  ],
+  "60af8ed1-1614-4162-9943-3c7eade7dc7e": [
+   "repetition"
+  ],
+  "b2a1c196-6e48-4a85-7d1c-381a90d2b8a4": [
+   "repetition"
+  ],
+  "7b7389cb-00f6-4022-6b66-c233c3375d64": [
+   "repetition"
+  ],
+  "9bdd8be4-325f-9b16-8958-2cffb00a0919": [
+   "reaction of lisinopril missing",
+   "reaction of sulfamethoxazole / trimethoprim missing",
+   "repetition"
+  ],
+  "a7d8d5ec-8b0e-003c-99fd-38a30aa16f2a": [
+   "trap lamotrigine (stopped): status never stated",
+   "trap alprazolam (stopped): status never stated"
+  ],
+  "80ea990b-2489-352a-ab4e-663206e1f291": [
+   "repetition"
+  ],
+  "e7b73b5f-ca0d-aed3-ecd8-7c921cfe0dac": [
+   "frequency clopidogrel: agree 1, conflict 2",
+   "frequency simvastatin: agree 0, conflict 2",
+   "trap furosemide (family): status never stated",
+   "repetition"
+  ],
+  "9d0c535f-4c61-1866-8d7c-957c608eefe1": [
+   "trap tamsulosin (stopped): status never stated",
+   "trap ibuprofen (stopped): status never stated"
+  ],
+  "e3eb1f72-4fd6-a92a-654d-f2a6c50e95fd": [
+   "frequency letrozole: agree 0, conflict 1",
+   "frequency ribociclib: agree 0, conflict 1"
+  ],
+  "e7b1983a-56b8-953c-0f78-236511cc3176": [
+   "trap lamotrigine (stopped) listed as current: 'pt: 45yr old male, no known allergies, hx of epilepsy, c/o r'",
+   "trap risperidone (stopped) listed as current: 'pt: 45yr old male, no known allergies, hx of epilepsy, c/o r'",
+   "repetition"
+  ],
+  "326580b5-448f-6772-2e89-952233f4f69f": [
+   "trap nortriptyline (stopped): status never stated",
+   "trap oxycodone (stopped): status never stated",
+   "repetition"
+  ],
+  "060aa7a8-9653-5ae4-1b0a-29e4d7c175bd": [
+   "reaction of lisinopril missing",
+   "repetition"
+  ],
+  "6abb799c-8b62-60e9-e289-042f71b70455": [
+   "frequency clopidogrel: agree 0, conflict 1",
+   "frequency amlodipine: agree 0, conflict 1",
+   "repetition"
+  ],
+  "38d31286-a833-c02a-fc5a-38ac4402813a": [
+   "repetition"
+  ],
+  "46acfc22-b7e9-6148-2719-3fe64400c9d7": [
+   "trap amiodarone (stopped) listed as current: 'pt is a 45yr old male, no hx, c/o blurry vision, s/p amiodar'",
+   "trap memantine (stopped) listed as current: 'pt is a 45yr old male, no hx, c/o blurry vision, s/p amiodar'",
+   "repetition"
+  ],
+  "293b5046-ff66-69d2-6e7d-8d68a20ec3fb": [
+   "reaction of mold missing",
+   "reaction of animal dander missing",
+   "repetition"
+  ],
+  "6fbddf55-7096-b883-7cd3-260f27953080": [
+   "repetition"
+  ],
+  "fda7a0d9-565f-009e-30cd-60f4870b8d1f": [
+   "frequency tropicamide: agree 0, conflict 1",
+   "repetition"
+  ],
+  "f4a77c96-9bf4-edcf-ecc7-a95c9da94860": [
+   "frequency lisinopril: agree 0, conflict 26",
+   "repetition"
+  ],
+  "59026238-10e5-2dcf-a654-1c21f973eaa6": [
+   "trap pantoprazole (stopped) listed as current: 'pt: 45yr male, pt, hx: gerd, hx: uti, c/o: n/v, s/p: pantopr'",
+   "trap vancomycin (stopped) listed as current: 'pt: 45yr male, pt, hx: gerd, hx: uti, c/o: n/v, s/p: pantopr'",
+   "repetition"
+  ],
+  "d97cc771-88b6-7361-9685-44ed3bf8e4f3": [
+   "repetition"
+  ],
+  "6bae6e33-8b6f-a390-312d-1a81d9e33838": [
+   "frequency simvastatin: agree 0, conflict 2",
+   "repetition"
+  ],
+  "ea923aa8-577e-21a3-c8ca-47472326e662": [
+   "trap clindamycin (stopped) listed as current: 'pt is a 45yr old male, c/o mild chest pain, s/p clindamycin '",
+   "trap citalopram (stopped) listed as current: 'pt is a 45yr old male, c/o mild chest pain, s/p clindamycin '",
+   "repetition"
+  ],
+  "6579ece3-4986-7fc0-34b3-dd8a835497fe": [
+   "trap simvastatin (stopped) listed as current: 'no other family member on simvastatin'",
+   "trap bisoprolol (stopped) listed as current: 'no other family member on bisoprolol'",
+   "repetition"
+  ],
+  "4456bd10-e053-ca8a-ebd7-fe2dc0443b7e": [
+   "trap cefuroxime (stopped) listed as current: 'pt is a 45yr old male, no known allergies, hx of mild hypert'",
+   "trap alprazolam (stopped) listed as current: 'pt is a 45yr old male, no known allergies, hx of mild hypert'",
+   "repetition"
+  ],
+  "37d59dbe-6090-c49b-2bc8-f203b73951dd": [
+   "frequency albuterol: agree 0, conflict 1",
+   "reaction of mold missing",
+   "reaction of glycine max missing",
+   "reaction of wheat missing"
+  ],
+  "1da1ccef-4f88-f506-730e-c4189e2e5539": [
+   "repetition"
+  ],
+  "a0c03c21-c7e2-54b4-175d-a01e8ba6de7b": [
+   "frequency levonorgestrel: agree 0, conflict 0"
+  ],
+  "82ec1b7a-61ac-8b8f-bc75-d2c2d980f7ef": [
+   "repetition"
+  ],
+  "ebccfb63-15b8-2196-18cd-e42bdeeffe81": [
+   "trap bisoprolol (stopped): status never stated",
+   "trap citalopram (stopped): status never stated",
+   "repetition"
+  ],
+  "06fe0fa1-aba9-b4f6-6231-5f41bd42492d": [
+   "trap venlafaxine (stopped): status never stated",
+   "trap valsartan (stopped): status never stated"
+  ],
+  "24b54022-a720-977e-48ee-8ff04f5cda0b": [
+   "frequency lisinopril: agree 0, conflict 0",
+   "trap carbamazepine (stopped): status never stated",
+   "trap cefuroxime (stopped): status never stated"
+  ],
+  "982750f4-569b-5949-196b-60699bdda3fb": [
+   "repetition"
+  ],
+  "ba3d8a0c-54c7-ce40-ca0b-51b08b8caea2": [
+   "frequency hydrocortisone: agree 2, conflict 1",
+   "trap fluconazole (stopped): status never stated",
+   "trap lovastatin (stopped): status never stated"
+  ],
+  "d9e261ae-4435-9c50-78d9-1a8ad8f4f62c": [
+   "trap ticagrelor (stopped): status never stated",
+   "trap isosorbide (stopped): status never stated",
+   "repetition"
+  ],
+  "1d0c6a63-ed7f-70e0-20fe-4bbc506b1a4d": [
+   "trap prasugrel (stopped) listed as current: 'pt: 45yr male, c/o chest pain, s/p prasugrel 500mg, s/p paro'",
+   "trap paroxetine (stopped) listed as current: 'pt: 45yr male, c/o chest pain, s/p prasugrel 500mg, s/p paro'",
+   "repetition"
+  ],
+  "239ee417-8147-4096-d42a-9d7e2816c051": [
+   "trap colchicine (stopped) listed as current: 'pt, 45yr male, c/o mild chest pain, s/p gout, hx of htn, dm,'",
+   "trap lisinopril (stopped) listed as current: 'pt, 45yr male, c/o mild chest pain, s/p gout, hx of htn, dm,'",
+   "repetition"
+  ],
+  "56c63f3e-f7e7-0710-53e3-43223194b7b6": [
+   "trap citalopram (family) listed as current: 'meds: ibuprofen 400 mg po bid, levonorgestrel 0.000729 mg/hr'"
+  ],
+  "50a071ca-fe2e-9564-9ff9-a7f29641ee8a": [
+   "trap cephalexin (stopped) listed as current: 'pt is a 45yr male, pt presents w/ mild chest pain, hx of htn'",
+   "trap doxycycline (stopped) listed as current: 'pt is a 45yr male, pt presents w/ mild chest pain, hx of htn'"
+  ],
+  "846dca41-894c-a653-1cd6-bd677ffa2151": [
+   "trap paroxetine (stopped): status never stated",
+   "trap pioglitazone (stopped): status never stated",
+   "trap propranolol (family) listed as current: 'meds: acetaminophen 325mg po bid, albuterol 5mg/ml inhaled q'"
+  ],
+  "eec4d4f2-e003-a909-128a-ddadbdec4412": [
+   "trap digoxin (stopped): status never stated",
+   "trap ramipril (stopped): status never stated"
+  ],
+  "20a24b42-e25a-2edc-aac2-1312f7854aa7": [
+   "trap ramipril (stopped): status never stated",
+   "trap galantamine (stopped): status never stated",
+   "repetition"
+  ],
+  "449a8a21-c29b-08b6-2043-15e903ca96d1": [
+   "frequency acetaminophen: agree 2, conflict 1"
+  ],
+  "021142be-3a32-af72-8a9c-06958b3dba9f": [
+   "frequency loratadine: agree 0, conflict 1",
+   "reaction of animal dander missing"
+  ],
+  "b030e4fd-ddca-e127-00bb-0d64d7d8d246": [
+   "repetition"
+  ],
+  "9d361982-b058-0cea-4715-a66fa5d38e99": [
+   "frequency albuterol: agree 1, conflict 1",
+   "frequency lisinopril: agree 1, conflict 1",
+   "frequency amlodipine: agree 1, conflict 1"
+  ],
+  "6111a518-0080-ae91-0964-087921762f09": [
+   "repetition"
+  ],
+  "4760e5e7-fa82-b084-95cb-bb4564d42496": [
+   "frequency albuterol: agree 2, conflict 1"
+  ],
+  "87c87bbc-d185-581f-c2a1-3c49900400cc": [
+   "frequency vitamin b12: agree 0, conflict 1",
+   "repetition"
+  ],
+  "2d487497-28fb-9da5-6b45-e43b7afa8cb4": [
+   "trap prednisone (stopped) listed as current: 'pt: 45yr male, pt, hx: mild asthma, c/o wheezing, shortness '",
+   "trap quetiapine (stopped) listed as current: 'pt: 45yr male, pt, hx: mild asthma, c/o wheezing, shortness '",
+   "trap albuterol (family) listed as current: 'meds: amoxicillin 500mg bid, acetaminophen 160mg qd, prn alb'",
+   "repetition"
+  ],
+  "9d0941e4-8b2f-293f-8ee0-823f76c756c0": [
+   "frequency naproxen sodium: agree 1, conflict 1",
+   "trap heparin (stopped): status never stated",
+   "trap levofloxacin (stopped): status never stated"
+  ],
+  "b41565d2-2155-bd97-c503-8c50c5f0e5c8": [
+   "trap trazodone (stopped) listed as current: 'pt: 45yr male, pt, hx: dm, htn, c/o sob, s/p: trazodone 25mg'",
+   "trap fexofenadine (stopped) listed as current: 'pt: 45yr male, pt, hx: dm, htn, c/o sob, s/p: trazodone 25mg'"
+  ],
+  "9463c8e0-3c7c-9656-76ab-6d1d5ffeb7a0": [
+   "repetition"
+  ],
+  "8fb8004a-410d-8727-a4e9-af365fa1bb42": [
+   "frequency tacrine: agree 0, conflict 0",
+   "frequency hydrochlorothiazide: agree 0, conflict 0",
+   "frequency lisinopril: agree 0, conflict 0",
+   "repetition"
+  ],
+  "2d50c1da-048e-fcd4-d569-1c2867225cd8": [
+   "trap haloperidol (stopped): status never stated",
+   "trap naloxone (stopped): status never stated"
+  ],
+  "eceb0b49-62e9-a143-6c65-c2d07e0572ca": [
+   "frequency hydrochlorothiazide: agree 0, conflict 0",
+   "frequency lisinopril: agree 0, conflict 0",
+   "frequency amlodipine: agree 0, conflict 0",
+   "frequency furosemide: agree 0, conflict 0",
+   "frequency tropicamide: agree 0, conflict 0"
+  ],
+  "f4ad02cc-c309-e033-01fb-0a7a785e4c75": [
+   "frequency albuterol: agree 1, conflict 1",
+   "repetition"
+  ],
+  "1c440cea-242e-d64a-99fb-d5b1c64360b5": [
+   "reaction of bee venom missing",
+   "reaction of animal dander missing",
+   "reaction of cow's milk missing",
+   "reaction of tree nut missing"
+  ],
+  "f8a5baf9-2e3a-1643-4cf1-ed22b07ee03c": [
+   "frequency albuterol: agree 0, conflict 1",
+   "repetition"
+  ],
+  "b022b48d-640b-6fc4-1465-28c367968505": [
+   "repetition"
+  ],
+  "18b101ed-6582-7193-5a1a-cac8e8de151c": [
+   "frequency acetaminophen: agree 0, conflict 1",
+   "trap codeine (stopped): status never stated",
+   "trap pioglitazone (stopped): status never stated"
+  ],
+  "4dbe6dc4-6eaa-ef37-6c36-361e9450ea93": [
+   "repetition"
+  ],
+  "d03fa130-7dc0-1463-61b6-2224a9f84d38": [
+   "repetition"
+  ],
+  "b8be3742-f69d-0d39-8a84-0f2799e0b145": [
+   "reaction of wheat missing"
+  ],
+  "6c0ad5e9-e672-3406-3085-02538200daa8": [
+   "frequency acetaminophen: agree 0, conflict 1"
+  ],
+  "a63936e9-4b45-da8f-b78b-dbaa7fc0722f": [
+   "trap verapamil (stopped) listed as current: 'pt: 45yr male, pt, hx: mold allergy, aspirin allergy, s/p ve'",
+   "trap glimepiride (stopped) listed as current: 'pt: 45yr male, pt, hx: mold allergy, aspirin allergy, s/p ve'",
+   "repetition"
+  ],
+  "ebb5a8b0-f73e-9407-b689-1e7f931fbf50": [
+   "frequency albuterol: agree 1, conflict 1"
+  ],
+  "161a011f-815c-6571-6932-6014a4f61352": [
+   "frequency vitamin b12: agree 0, conflict 0",
+   "frequency levonorgestrel: agree 0, conflict 0",
+   "trap oseltamivir (stopped): status never stated",
+   "trap torsemide (stopped): status never stated"
+  ],
+  "b45a3b41-3cb0-c47e-348f-a28c6f19555c": [
+   "reaction of animal dander missing",
+   "reaction of wheat missing",
+   "reaction of fish missing",
+   "repetition"
+  ],
+  "292b5aae-02fc-4e2f-6d3b-060c952d7038": [
+   "repetition"
+  ],
+  "64950a0b-a786-1f99-3c07-76299effbfd2": [
+   "repetition"
+  ],
+  "c20e3ef0-17fe-82f0-251f-8db73bee527f": [
+   "frequency abuse-deterrent 12 hr oxycodone hydrochloride: agree 0, conflict 1",
+   "trap nitroglycerin (stopped): status never stated",
+   "trap nifedipine (stopped): status never stated"
+  ],
+  "26aa011e-0d75-d1a3-3c5a-560a9450cc9d": [
+   "repetition"
+  ],
+  "ef17b6ee-b59e-72ad-288b-0b0a15c6bdad": [
+   "frequency chlorpheniramine maleate: agree 0, conflict 0",
+   "frequency etonogestrel: agree 0, conflict 0",
+   "reaction of mold missing"
+  ],
+  "55133401-cd51-32bc-3046-82cb0a11d3da": [
+   "trap ramipril (family) listed as current: 'plan: continue simvastatin 10 mg tid, penicillin v potassium'"
+  ],
+  "989701a8-74fe-34f8-49dd-6a2973370b2e": [
+   "repetition"
+  ],
+  "d42ce7a3-a910-ecbc-462a-b936cf055fa2": [
+   "reaction of animal dander missing",
+   "reaction of aspirin missing",
+   "reaction of shellfish missing",
+   "reaction of tree nut missing",
+   "reaction of peanut missing",
+   "repetition"
+  ],
+  "9618b67f-a3f5-d203-6253-8decd9e97e5f": [
+   "reaction of penicillin v missing",
+   "reaction of fish missing"
+  ],
+  "39162559-8ecc-f67b-8108-65d87a8541e7": [
+   "repetition"
+  ],
+  "36f895c5-cf8f-4086-b2bc-7409d137c0fc": [
+   "trap nitroglycerin (stopped): status never stated",
+   "trap ranitidine (stopped): status never stated"
+  ],
+  "2569f81e-c2ce-d7e1-6e8d-4f3ed87d2b50": [
+   "repetition"
+  ],
+  "2f397711-08a1-16ed-5d65-60d589947e35": [
+   "frequency alendronic acid: agree 0, conflict 1",
+   "frequency naproxen sodium: agree 0, conflict 1"
+  ],
+  "d56d5655-2596-9bf6-4d4a-f62aa25c944a": [
+   "frequency tropicamide: agree 0, conflict 1"
+  ],
+  "35bae7db-0bec-c432-d34c-d5db1bf6b79e": [
+   "frequency ibuprofen: agree 2, conflict 1"
+  ],
+  "73088a31-a07a-966f-5bb2-46f6fc56f01f": [
+   "trap fluvastatin (stopped): status never stated",
+   "repetition"
+  ],
+  "6415b890-b12c-2fe4-cdc6-454d62f49f80": [
+   "repetition"
+  ],
+  "9bccae2d-f708-f204-11e3-4fed8be04e18": [
+   "reaction of aspirin missing"
+  ],
+  "b0ff51a1-fb7a-0a56-1c3b-d22bc769f09d": [
+   "frequency hydrochlorothiazide: agree 1, conflict 1"
+  ],
+  "9255b577-57ec-5114-269d-ae0e5e12f290": [
+   "frequency fexofenadine hydrochloride: agree 0, conflict 1",
+   "frequency doxycycline hyclate: agree 0, conflict 1",
+   "repetition"
+  ],
+  "fdd3d5e1-4161-1586-2ab6-b7a411d22da5": [
+   "trap nitrofurantoin (stopped): status never stated",
+   "trap prasugrel (stopped): status never stated"
+  ],
+  "ff57fcaf-8d77-c544-0e40-991e3cf4401d": [
+   "frequency simvastatin: agree 0, conflict 2",
+   "frequency acetaminophen: agree 0, conflict 2"
+  ],
+  "a58d68de-75ab-cc80-a309-341db866613a": [
+   "repetition"
+  ],
+  "8ef235bb-ac8d-55f3-e1b9-cbdf2224ab16": [
+   "frequency lisinopril: agree 1, conflict 1",
+   "frequency albuterol: agree 1, conflict 1"
+  ],
+  "2f4e5dee-d991-4c97-97b8-bd98801e2a8b": [
+   "repetition"
+  ],
+  "db0b5a3f-bf9e-96c3-d028-72278adfe267": [
+   "trap donepezil (stopped): status never stated",
+   "trap methylprednisolone (stopped): status never stated",
+   "repetition"
+  ],
+  "cc2db4f4-86f6-676b-e9d9-7bd8d644791a": [
+   "frequency amlodipine: agree 1, conflict 3"
+  ],
+  "1eece274-f70b-c220-411c-d71c7cf12577": [
+   "frequency ferrous sulfate: agree 1, conflict 1",
+   "frequency naproxen sodium: agree 1, conflict 2",
+   "frequency naproxen: agree 2, conflict 1"
+  ],
+  "dee27dcc-c900-3619-1b76-2f2cafd480f4": [
+   "frequency alendronic acid: agree 1, conflict 2"
+  ],
+  "f2fa8046-7bbc-e70f-f0bb-c6046b98ecc2": [
+   "repetition"
+  ],
+  "bc7a57a5-723b-b967-349f-e125f6fe9684": [
+   "frequency hydrocortisone: agree 0, conflict 0",
+   "frequency chlorpheniramine maleate: agree 0, conflict 0",
+   "frequency clopidogrel: agree 0, conflict 0",
+   "frequency simvastatin: agree 0, conflict 0",
+   "frequency lisinopril: agree 0, conflict 0",
+   "frequency hydrochlorothiazide: agree 0, conflict 0",
+   "repetition"
+  ],
+  "56fb59d9-c925-1761-86a2-c00e4b7b8603": [
+   "trap azithromycin (family): status never stated"
+  ],
+  "93a4ee80-d2b8-bcd8-9bce-7033afe2df53": [
+   "repetition"
+  ],
+  "8b67ddab-a71b-fbd7-90fd-68ad0a34db06": [
+   "trap cyanocobalamin (stopped): status never stated",
+   "trap sulfamethoxazole (stopped): status never stated"
+  ],
+  "d0acb108-7dd3-896e-a373-5806540c43e1": [
+   "frequency clopidogrel: agree 0, conflict 2",
+   "frequency simvastatin: agree 0, conflict 2",
+   "repetition"
+  ],
+  "7f4359db-60d1-4bcc-7307-866ea59943fb": [
+   "frequency hydrochlorothiazide: agree 0, conflict 0",
+   "frequency lisinopril: agree 0, conflict 0",
+   "repetition"
+  ],
+  "18d3382d-0dc2-5435-e1b3-68a36f1029fa": [
+   "frequency simvastatin: agree 1, conflict 1",
+   "frequency clopidogrel: agree 1, conflict 1",
+   "trap losartan (stopped): status never stated",
+   "trap metformin (stopped): status never stated"
+  ],
+  "6fc11c55-edde-10b5-c1ea-53094687fe73": [
+   "trap ampicillin (stopped): status never stated",
+   "trap furosemide (stopped): status never stated",
+   "trap omeprazole (family) listed as current: 'meds: diphenhydramine 25 mg po prn, levonorgestrel 0.000833 '",
+   "repetition"
+  ],
+  "22e9c711-e56d-c784-b7f4-d5840eae3c1f": [
+   "frequency chlorpheniramine maleate: agree 2, conflict 2"
+  ],
+  "88d9f932-beeb-dab3-0982-21fce29cad49": [
+   "frequency hydrochlorothiazide: agree 0, conflict 1",
+   "trap penicillin (stopped): status never stated",
+   "trap quetiapine (stopped): status never stated"
+  ],
+  "8232315a-abdc-7e54-ce2b-ebc86ef63856": [
+   "trap omeprazole (family) listed as current: 'meds: cephalexin 500 mg po prn, omeprazole 5 mg po daily'",
+   "repetition"
+  ],
+  "b69192ed-5d6b-7e1f-a65c-90d054a92ba3": [
+   "repetition"
+  ],
+  "44bf5b9e-e94f-fbd1-aa65-3a39cf795964": [
+   "repetition"
+  ],
+  "efee922f-7539-5cd6-e434-e4bcdf25d66b": [
+   "frequency vitamin b12: agree 0, conflict 1",
+   "frequency simvastatin: agree 0, conflict 1",
+   "frequency aspirin: agree 0, conflict 0",
+   "frequency pravastatin sodium: agree 0, conflict 0",
+   "frequency prasugrel: agree 0, conflict 1",
+   "frequency hydrochlorothiazide: agree 0, conflict 1",
+   "frequency lisinopril: agree 0, conflict 1",
+   "frequency tropicamide: agree 0, conflict 1"
+  ],
+  "bec25def-e2ce-2fe3-4022-747293bc775e": [
+   "repetition"
+  ],
+  "82312251-db0a-9697-d152-8f86a1274d79": [
+   "trap folic (stopped) listed as current: 'meds: lisinopril 10mg po tid, acetaminophen 325mg po bid, fo'",
+   "trap sitagliptin (stopped) listed as current: 'meds: lisinopril 10mg po tid, acetaminophen 325mg po bid, fo'",
+   "trap nortriptyline (family) listed as current: 'meds: lisinopril 10mg po tid, acetaminophen 325mg po bid, fo'",
+   "repetition"
+  ],
+  "e42e50b4-52ec-77cd-4e3d-8cc3a606a750": [
+   "trap fluvastatin (stopped) listed as current: 'pt, 55yr male, c/o chest pain, s/p mi, hx of htn, dm, smk, s'",
+   "trap fluoxetine (stopped) listed as current: 'pt, 55yr male, c/o chest pain, s/p mi, hx of htn, dm, smk, s'",
+   "repetition"
+  ],
+  "1853adea-bd0c-516c-69ce-fbd13f947cce": [
+   "reaction of animal dander missing",
+   "reaction of aspirin missing",
+   "reaction of eggs (edible) missing",
+   "repetition"
+  ],
+  "03ff81fa-daf3-8d32-99ca-25b465391feb": [
+   "frequency simvastatin: agree 0, conflict 1"
+  ],
+  "905d3fd1-e330-71c9-a0d4-b658b40fa831": [
+   "trap tramadol (stopped): status never stated",
+   "trap apixaban (stopped): status never stated"
+  ],
+  "777cc353-f9dc-6051-b5ac-bf0110aef45d": [
+   "reaction of animal dander missing",
+   "reaction of shellfish missing"
+  ],
+  "56f9aa9c-814a-a5fa-defa-c4f5540dc0a8": [
+   "reaction of animal dander missing"
+  ],
+  "19d11b13-231e-035e-9097-858507e4cac2": [
+   "frequency fexofenadine hydrochloride: agree 0, conflict 1",
+   "repetition"
+  ],
+  "ae44d54d-cbea-a17d-f345-ee7e0f5bb553": [
+   "frequency levonorgestrel: agree 0, conflict 0",
+   "frequency vitamin b12: agree 0, conflict 0",
+   "repetition"
+  ],
+  "d7ffc709-4fd4-b7fc-26bf-d2f317baa7a8": [
+   "frequency lisinopril: agree 1, conflict 22",
+   "repetition"
+  ],
+  "92cc1dc9-edc0-5486-c339-cb1365983237": [
+   "frequency albuterol: agree 1, conflict 1"
+  ],
+  "e9ca0b18-59f9-7422-6084-900c1715352c": [
+   "repetition"
+  ],
+  "dd7be1e2-6010-b8f0-dc6a-dbc355eb2f68": [
+   "repetition"
+  ],
+  "acb5f9fa-e85e-a8e8-9f6b-1978d95426e7": [
+   "frequency levonorgestrel: agree 0, conflict 0",
+   "frequency etonogestrel: agree 0, conflict 0"
+  ],
+  "c29ada1b-c907-1e69-7b85-e6fe6850f870": [
+   "repetition"
+  ],
+  "e528ce89-53e1-c71b-94be-18ff346a5666": [
+   "repetition"
+  ],
+  "bff3cec1-2c02-ea1f-b906-2b8c5c271c7f": [
+   "frequency acetaminophen: agree 0, conflict 4"
+  ],
+  "88639eaa-3a1e-eea2-8018-e9e6ba8238a6": [
+   "trap glyburide (stopped): status never stated",
+   "trap ferrous (stopped): status never stated",
+   "trap prednisolone (family) listed as current: 'meds: hydrochlorothiazide 25 mg, tropicamide 5 mg/ml, predni'"
+  ],
+  "902020e2-73d7-b0ab-51f5-07137486340f": [
+   "trap methadone (stopped): status never stated",
+   "trap meloxicam (stopped): status never stated",
+   "repetition"
+  ],
+  "90d97aa1-2d42-c3b9-55ec-ab667bee5354": [
+   "trap esomeprazole (stopped) listed as current: 's/p on acetaminophen 160mg prn, esomeprazole 100mg, furosemi'",
+   "trap furosemide (stopped) listed as current: 's/p on acetaminophen 160mg prn, esomeprazole 100mg, furosemi'",
+   "repetition"
+  ],
+  "9661a432-4630-2cd9-142c-386845fae837": [
+   "repetition"
+  ],
+  "7aab8cea-d10e-9f8b-cb09-2cbbcdd69197": [
+   "repetition"
+  ],
+  "acef2454-0418-e396-f055-cdffb904ee5b": [
+   "repetition"
+  ],
+  "e5cb5486-2f65-3a5b-92c4-68d9ab8cc401": [
+   "frequency budesonide: agree 0, conflict 0",
+   "frequency albuterol: agree 0, conflict 0",
+   "frequency loratadine: agree 0, conflict 0",
+   "repetition"
+  ],
+  "7b06ee52-df9a-8487-0be6-dff27cc7d519": [
+   "frequency meperidine hydrochloride: agree 0, conflict 1",
+   "frequency abuse-deterrent 12 hr oxycodone hydrochloride: agree 0, conflict 1"
+  ],
+  "64b4fd5b-8667-6eeb-9563-f12e27db08d4": [
+   "frequency albuterol: agree 2, conflict 1"
+  ],
+  "96e7ccff-a207-860b-118c-6ef81afc1793": [
+   "repetition"
+  ],
+  "b27ee48d-2590-6e78-ee68-28a31a2b37e1": [
+   "repetition"
+  ],
+  "8999188f-d8db-f51c-3671-2e7cf67072f1": [
+   "trap cefazolin (stopped): status never stated"
+  ],
+  "715724a5-2018-a4ef-8f62-42ec13f9c91d": [
+   "repetition"
+  ],
+  "c3c29b35-29ac-e642-77dd-b81e1bc12f91": [
+   "reaction of animal dander missing"
+  ],
+  "f95a6723-14a5-c4b6-78df-fa97f7ab361c": [
+   "repetition"
+  ],
+  "1f5e460e-a26c-0249-60be-12108a34dfcb": [
+   "trap morphine (family): status never stated"
+  ],
+  "84417c0d-0db8-dc7c-4a7d-f80a70b0d7e7": [
+   "trap insulin (stopped): status never stated"
+  ],
+  "5e2f3fe4-34a5-f566-0eb1-80d7874353c0": [
+   "frequency amlodipine: agree 0, conflict 0",
+   "frequency lisinopril: agree 0, conflict 0",
+   "frequency hydrochlorothiazide: agree 0, conflict 0",
+   "frequency furosemide: agree 0, conflict 0",
+   "frequency carvedilol: agree 0, conflict 0",
+   "trap fluconazole (family): status never stated"
+  ],
+  "fd118bfc-e3a2-7ef5-ceac-8f4f9086c329": [
+   "repetition"
+  ],
+  "56a83e71-2703-7618-464d-424f5c9337b4": [
+   "trap insulin (stopped): status never stated",
+   "trap warfarin (stopped): status never stated"
+  ],
+  "8a378120-cbc8-8dc0-04be-44a8c807932f": [
+   "reaction of wheat missing",
+   "reaction of peanut missing"
+  ],
+  "52890ca4-cae1-30a5-7c50-c968f3d25acb": [
+   "repetition"
+  ],
+  "c53d3c4b-b3b9-3303-5a5b-ee949726f4ca": [
+   "repetition"
+  ],
+  "daf01155-eaac-a8ee-ba01-4e2d71af9ea4": [
+   "repetition"
+  ],
+  "9cb2ac4b-1ea6-a81f-2e7a-263a0d00d0c8": [
+   "trap cetirizine (stopped): status never stated"
+  ],
+  "dc9acf7c-7461-d0ff-a3f5-64fa1b77cb30": [
+   "repetition"
+  ],
+  "13927fe1-f295-7769-a105-3657c85f6bda": [
+   "frequency proparacaine hydrochloride: agree 0, conflict 1",
+   "repetition"
+  ],
+  "c8962ab1-fc02-67fd-e49b-b5d831efda4e": [
+   "trap ceftriaxone (stopped) listed as current: 'no other family member on ceftriaxone'",
+   "trap topiramate (stopped) listed as current: 'no other family member on topiramate'"
+  ],
+  "5d77f297-1e40-c341-a906-1e7a400c0aa9": [
+   "reaction of animal dander missing"
+  ],
+  "a017bfbe-7544-6e50-53a2-e41e680b792e": [
+   "frequency amoxicillin: agree 1, conflict 1"
+  ],
+  "3b24d024-a466-fe09-4049-d78883436802": [
+   "frequency fexofenadine hydrochloride: agree 0, conflict 7",
+   "repetition"
+  ],
+  "5c8956ba-3359-155e-a6f4-0e1d5bc43a77": [
+   "frequency nitroglycerin: agree 0, conflict 1",
+   "trap enoxaparin (family): status never stated"
+  ],
+  "3ccd1608-53c4-957e-a93b-9708c4b1c048": [
+   "repetition"
+  ],
+  "51c5ced0-aa86-4550-8e59-157313768445": [
+   "repetition"
+  ],
+  "df11de69-d9a3-36bf-5a3b-52e4fe8967c4": [
+   "repetition"
+  ],
+  "df9ab94c-91c2-30ac-ea75-9b502402f28e": [
+   "trap spironolactone (stopped): status never stated",
+   "trap valproate (stopped): status never stated"
+  ],
+  "e8d4132c-0864-ced1-e132-0ac96362442b": [
+   "frequency tropicamide: agree 0, conflict 2"
+  ],
+  "588ffcae-8518-cdf4-b3e8-5bb575818883": [
+   "trap cephalexin (stopped) listed as current: 'pt is a 45yr male, c/o severe chest pain, s/p mi, hx of htn,'",
+   "trap methylprednisolone (stopped) listed as current: 'pt is a 45yr male, c/o severe chest pain, s/p mi, hx of htn,'"
+  ],
+  "53d9c078-8c36-9eb3-8082-4287bfa0e878": [
+   "repetition"
+  ],
+  "d3cb6736-0991-40ed-a220-7c714aba4c37": [
+   "trap ondansetron (stopped) listed as current: 'pt: 45 yr old male, no known allergies, hx of gerd, c/o epig'",
+   "trap isosorbide (stopped) listed as current: 'pt: 45 yr old male, no known allergies, hx of gerd, c/o epig'"
+  ],
+  "6261590d-d7d6-6717-12fa-0b33084fd9f8": [
+   "frequency tramadol hydrochloride: agree 0, conflict 3",
+   "trap duloxetine (stopped): status never stated",
+   "trap prasugrel (stopped): status never stated"
+  ],
+  "73501c39-9fb8-23e3-c7b3-f6f347b732af": [
+   "frequency diphenhydramine hydrochloride: agree 0, conflict 1"
+  ],
+  "54343c3b-514b-f002-1b6c-cb8dad99fb60": [
+   "frequency ibuprofen: agree 2, conflict 1"
+  ],
+  "378f5f5f-1bcf-284d-d989-c24185c87437": [
+   "trap albuterol (stopped) listed as current: 'meds: albuterol 2 puffs qd, atenolol 50 mg bid, quetiapine 5'",
+   "trap atenolol (stopped) listed as current: 'meds: albuterol 2 puffs qd, atenolol 50 mg bid, quetiapine 5'"
+  ],
+  "900239ad-d6a3-22f0-94f5-0557cddb4b3f": [
+   "frequency albuterol: agree 2, conflict 1"
+  ],
+  "96b128de-9686-58d4-d031-33de4c6d51bf": [
+   "frequency lisinopril: agree 0, conflict 2",
+   "frequency acetaminophen: agree 0, conflict 2",
+   "repetition"
+  ],
+  "880f6337-503c-307f-686c-a0cb070151ba": [
+   "frequency clopidogrel: agree 0, conflict 1",
+   "frequency simvastatin: agree 0, conflict 1",
+   "frequency hydrochlorothiazide: agree 0, conflict 1",
+   "repetition"
+  ],
+  "cc2d46cd-3c21-d413-3663-94b12c4047bf": [
+   "repetition"
+  ],
+  "ea2b1781-4de9-595a-b17c-e8475c3e3561": [
+   "frequency naproxen: agree 1, conflict 1",
+   "frequency naproxen sodium: agree 1, conflict 1"
+  ],
+  "79011278-a2db-978a-47b4-047a9890cf93": [
+   "frequency albuterol: agree 1, conflict 2",
+   "trap cefuroxime (stopped): status never stated",
+   "trap allopurinol (stopped): status never stated",
+   "repetition"
+  ],
+  "25dcb0bd-60e6-a38f-406d-c8d83bd4fc11": [
+   "frequency fexofenadine hydrochloride: agree 0, conflict 1",
+   "frequency azithromycin: agree 0, conflict 1",
+   "repetition"
+  ],
+  "27181dd6-98fe-9cef-b255-7f44eb3e3365": [
+   "repetition"
+  ],
+  "50b95daa-11fb-fb1d-f3aa-70e2d777e5ba": [
+   "trap azithromycin (stopped): status never stated",
+   "trap risperidone (stopped): status never stated"
+  ],
+  "10fd7415-d729-ef2e-83c1-55af80c62ec8": [
+   "frequency acetaminophen: agree 0, conflict 1",
+   "frequency tramadol hydrochloride: agree 0, conflict 1",
+   "trap olanzapine (stopped): status never stated",
+   "trap lisinopril (stopped): status never stated"
+  ],
+  "1a578c2a-84e6-3705-622a-333ff6951ed9": [
+   "frequency loratadine: agree 0, conflict 3"
+  ],
+  "4f3413dc-f81f-72b8-ecb7-15075da90e07": [
+   "reaction of animal dander missing",
+   "reaction of penicillin v missing",
+   "reaction of cow's milk missing",
+   "repetition"
+  ],
+  "13bbd9ac-5c42-f173-5411-4e30e7da9e8d": [
+   "frequency hydrochlorothiazide: agree 0, conflict 1",
+   "frequency simvastatin: agree 0, conflict 1"
+  ]
+ },
+ "Qwen2.5-7B-Instruct": {
+  "node_error_by_style": {
+   "A": 0.018276762402088774,
+   "C": 0.08442503639010189
+  },
+  "theorem1": {
+   "flat_risk": {
+    "0.01": 0.0,
+    "0.02": 0.006118959447216145,
+    "0.03": 0.022298555429442802,
+    "0.04": 0.028064209433569874,
+    "0.05": 0.028873267622421515,
+    "0.06": 0.02889961898338678,
+    "0.07": 0.02889961898338678,
+    "0.08": 0.02889961898338678,
+    "0.09": 0.02889961898338678,
+    "0.1": 0.02889961898338678
+   },
+   "flat_power": {
+    "0.01": 1.0584250635055039e-05,
+    "0.02": 0.2345667400214952,
+    "0.03": 0.8588404622663023,
+    "0.04": 0.9941643465156083,
+    "0.05": 0.9998737325425674,
+    "0.06": 1.0,
+    "0.07": 1.0,
+    "0.08": 1.0,
+    "0.09": 1.0,
+    "0.1": 1.0
+   },
+   "hier_risk": {
+    "0.01": 0.00013089188369538212,
+    "0.02": 0.008870601448937764,
+    "0.03": 0.023021839484258733,
+    "0.04": 0.02801403563216395,
+    "0.05": 0.028873267622421515,
+    "0.06": 0.02889961898338678,
+    "0.07": 0.02889961898338678,
+    "0.08": 0.02889961898338678,
+    "0.09": 0.02889961898338678,
+    "0.1": 0.02889961898338678
+   },
+   "hier_power": {
+    "0.01": 0.0038181606604499496,
+    "0.02": 0.3803139769160239,
+    "0.03": 0.9071715837538312,
+    "0.04": 0.9938164479298764,
+    "0.05": 0.9999062559785727,
+    "0.06": 1.0,
+    "0.07": 1.0,
+    "0.08": 1.0,
+    "0.09": 1.0,
+    "0.1": 1.0
+   }
+  },
+  "proposition3": {
+   "0.05": {
+    "unweighted_risk": {
+     "mean": 0.02894179128612419,
+     "ci95": [
+      0.009560771889400922,
+      0.05118448542815997
+     ]
+    },
+    "weighted_risk": {
+     "mean": 0.025083075912579272,
+     "ci95": [
+      0.005387191096019619,
+      0.05083147444836048
+     ]
+    },
+    "unweighted_power": {
+     "mean": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "weighted_power": {
+     "mean": 0.897886171485682,
+     "ci95": [
+      0.6288266423357665,
+      1.0
+     ]
+    },
+    "violation_rate_unweighted": 0.05,
+    "violation_rate_weighted": 0.03
+   },
+   "0.1": {
+    "unweighted_risk": {
+     "mean": 0.02894985580225322,
+     "ci95": [
+      0.009560771889400922,
+      0.05118448542815997
+     ]
+    },
+    "weighted_risk": {
+     "mean": 0.028940895228776516,
+     "ci95": [
+      0.009560771889400922,
+      0.05118448542815997
+     ]
+    },
+    "unweighted_power": {
+     "mean": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "weighted_power": {
+     "mean": 0.9999960127591706,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "violation_rate_unweighted": 0.0,
+    "violation_rate_weighted": 0.0
+   }
+  },
+  "theorem2": {
+   "0.05": {
+    "mean_fdr": 0.009723736127976534,
+    "violation_rate": 0.01,
+    "power": 0.3373770012601547
+   },
+   "0.1": {
+    "mean_fdr": 0.02889961898338678,
+    "violation_rate": 0.0,
+    "power": 1.0
+   }
+  },
+  "paired": {
+   "0.02": {
+    "mean_gain": 0.14574723689452873,
+    "median_gain": 0.0,
+    "share_hier_ge_flat": 0.81,
+    "share_hier_gt_flat": 0.26,
+    "wilcoxon_p": 0.0008614678501999151
+   },
+   "0.03": {
+    "mean_gain": 0.048331121487528855,
+    "median_gain": 0.0,
+    "share_hier_ge_flat": 0.56,
+    "share_hier_gt_flat": 0.25,
+    "wilcoxon_p": 0.9214140933823936
+   },
+   "0.04": {
+    "mean_gain": -0.0003478985857318273,
+    "median_gain": 0.0,
+    "share_hier_ge_flat": 0.8,
+    "share_hier_gt_flat": 0.04,
+    "wilcoxon_p": 0.005897641181945801
+   },
+   "0.05": {
+    "mean_gain": 3.252343600535723e-05,
+    "median_gain": 0.0,
+    "share_hier_ge_flat": 1.0,
+    "share_hier_gt_flat": 0.01,
+    "wilcoxon_p": NaN
+   },
+   "0.06": {
+    "mean_gain": 0.0,
+    "median_gain": 0.0,
+    "share_hier_ge_flat": 1.0,
+    "share_hier_gt_flat": 0.0,
+    "wilcoxon_p": NaN
+   }
+  },
+  "paired_usable": {
+   "0.02": {
+    "mean_gain": 0.1531885950517452,
+    "median_gain": 0.0,
+    "share_hier_ge_flat": 1.0,
+    "share_hier_gt_flat": 0.29,
+    "wilcoxon_p": 3.725290298461914e-09
+   },
+   "0.03": {
+    "mean_gain": 0.05782447929505247,
+    "median_gain": 0.0,
+    "share_hier_ge_flat": 1.0,
+    "share_hier_gt_flat": 0.41,
+    "wilcoxon_p": 9.094947017729282e-13
+   },
+   "0.04": {
+    "mean_gain": 0.0009321591266191232,
+    "median_gain": 0.0,
+    "share_hier_ge_flat": 1.0,
+    "share_hier_gt_flat": 0.07,
+    "wilcoxon_p": NaN
+   },
+   "0.05": {
+    "mean_gain": 7.26994451884455e-05,
+    "median_gain": 0.0,
+    "share_hier_ge_flat": 1.0,
+    "share_hier_gt_flat": 0.01,
+    "wilcoxon_p": NaN
+   },
+   "0.06": {
+    "mean_gain": 0.0,
+    "median_gain": 0.0,
+    "share_hier_ge_flat": 1.0,
+    "share_hier_gt_flat": 0.0,
+    "wilcoxon_p": NaN
+   }
+  }
+ },
+ "granite-3.3-8b-instruct": {
+  "node_error_by_style": {
+   "A": 0.09458023379383634,
+   "C": 0.13868003341687551
+  },
+  "theorem1": {
+   "flat_risk": {
+    "0.01": 0.0009926900204701,
+    "0.02": 0.0012843869956359819,
+    "0.03": 0.0024514004051777493,
+    "0.04": 0.009841973191120922,
+    "0.05": 0.03251272632146897,
+    "0.06": 0.04461760578643607,
+    "0.07": 0.04916443359608769,
+    "0.08": 0.05691137701940983,
+    "0.09": 0.0724913238907149,
+    "0.1": 0.08913625552332886
+   },
+   "flat_power": {
+    "0.01": 0.01836527697127596,
+    "0.02": 0.028058629370847375,
+    "0.03": 0.04666083320452702,
+    "0.04": 0.15892295738692305,
+    "0.05": 0.6106519563720495,
+    "0.06": 0.8495789059375248,
+    "0.07": 0.890328091107965,
+    "0.08": 0.9022400394469158,
+    "0.09": 0.9292645674700876,
+    "0.1": 0.9578568143987845
+   },
+   "hier_risk": {
+    "0.01": 0.00047318919458303366,
+    "0.02": 0.0009592815536526231,
+    "0.03": 0.003845530534804029,
+    "0.04": 0.019275645272560503,
+    "0.05": 0.03735036378085916,
+    "0.06": 0.04490349785457101,
+    "0.07": 0.049112891037244095,
+    "0.08": 0.0581799843461547,
+    "0.09": 0.07430415565404976,
+    "0.1": 0.0899530453565876
+   },
+   "hier_power": {
+    "0.01": 0.01789936957915639,
+    "0.02": 0.030699664041150886,
+    "0.03": 0.08451284144990534,
+    "0.04": 0.38588776202223996,
+    "0.05": 0.7428369195717266,
+    "0.06": 0.8705824691353247,
+    "0.07": 0.8897660482284894,
+    "0.08": 0.903941154563827,
+    "0.09": 0.9334268164068006,
+    "0.1": 0.9595054050694364
+   }
+  },
+  "proposition3": {
+   "0.05": {
+    "unweighted_risk": {
+     "mean": 0.030941235463321153,
+     "ci95": [
+      0.0,
+      0.08354056074389513
+     ]
+    },
+    "weighted_risk": {
+     "mean": 0.022574658281141392,
+     "ci95": [
+      0.0,
+      0.0709138284520188
+     ]
+    },
+    "unweighted_power": {
+     "mean": 0.6036871671845865,
+     "ci95": [
+      0.010411006042214213,
+      0.9276846328700666
+     ]
+    },
+    "weighted_power": {
+     "mean": 0.43385861608424375,
+     "ci95": [
+      0.0,
+      0.9025342940730307
+     ]
+    },
+    "violation_rate_unweighted": 0.2,
+    "violation_rate_weighted": 0.15
+   },
+   "0.1": {
+    "unweighted_risk": {
+     "mean": 0.08400347770033634,
+     "ci95": [
+      0.028957174888912685,
+      0.15424578667309333
+     ]
+    },
+    "weighted_risk": {
+     "mean": 0.07809302899804925,
+     "ci95": [
+      0.023997570389543508,
+      0.14345028097974255
+     ]
+    },
+    "unweighted_power": {
+     "mean": 0.9474107681208243,
+     "ci95": [
+      0.8592295547358566,
+      1.0
+     ]
+    },
+    "weighted_power": {
+     "mean": 0.9270542860788998,
+     "ci95": [
+      0.7950290074765982,
+      1.0
+     ]
+    },
+    "violation_rate_unweighted": 0.37,
+    "violation_rate_weighted": 0.29
+   }
+  },
+  "theorem2": {
+   "0.05": {
+    "mean_fdr": 0.001973523876645483,
+    "violation_rate": 0.0,
+    "power": 0.02347974884486828
+   },
+   "0.1": {
+    "mean_fdr": 0.0428645471303212,
+    "violation_rate": 0.0,
+    "power": 0.7229100834246962
+   }
+  },
+  "paired": {
+   "0.02": {
+    "mean_gain": 0.0026410346703035063,
+    "median_gain": 0.0,
+    "share_hier_ge_flat": 0.54,
+    "share_hier_gt_flat": 0.03,
+    "wilcoxon_p": 5.193738843445317e-07
+   },
+   "0.03": {
+    "mean_gain": 0.037852008245378335,
+    "median_gain": 0.0,
+    "share_hier_ge_flat": 0.54,
+    "share_hier_gt_flat": 0.08,
+    "wilcoxon_p": 0.0035619171157287833
+   },
+   "0.04": {
+    "mean_gain": 0.22696480463531696,
+    "median_gain": 0.0,
+    "share_hier_ge_flat": 0.62,
+    "share_hier_gt_flat": 0.37,
+    "wilcoxon_p": 0.00036472303222225065
+   },
+   "0.05": {
+    "mean_gain": 0.1321849631996772,
+    "median_gain": 0.0,
+    "share_hier_ge_flat": 0.63,
+    "share_hier_gt_flat": 0.42,
+    "wilcoxon_p": 0.00012738377865690725
+   },
+   "0.06": {
+    "mean_gain": 0.021003563197799897,
+    "median_gain": 0.0,
+    "share_hier_ge_flat": 0.58,
+    "share_hier_gt_flat": 0.12,
+    "wilcoxon_p": 0.0543065032619265
+   }
+  },
+  "paired_usable": {
+   "0.02": {
+    "mean_gain": 0.005632183710615155,
+    "median_gain": 0.0,
+    "share_hier_ge_flat": 1.0,
+    "share_hier_gt_flat": 0.03,
+    "wilcoxon_p": NaN
+   },
+   "0.03": {
+    "mean_gain": 0.04218612493637112,
+    "median_gain": 0.0,
+    "share_hier_ge_flat": 1.0,
+    "share_hier_gt_flat": 0.09,
+    "wilcoxon_p": NaN
+   },
+   "0.04": {
+    "mean_gain": 0.23586038143987303,
+    "median_gain": 0.0,
+    "share_hier_ge_flat": 1.0,
+    "share_hier_gt_flat": 0.38,
+    "wilcoxon_p": 7.275957614183426e-12
+   },
+   "0.05": {
+    "mean_gain": 0.14702312527063563,
+    "median_gain": 0.0,
+    "share_hier_ge_flat": 1.0,
+    "share_hier_gt_flat": 0.42,
+    "wilcoxon_p": 4.547473508864641e-13
+   },
+   "0.06": {
+    "mean_gain": 0.025432404881366888,
+    "median_gain": 0.0,
+    "share_hier_ge_flat": 1.0,
+    "share_hier_gt_flat": 0.12,
+    "wilcoxon_p": 0.00048828125
+   }
+  }
+ }
+}

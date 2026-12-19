@@ -1,348 +1,516 @@
-Time
-#
-Log Message
-10.3s	1	0.00s - Debugger warning: It seems that frozen modules are being used, which may
-10.3s	2	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
-10.3s	3	0.00s - to python to disable frozen modules.
-10.3s	4	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
-11.2s	5	0.00s - Debugger warning: It seems that frozen modules are being used, which may
-11.2s	6	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
-11.2s	7	0.00s - to python to disable frozen modules.
-11.2s	8	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
-16.5s	9	LEAK-FREE RUN: terminology signal disabled (column 1 set to 1.0 for every node)
-17.1s	10	612 documents (frozen), styles: {'C': 270, 'A': 342}
-17.4s	11	extractors found: ['Qwen2.5-7B-Instruct', 'granite-3.3-8b-instruct']
-17.8s	12	common documents with valid XML for every extractor: 609/612
-17.8s	13	  Qwen2.5-7B-Instruct: invalid XML outputs 3
-17.8s	14	  granite-3.3-8b-instruct: invalid XML outputs 0
-205.1s	15	
-205.1s	16	===== Qwen2.5-7B-Instruct: 609 documents, node error {'all': 0.11137412711563499, 'A': 0.018024691358024692, 'C': 0.19731757217549442}
-205.1s	17	alpha  flat_pow hier_pow  gain [95% CI]          hier_no_lp  flat: docs with orphans
-205.1s	18	0.01   0.000    0.000   +0.000 [+0.000, +0.000]   0.000       
-205.1s	19	0.02   0.000    0.000   +0.000 [+0.000, +0.000]   0.000       0.0%
-205.1s	20	0.03   0.000    0.024   +0.024 [+0.000, +0.480]   0.000       0.0%
-205.1s	21	0.04   0.082    0.158   +0.075 [-0.101, +0.791]   0.018       47.6%
-205.1s	22	0.05   0.451    0.577   +0.126 [-0.083, +0.827]   0.112       22.1%
-205.1s	23	0.06   0.864    0.887   +0.023 [-0.021, +0.521]   0.649       
-205.1s	24	0.07   0.960    0.963   +0.003 [-0.011, +0.043]   0.883       
-205.1s	25	0.08   0.994    0.994   +0.000 [-0.007, +0.009]   0.989       
-205.1s	26	0.09   0.999    0.999   -0.000 [-0.001, +0.000]   0.999       
-205.1s	27	0.10   1.000    1.000   -0.000 [+0.000, +0.000]   1.000       0.0%
-205.1s	28	shift alpha=0.05: risk unweighted 0.064 (violations 75%) | weighted 0.005 (violations 3%)
-205.1s	29	shift alpha=0.1: risk unweighted 0.094 (violations 39%) | weighted 0.067 (violations 17%)
-388.2s	30	
-388.2s	31	===== granite-3.3-8b-instruct: 609 documents, node error {'all': 0.15912897822445563, 'A': 0.09704112337011032, 'C': 0.22475483699973495}
-388.2s	32	alpha  flat_pow hier_pow  gain [95% CI]          hier_no_lp  flat: docs with orphans
-388.2s	33	0.01   0.001    0.001   -0.000 [-0.000, +0.000]   0.000       
-388.2s	34	0.02   0.001    0.008   +0.007 [-0.000, +0.060]   0.000       6.7%
-388.2s	35	0.03   0.007    0.027   +0.020 [-0.006, +0.392]   0.000       53.2%
-388.2s	36	0.04   0.039    0.133   +0.094 [-0.080, +0.754]   0.000       74.6%
-388.2s	37	0.05   0.252    0.467   +0.216 [-0.100, +0.789]   0.034       19.3%
-388.2s	38	0.06   0.674    0.781   +0.106 [-0.012, +0.778]   0.335       
-388.2s	39	0.07   0.831    0.831   -0.000 [-0.007, +0.021]   0.727       
-388.2s	40	0.08   0.846    0.846   +0.001 [-0.009, +0.043]   0.849       
-388.2s	41	0.09   0.863    0.862   -0.000 [-0.007, +0.012]   0.850       
-388.2s	42	0.10   0.899    0.902   +0.004 [-0.008, +0.076]   0.870       1.9%
-388.2s	43	shift alpha=0.05: risk unweighted 0.038 (violations 43%) | weighted 0.009 (violations 4%)
-388.2s	44	shift alpha=0.1: risk unweighted 0.098 (violations 46%) | weighted 0.075 (violations 18%)
-388.2s	45	
-388.2s	46	saved final_results_v6.json and final_flat_vs_hier_<model>.png
-391.5s	47	
-391.5s	48	#################### Qwen2.5-7B-Instruct
-391.5s	49	Paired comparison, hierarchical minus flat released share (same splits):
-422.4s	50	-- all released content
-422.4s	51	alpha  mean    median  P(hier>=flat)  P(hier>flat)  Wilcoxon p
-422.4s	52	0.02  +0.000  +0.000   1.00           0.00          nan
-422.4s	53	0.03  +0.024  +0.000   1.00           0.04          nan
-422.4s	54	0.04  +0.075  +0.000   0.92           0.13          0.018
-422.4s	55	0.05  +0.126  +0.000   0.56           0.24          0.87
-422.4s	56	0.06  +0.023  -0.004   0.29           0.22          0.00047
-422.4s	57	-- USABLE released content (flat orphans excluded)
-422.4s	58	alpha  mean    median  P(hier>=flat)  P(hier>flat)  Wilcoxon p
-422.4s	59	0.02  +0.000  +0.000   1.00           0.00          nan
-422.4s	60	0.03  +0.024  +0.000   1.00           0.04          nan
-422.4s	61	0.04  +0.082  +0.000   1.00           0.15          6.1e-05
-422.4s	62	0.05  +0.141  +0.000   1.00           0.38          7.3e-12
-422.4s	63	0.06  +0.033  +0.000   1.00           0.45          5.7e-14
-422.4s	64	
-422.4s	65	Theorem 2 (Learn-then-Test, delta = 0.1):
-422.4s	66	  alpha=0.05: mean released FDR 0.000, splits above alpha 0%, released share 0.000
-422.4s	67	  alpha=0.1: mean released FDR 0.035, splits above alpha 0%, released share 0.450
-422.4s	68	Corollary 1 (section-wise levels, hierarchical):
-422.4s	69	  allergies: alpha=0.02, risk 0.0111, released share 0.483
-422.4s	70	  medications: alpha=0.05, risk 0.0434, released share 0.749
-422.4s	71	Sensitivity to severity weights (hierarchical / flat released share; realised risk):
-460.5s	72	  uniform     0.02: 0.00/0.00 (risk 0.000)  0.03: 0.02/0.00 (risk 0.001)  0.04: 0.21/0.14 (risk 0.012)  0.05: 0.72/0.64 (risk 0.043)  0.06: 0.88/0.88 (risk 0.056)
-498.7s	73	  allergy_x2  0.02: 0.00/0.00 (risk 0.000)  0.03: 0.00/0.00 (risk 0.000)  0.04: 0.12/0.04 (risk 0.008)  0.05: 0.47/0.37 (risk 0.029)  0.06: 0.88/0.83 (risk 0.057)
-501.7s	74	
-501.7s	75	#################### granite-3.3-8b-instruct
-501.7s	76	Paired comparison, hierarchical minus flat released share (same splits):
-532.8s	77	-- all released content
-532.8s	78	alpha  mean    median  P(hier>=flat)  P(hier>flat)  Wilcoxon p
-532.8s	79	0.02  +0.007  +0.000   0.96           0.03          nan
-532.8s	80	0.03  +0.020  +0.000   0.94           0.05          0.32
-532.8s	81	0.04  +0.094  +0.000   0.93           0.17          0.00043
-532.8s	82	0.05  +0.216  +0.000   0.83           0.47          3.5e-07
-532.8s	83	0.06  +0.106  +0.000   0.56           0.44          0.0026
-532.8s	84	-- USABLE released content (flat orphans excluded)
-532.8s	85	alpha  mean    median  P(hier>=flat)  P(hier>flat)  Wilcoxon p
-532.8s	86	0.02  +0.007  +0.000   1.00           0.03          nan
-532.8s	87	0.03  +0.023  +0.000   1.00           0.05          nan
-532.8s	88	0.04  +0.100  +0.000   1.00           0.17          1.5e-05
-532.8s	89	0.05  +0.227  +0.000   1.00           0.50          1.8e-15
-532.8s	90	0.06  +0.116  +0.001   1.00           0.52          3.5e-10
-532.8s	91	
-532.8s	92	Theorem 2 (Learn-then-Test, delta = 0.1):
-532.8s	93	  alpha=0.05: mean released FDR 0.000, splits above alpha 0%, released share 0.001
-532.8s	94	  alpha=0.1: mean released FDR 0.029, splits above alpha 0%, released share 0.314
-532.8s	95	Corollary 1 (section-wise levels, hierarchical):
-532.8s	96	  allergies: alpha=0.02, risk 0.0116, released share 0.559
-532.8s	97	  medications: alpha=0.05, risk 0.0316, released share 0.470
-532.8s	98	Sensitivity to severity weights (hierarchical / flat released share; realised risk):
-571.2s	99	  uniform     0.02: 0.00/0.00 (risk 0.000)  0.03: 0.01/0.00 (risk 0.000)  0.04: 0.26/0.10 (risk 0.015)  0.05: 0.68/0.54 (risk 0.041)  0.06: 0.81/0.81 (risk 0.054)
-609.0s	100	  allergy_x2  0.02: 0.00/0.00 (risk 0.000)  0.03: 0.01/0.00 (risk 0.000)  0.04: 0.07/0.00 (risk 0.005)  0.05: 0.45/0.18 (risk 0.029)  0.06: 0.75/0.62 (risk 0.051)
-609.0s	101	
-609.0s	102	saved final_results_v6.json (with paired statistics and sensitivity)
-609.9s	103	Strict note check (frequencies, trap status, allergic reactions, repetition)
-609.9s	104	  style A: clean 327/341
-609.9s	105	  style C: clean 83/268
-609.9s	106	  notes failing, by problem type: {'repetition': 109, 'trap': 65, 'frequency': 77, 'reaction': 19}
-609.9s	107	  clean subset: 410 documents
-611.8s	108	
-611.8s	109	==================== Qwen2.5-7B-Instruct on the CLEAN subset (410 documents)
-611.8s	110	node error by style: {'A': 0.018, 'C': 0.084}
-669.7s	111	alpha  flat_risk hier_risk  flat_pow hier_pow
-669.7s	112	0.01   0.000     0.000      0.000    0.000
-669.7s	113	0.02   0.005     0.006      0.210    0.255
-669.7s	114	0.03   0.022     0.022      0.831    0.861
-669.7s	115	0.04   0.028     0.028      0.994    0.994
-669.7s	116	0.05   0.029     0.029      1.000    1.000
-669.7s	117	0.06   0.029     0.029      1.000    1.000
-669.7s	118	0.07   0.029     0.029      1.000    1.000
-669.7s	119	0.08   0.029     0.029      1.000    1.000
-669.7s	120	0.09   0.029     0.029      1.000    1.000
-669.7s	121	0.10   0.029     0.029      1.000    1.000
-669.7s	122	max (realised risk - alpha), hierarchical: -0.0078  (<= 0 means risk controlled at every level)
-669.7s	123	shift alpha=0.05: risk unweighted 0.029 (violations 5%) | weighted 0.025 (violations 3%)
-669.7s	124	shift alpha=0.1: risk unweighted 0.029 (violations 0%) | weighted 0.029 (violations 0%)
-692.0s	125	paired, USABLE content: alpha  mean gain  P(hier>=flat)  Wilcoxon p
-692.0s	126	                         0.02  +0.049    1.00           0.00024
-692.0s	127	                         0.03  +0.037    1.00           2.3e-10
-692.0s	128	                         0.04  +0.001    1.00           nan
-692.0s	129	                         0.05  +0.000    1.00           nan
-692.0s	130	                         0.06  +0.000    1.00           nan
-693.8s	131	
-693.8s	132	==================== granite-3.3-8b-instruct on the CLEAN subset (410 documents)
-693.8s	133	node error by style: {'A': 0.095, 'C': 0.139}
-749.8s	134	alpha  flat_risk hier_risk  flat_pow hier_pow
-749.8s	135	0.01   0.001     0.000      0.011    0.010
-749.8s	136	0.02   0.001     0.000      0.014    0.013
-749.8s	137	0.03   0.001     0.002      0.022    0.035
-749.8s	138	0.04   0.008     0.011      0.125    0.195
-749.8s	139	0.05   0.027     0.035      0.485    0.687
-749.8s	140	0.06   0.043     0.043      0.814    0.838
-749.8s	141	0.07   0.049     0.049      0.890    0.889
-749.8s	142	0.08   0.056     0.057      0.901    0.901
-749.8s	143	0.09   0.069     0.070      0.924    0.926
-749.8s	144	0.10   0.087     0.088      0.954    0.956
-749.8s	145	max (realised risk - alpha), hierarchical: -0.0096  (<= 0 means risk controlled at every level)
-749.8s	146	shift alpha=0.05: risk unweighted 0.027 (violations 20%) | weighted 0.019 (violations 12%)
-749.8s	147	shift alpha=0.1: risk unweighted 0.083 (violations 36%) | weighted 0.077 (violations 29%)
-771.5s	148	paired, USABLE content: alpha  mean gain  P(hier>=flat)  Wilcoxon p
-771.5s	149	                         0.02  +0.001    1.00           nan
-771.5s	150	                         0.03  +0.015    1.00           nan
-771.5s	151	                         0.04  +0.075    1.00           0.00098
-771.5s	152	                         0.05  +0.208    1.00           7.3e-12
-771.5s	153	                         0.06  +0.027    1.00           nan
-771.5s	154	
-771.5s	155	saved clean_subset_results_v6.json
-1172.8s	156	
-1172.8s	157	######## Qwen2.5-7B-Instruct | all (609 documents)  [400s]
-1172.8s	158	alpha | risk hier/flat/prune | share hier/flat/prune/hierGBM | docs whole+correct hier/prune | hier share A/C
-1172.8s	159	0.02 | 0.000/0.000/0.000 | 0.002/0.000/0.000/0.304 | 0.000/0.000 | 0.002/0.003
-1172.8s	160	0.03 | 0.001/0.000/0.000 | 0.015/0.004/0.001/0.493 | 0.003/0.000 | 0.015/0.015
-1172.8s	161	0.04 | 0.009/0.005/0.004 | 0.152/0.081/0.070/0.649 | 0.046/0.021 | 0.153/0.150
-1172.8s	162	0.05 | 0.029/0.024/0.023 | 0.492/0.403/0.386/0.797 | 0.212/0.169 | 0.501/0.482
-1172.8s	163	0.06 | 0.054/0.052/0.051 | 0.867/0.830/0.819/0.899 | 0.451/0.423 | 0.880/0.854
-1172.8s	164	paired hier - (flat+pruning): alpha  mean gain  P(>=)  P(>)
-1172.8s	165	   0.02  +0.002  1.00  0.02
-1172.8s	166	   0.03  +0.014  1.00  0.03
-1172.8s	167	   0.04  +0.082  1.00  0.14
-1172.8s	168	   0.05  +0.106  1.00  0.31
-1172.8s	169	   0.06  +0.048  1.00  0.52
-1172.8s	170	shift variants (hierarchical): config | n_cal n_eff | a=0.05 risk u/w, viol u/w | a=0.10 risk u/w, viol u/w
-1172.8s	171	  80/20 clip[0.05,20]    | 122 67 | 0.068/0.004, 80%/2% | 0.094/0.069, 38%/15%
-1172.8s	172	  90/10 clip[0.05,20]    | 122 44 | 0.087/0.003, 94%/1% | 0.098/0.053, 39%/11%
-1172.8s	173	  80/20 clip[0.01,100]   | 122 67 | 0.068/0.004, 80%/2% | 0.094/0.069, 38%/15%
-1172.8s	174	  80/20 clip[0.1,10]     | 122 67 | 0.068/0.004, 80%/2% | 0.094/0.069, 38%/15%
-1357.1s	175	
-1357.1s	176	######## Qwen2.5-7B-Instruct | clean (410 documents)  [585s]
-1357.1s	177	alpha | risk hier/flat/prune | share hier/flat/prune/hierGBM | docs whole+correct hier/prune | hier share A/C
-1357.1s	178	0.02 | 0.004/0.003/0.003 | 0.173/0.122/0.118/0.404 | 0.103/0.077 | 0.174/0.168
-1357.1s	179	0.03 | 0.021/0.021/0.020 | 0.857/0.833/0.827/0.898 | 0.653/0.623 | 0.863/0.841
-1357.1s	180	0.04 | 0.027/0.027/0.027 | 0.997/0.997/0.996/0.997 | 0.830/0.828 | 0.997/0.995
-1357.1s	181	0.05 | 0.028/0.028/0.028 | 1.000/1.000/1.000/1.000 | 0.842/0.842 | 1.000/1.000
-1357.1s	182	0.06 | 0.028/0.028/0.028 | 1.000/1.000/1.000/1.000 | 0.842/0.842 | 1.000/1.000
-1357.1s	183	paired hier - (flat+pruning): alpha  mean gain  P(>=)  P(>)
-1357.1s	184	   0.02  +0.055  1.00  0.11
-1357.1s	185	   0.03  +0.030  1.00  0.28
-1357.1s	186	   0.04  +0.001  1.00  0.09
-1357.1s	187	   0.05  +0.000  1.00  0.00
-1357.1s	188	   0.06  +0.000  1.00  0.00
-1755.2s	189	
-1755.2s	190	######## granite-3.3-8b-instruct | all (609 documents)  [983s]
-1755.2s	191	alpha | risk hier/flat/prune | share hier/flat/prune/hierGBM | docs whole+correct hier/prune | hier share A/C
-1755.2s	192	0.02 | 0.000/0.000/0.000 | 0.001/0.001/0.001/0.270 | 0.000/0.000 | 0.001/0.000
-1755.2s	193	0.03 | 0.000/0.000/0.000 | 0.004/0.001/0.001/0.404 | 0.000/0.000 | 0.005/0.004
-1755.2s	194	0.04 | 0.005/0.002/0.001 | 0.082/0.025/0.021/0.520 | 0.013/0.003 | 0.090/0.072
-1755.2s	195	0.05 | 0.025/0.014/0.012 | 0.381/0.194/0.182/0.618 | 0.090/0.038 | 0.412/0.348
-1755.2s	196	0.06 | 0.052/0.042/0.040 | 0.761/0.592/0.583/0.695 | 0.208/0.157 | 0.816/0.701
-1755.2s	197	paired hier - (flat+pruning): alpha  mean gain  P(>=)  P(>)
-1755.2s	198	   0.02  +0.000  1.00  0.00
-1755.2s	199	   0.03  +0.003  1.00  0.01
-1755.2s	200	   0.04  +0.060  1.00  0.11
-1755.2s	201	   0.05  +0.199  1.00  0.42
-1755.2s	202	   0.06  +0.178  1.00  0.62
-1755.2s	203	shift variants (hierarchical): config | n_cal n_eff | a=0.05 risk u/w, viol u/w | a=0.10 risk u/w, viol u/w
-1755.2s	204	  80/20 clip[0.05,20]    | 122 67 | 0.030/0.008, 31%/3% | 0.093/0.072, 42%/18%
-1755.2s	205	  90/10 clip[0.05,20]    | 122 44 | 0.037/0.007, 48%/0% | 0.106/0.061, 56%/11%
-1755.2s	206	  80/20 clip[0.01,100]   | 122 67 | 0.030/0.008, 31%/3% | 0.093/0.072, 42%/18%
-1755.2s	207	  80/20 clip[0.1,10]     | 122 67 | 0.030/0.008, 31%/3% | 0.093/0.072, 42%/18%
-1935.1s	208	
-1935.1s	209	######## granite-3.3-8b-instruct | clean (410 documents)  [1163s]
-1935.1s	210	alpha | risk hier/flat/prune | share hier/flat/prune/hierGBM | docs whole+correct hier/prune | hier share A/C
-1935.1s	211	0.02 | 0.001/0.001/0.000 | 0.013/0.013/0.011/0.363 | 0.000/0.000 | 0.014/0.010
-1935.1s	212	0.03 | 0.002/0.002/0.001 | 0.036/0.025/0.022/0.544 | 0.007/0.003 | 0.037/0.033
-1935.1s	213	0.04 | 0.012/0.009/0.008 | 0.222/0.145/0.141/0.662 | 0.071/0.045 | 0.227/0.208
-1935.1s	214	0.05 | 0.029/0.026/0.026 | 0.555/0.480/0.475/0.750 | 0.198/0.168 | 0.564/0.527
-1935.1s	215	0.06 | 0.043/0.041/0.040 | 0.814/0.764/0.761/0.813 | 0.307/0.287 | 0.825/0.782
-1935.1s	216	paired hier - (flat+pruning): alpha  mean gain  P(>=)  P(>)
-1935.1s	217	   0.02  +0.002  1.00  0.01
-1935.1s	218	   0.03  +0.015  1.00  0.02
-1935.1s	219	   0.04  +0.081  1.00  0.14
-1935.1s	220	   0.05  +0.080  1.00  0.19
-1935.1s	221	   0.06  +0.053  1.00  0.14
-1938.2s	222	
-1938.2s	223	saved revision_results_v6.json and alignment_audit_sample.csv  [1166s]
-1941.6s	224	
-1941.6s	225	######## Qwen2.5-7B-Instruct|all (609 documents)  [3s]
-2150.6s	226	ablation: released share (hierarchical) at alpha (0.03, 0.04, 0.05, 0.1)
-2150.6s	227	  all five               0.019  0.117  0.476  1.000
-2150.6s	228	  no self-consistency    0.020  0.059  0.266  1.000
-2150.6s	229	  no terminology         0.019  0.117  0.476  1.000
-2150.6s	230	  no grounding           0.010  0.082  0.361  1.000
-2150.6s	231	  no log-probs           0.000  0.000  0.064  0.999
-2150.6s	232	  log-probs only         0.017  0.065  0.261  1.000
-2150.6s	233	  self-consistency only  0.000  0.000  0.000  0.999
-2150.6s	234	comparators: risk / released share at alpha (0.03, 0.04, 0.05, 0.1)
-2150.6s	235	  path-min        0.001/0.019  0.006/0.117  0.027/0.476  0.079/1.000
-2150.6s	236	  entry-level     0.016/0.610  0.024/0.677  0.042/0.820  0.079/1.000
-2150.6s	237	  document-level  0.024/0.584  0.035/0.675  0.045/0.760  0.079/0.999
-2150.6s	238	  path-product    0.018/0.436  0.020/0.471  0.034/0.658  0.079/1.000
-2151.1s	239	omitted reference weight: {'all': np.float64(0.04), 'A': np.float64(0.033), 'C': np.float64(0.048)}
-2176.7s	240	alignment weight on subtree term -> node error, risk/share at 0.03 0.04 0.05
-2176.7s	241	  w=0.0: err 0.112 | 0.001/0.016  0.007/0.135  0.023/0.391
-2176.7s	242	  w=0.5: err 0.111 | 0.001/0.016  0.006/0.122  0.026/0.471
-2176.7s	243	  w=1.0: err 0.111 | 0.001/0.016  0.006/0.122  0.026/0.471
-2267.7s	244	shift: method -> mean risk / share of splits above alpha / released share
-2267.7s	245	  80/20 alpha=0.05: unweighted 0.068/80%/0.838 | estimated 0.004/2%/0.089 | oracle 0.001/0%/0.042 | target-calibrated 0.001/0%/0.014 | only-unweighted-above 78, only-weighted-above 0, sign test p=6.6e-24
-2267.7s	246	  80/20 alpha=0.1: unweighted 0.094/38%/1.000 | estimated 0.069/15%/0.877 | oracle 0.039/2%/0.579 | target-calibrated 0.070/11%/0.877 | only-unweighted-above 23, only-weighted-above 0, sign test p=2.4e-07
-2267.7s	247	  90/10 alpha=0.05: unweighted 0.087/94%/0.944 | estimated 0.003/1%/0.080 | oracle 0.001/0%/0.025 | target-calibrated 0.002/0%/0.019 | only-unweighted-above 93, only-weighted-above 0, sign test p=2.0e-28
-2267.7s	248	  90/10 alpha=0.1: unweighted 0.098/39%/1.000 | estimated 0.053/11%/0.695 | oracle 0.018/1%/0.353 | target-calibrated 0.053/3%/0.675 | only-unweighted-above 28, only-weighted-above 0, sign test p=7.5e-09
-2314.1s	249	calibration size -> Thm1 risk/share/viol at 0.05 ; Thm2 fdp/share/viol at 0.10
-2314.1s	250	  n=50: 0.014/0.229/17% ; 0.004/0.052/0%
-2314.1s	251	  n=100: 0.028/0.447/28% ; 0.012/0.147/0%
-2314.1s	252	  n=150: 0.031/0.516/31% ; 0.019/0.253/0%
-2314.1s	253	  n=200: 0.032/0.544/32% ; 0.036/0.468/0%
-2340.7s	254	review load: weighted nodes withheld per document / share of documents with any withheld node / nodes per document
-2340.7s	255	  alpha=0.03: 13.7 / 100% / 13.9
-2340.7s	256	  alpha=0.04: 12.5 / 97% / 13.9
-2340.7s	257	  alpha=0.05: 8.0 / 80% / 13.9
-2340.7s	258	  alpha=0.1: 0.0 / 0% / 13.9
-2369.5s	259	frequency weight 0: risk / released share hierarchical / flat+pruning
-2369.5s	260	  alpha=0.03: 0.000 / 0.005 / 0.000
-2369.5s	261	  alpha=0.04: 0.007 / 0.113 / 0.029
-2369.5s	262	  alpha=0.05: 0.029 / 0.514 / 0.397
-2369.5s	263	  alpha=0.1: 0.074 / 1.000 / 1.000
-2371.5s	264	
-2371.5s	265	######## Qwen2.5-7B-Instruct|clean (410 documents)  [433s]
-2519.5s	266	ablation: released share (hierarchical) at alpha (0.03, 0.04, 0.05, 0.1)
-2519.5s	267	  all five               0.844  0.997  1.000  1.000
-2519.5s	268	  no self-consistency    0.824  0.998  1.000  1.000
-2519.5s	269	  no terminology         0.844  0.997  1.000  1.000
-2519.5s	270	  no grounding           0.770  0.996  1.000  1.000
-2519.5s	271	  no log-probs           0.618  0.993  1.000  1.000
-2519.5s	272	  log-probs only         0.695  0.997  1.000  1.000
-2519.5s	273	  self-consistency only  0.409  0.942  1.000  1.000
-2519.5s	274	comparators: risk / released share at alpha (0.03, 0.04, 0.05, 0.1)
-2519.5s	275	  path-min        0.021/0.844  0.028/0.997  0.029/1.000  0.029/1.000
-2519.5s	276	  entry-level     0.023/0.943  0.028/0.997  0.029/1.000  0.029/1.000
-2519.5s	277	  document-level  0.023/0.907  0.028/0.993  0.029/1.000  0.029/1.000
-2519.5s	278	  path-product    0.022/0.894  0.028/0.996  0.029/1.000  0.029/1.000
-2519.8s	279	omitted reference weight: {'all': np.float64(0.026), 'A': np.float64(0.03), 'C': np.float64(0.012)}
-2522.7s	280	
-2522.7s	281	######## granite-3.3-8b-instruct|all (609 documents)  [584s]
-2728.5s	282	ablation: released share (hierarchical) at alpha (0.03, 0.04, 0.05, 0.1)
-2728.5s	283	  all five               0.006  0.058  0.460  0.896
-2728.5s	284	  no self-consistency    0.001  0.004  0.004  0.216
-2728.5s	285	  no terminology         0.006  0.058  0.460  0.896
-2728.5s	286	  no grounding           0.011  0.073  0.381  0.894
-2728.5s	287	  no log-probs           0.000  0.000  0.008  0.864
-2728.5s	288	  log-probs only         0.000  0.003  0.007  0.139
-2728.5s	289	  self-consistency only  0.000  0.000  0.000  0.863
-2728.5s	290	comparators: risk / released share at alpha (0.03, 0.04, 0.05, 0.1)
-2728.5s	291	  path-min        0.000/0.006  0.004/0.058  0.029/0.460  0.082/0.896
-2728.5s	292	  entry-level     0.017/0.248  0.031/0.428  0.038/0.497  0.085/0.767
-2728.5s	293	  document-level  0.022/0.292  0.027/0.346  0.031/0.369  0.088/0.696
-2728.5s	294	  path-product    0.017/0.484  0.019/0.509  0.033/0.632  0.088/0.910
-2729.0s	295	omitted reference weight: {'all': np.float64(0.082), 'A': np.float64(0.041), 'C': np.float64(0.124)}
-2754.5s	296	alignment weight on subtree term -> node error, risk/share at 0.03 0.04 0.05
-2754.5s	297	  w=0.0: err 0.159 | 0.000/0.000  0.004/0.061  0.031/0.474
-2754.5s	298	  w=0.5: err 0.159 | 0.000/0.000  0.003/0.044  0.030/0.473
-2754.5s	299	  w=1.0: err 0.159 | 0.000/0.000  0.003/0.044  0.030/0.473
-2845.4s	300	shift: method -> mean risk / share of splits above alpha / released share
-2845.4s	301	  80/20 alpha=0.05: unweighted 0.030/31%/0.395 | estimated 0.008/3%/0.136 | oracle 0.006/2%/0.098 | target-calibrated 0.006/3%/0.068 | only-unweighted-above 28, only-weighted-above 0, sign test p=7.5e-09
-2845.4s	302	  80/20 alpha=0.1: unweighted 0.093/42%/0.900 | estimated 0.072/18%/0.816 | oracle 0.059/9%/0.705 | target-calibrated 0.073/17%/0.840 | only-unweighted-above 28, only-weighted-above 4, sign test p=1.9e-05
-2845.4s	303	  90/10 alpha=0.05: unweighted 0.037/48%/0.458 | estimated 0.007/0%/0.126 | oracle 0.005/0%/0.099 | target-calibrated 0.005/2%/0.060 | only-unweighted-above 48, only-weighted-above 0, sign test p=7.1e-15
-2845.4s	304	  90/10 alpha=0.1: unweighted 0.106/56%/0.924 | estimated 0.061/11%/0.692 | oracle 0.043/4%/0.527 | target-calibrated 0.065/6%/0.764 | only-unweighted-above 45, only-weighted-above 0, sign test p=5.7e-14
-2891.0s	305	calibration size -> Thm1 risk/share/viol at 0.05 ; Thm2 fdp/share/viol at 0.10
-2891.0s	306	  n=50: 0.014/0.199/15% ; 0.004/0.045/0%
-2891.0s	307	  n=100: 0.025/0.353/35% ; 0.008/0.091/0%
-2891.0s	308	  n=150: 0.031/0.458/35% ; 0.019/0.216/0%
-2891.0s	309	  n=200: 0.034/0.516/35% ; 0.031/0.348/0%
-2917.6s	310	review load: weighted nodes withheld per document / share of documents with any withheld node / nodes per document
-2917.6s	311	  alpha=0.03: 12.7 / 100% / 12.7
-2917.6s	312	  alpha=0.04: 12.1 / 99% / 12.7
-2917.6s	313	  alpha=0.05: 7.6 / 86% / 12.7
-2917.6s	314	  alpha=0.1: 2.0 / 49% / 12.7
-2945.8s	315	frequency weight 0: risk / released share hierarchical / flat+pruning
-2945.8s	316	  alpha=0.03: 0.001 / 0.017 / 0.002
-2945.8s	317	  alpha=0.04: 0.003 / 0.053 / 0.011
-2945.8s	318	  alpha=0.05: 0.018 / 0.260 / 0.121
-2945.8s	319	  alpha=0.1: 0.072 / 0.856 / 0.854
-2947.7s	320	
-2947.7s	321	######## granite-3.3-8b-instruct|clean (410 documents)  [1009s]
-3095.7s	322	ablation: released share (hierarchical) at alpha (0.03, 0.04, 0.05, 0.1)
-3095.7s	323	  all five               0.028  0.244  0.627  0.958
-3095.7s	324	  no self-consistency    0.005  0.011  0.011  0.605
-3095.7s	325	  no terminology         0.028  0.244  0.627  0.958
-3095.7s	326	  no grounding           0.038  0.218  0.593  0.957
-3095.7s	327	  no log-probs           0.018  0.099  0.427  0.947
-3095.7s	328	  log-probs only         0.004  0.009  0.014  0.549
-3095.7s	329	  self-consistency only  0.009  0.054  0.303  0.944
-3095.7s	330	comparators: risk / released share at alpha (0.03, 0.04, 0.05, 0.1)
-3095.7s	331	  path-min        0.001/0.028  0.013/0.244  0.034/0.627  0.091/0.958
-3095.7s	332	  entry-level     0.007/0.102  0.023/0.306  0.039/0.517  0.093/0.863
-3095.7s	333	  document-level  0.015/0.209  0.030/0.398  0.035/0.452  0.097/0.859
-3095.7s	334	  path-product    0.013/0.505  0.021/0.587  0.039/0.763  0.093/0.961
-3096.0s	335	omitted reference weight: {'all': np.float64(0.055), 'A': np.float64(0.039), 'C': np.float64(0.101)}
-3096.0s	336	
-3096.0s	337	saved revision2_results_v6.json  [1158s]
-3100.2s	338	/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
-3100.2s	339	  cells[i][c] = re.sub('\\\\\|', '|', cell)
-3100.4s	340	/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
-3100.4s	341	  text = re.sub(r'_', '\_', text) # Escape underscores in display text
-3101.3s	342	[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
-3101.4s	343	[NbConvertApp] Writing 89233 bytes to __notebook__.ipynb
-3104.6s	344	[NbConvertApp] Converting notebook __notebook__.ipynb to html
-3105.6s	345	[NbConvertApp] Writing 609120 bytes to __results__.html
+
+######## CELL setup [0s]
+threshold grid: 1002 points
+
+######## CELL no-terminology [1s]
+LEAK-FREE RUN: terminology signal disabled (column 1 set to 1.0 for every node)
+
+######## CELL params [1s]
+
+######## CELL cohort [1s]
+612 documents (frozen), styles: {'C': 270, 'A': 342}
+
+######## CELL main [1s]
+extractors found: ['Qwen2.5-7B-Instruct', 'granite-3.3-8b-instruct']
+common documents with valid XML for every extractor: 609/612
+  Qwen2.5-7B-Instruct: invalid XML outputs 3
+  granite-3.3-8b-instruct: invalid XML outputs 0
+
+===== Qwen2.5-7B-Instruct: 609 documents, node error {'all': 0.11137412711563499, 'A': 0.018024691358024692, 'C': 0.19731757217549442}
+alpha  flat_pow hier_pow  gain [95% CI]          hier_no_lp  flat: docs with orphans
+0.01   0.000    0.000   +0.000 [+0.000, +0.000]   0.000       
+0.02   0.000    0.000   +0.000 [+0.000, +0.000]   0.000       0.0%
+0.03   0.014    0.111   +0.097 [+0.000, +0.672]   0.000       73.3%
+0.04   0.167    0.433   +0.266 [-0.168, +0.757]   0.018       50.3%
+0.05   0.669    0.794   +0.125 [-0.121, +0.794]   0.112       25.7%
+0.06   0.910    0.921   +0.011 [-0.030, +0.024]   0.649       
+0.07   0.971    0.973   +0.002 [-0.013, +0.026]   0.885       
+0.08   0.994    0.995   +0.000 [-0.005, +0.009]   0.989       
+0.09   0.999    0.999   -0.000 [-0.001, +0.000]   0.999       
+0.10   1.000    1.000   -0.000 [+0.000, +0.000]   1.000       0.0%
+shift alpha=0.05: risk unweighted 0.069 (violations 79%) | weighted 0.009 (violations 6%)
+shift alpha=0.1: risk unweighted 0.094 (violations 39%) | weighted 0.071 (violations 17%)
+
+===== granite-3.3-8b-instruct: 609 documents, node error {'all': 0.15912897822445563, 'A': 0.09704112337011032, 'C': 0.22475483699973495}
+alpha  flat_pow hier_pow  gain [95% CI]          hier_no_lp  flat: docs with orphans
+0.01   0.002    0.003   +0.001 [-0.002, +0.007]   0.000       
+0.02   0.003    0.013   +0.010 [-0.002, +0.158]   0.000       5.0%
+0.03   0.013    0.060   +0.047 [-0.095, +0.563]   0.000       69.2%
+0.04   0.121    0.295   +0.174 [-0.110, +0.679]   0.000       57.6%
+0.05   0.430    0.663   +0.234 [-0.073, +0.711]   0.034       28.9%
+0.06   0.775    0.807   +0.031 [-0.008, +0.338]   0.335       
+0.07   0.840    0.840   +0.001 [-0.007, +0.024]   0.727       
+0.08   0.850    0.850   +0.000 [-0.010, +0.037]   0.849       
+0.09   0.871    0.877   +0.006 [-0.009, +0.082]   0.850       
+0.10   0.911    0.914   +0.004 [-0.010, +0.071]   0.870       2.6%
+shift alpha=0.05: risk unweighted 0.045 (violations 48%) | weighted 0.015 (violations 5%)
+shift alpha=0.1: risk unweighted 0.100 (violations 48%) | weighted 0.078 (violations 21%)
+
+saved final_results_v6.json and final_flat_vs_hier_<model>.png
+
+######## CELL paired [362s]
+
+#################### Qwen2.5-7B-Instruct
+Paired comparison, hierarchical minus flat released share (same splits):
+-- all released content
+alpha  mean    median  P(hier>=flat)  P(hier>flat)  Wilcoxon p
+0.02  +0.000  +0.000   1.00           0.00          nan
+0.03  +0.097  +0.000   0.98           0.18          9.5e-06
+0.04  +0.266  +0.006   0.90           0.52          2.4e-09
+0.05  +0.125  -0.002   0.46           0.42          0.23
+0.06  +0.011  -0.003   0.31           0.28          0.00058
+-- USABLE released content (flat orphans excluded)
+alpha  mean    median  P(hier>=flat)  P(hier>flat)  Wilcoxon p
+0.02  +0.000  +0.000   1.00           0.00          nan
+0.03  +0.099  +0.000   1.00           0.18          7.6e-06
+0.04  +0.289  +0.063   1.00           0.55          1.1e-10
+0.05  +0.166  +0.022   1.00           0.70          3.6e-13
+0.06  +0.023  +0.001   1.00           0.56          7.5e-11
+
+Theorem 2 (Learn-then-Test, delta = 0.1):
+  alpha=0.05: mean released FDR 0.000, splits above alpha 0%, released share 0.000
+  alpha=0.1: mean released FDR 0.042, splits above alpha 0%, released share 0.513
+Corollary 1 (section-wise levels, hierarchical):
+  allergies: alpha=0.02, risk 0.0131, released share 0.646
+  medications: alpha=0.05, risk 0.0493, released share 0.880
+Sensitivity to severity weights (hierarchical / flat released share; realised risk):
+  uniform     0.02: 0.00/0.00 (risk 0.000)  0.03: 0.11/0.01 (risk 0.006)  0.04: 0.56/0.33 (risk 0.030)  0.05: 0.81/0.78 (risk 0.048)  0.06: 0.89/0.89 (risk 0.058)
+  allergy_x2  0.02: 0.00/0.00 (risk 0.000)  0.03: 0.08/0.00 (risk 0.005)  0.04: 0.37/0.10 (risk 0.021)  0.05: 0.77/0.66 (risk 0.046)  0.06: 0.91/0.88 (risk 0.059)
+
+#################### granite-3.3-8b-instruct
+Paired comparison, hierarchical minus flat released share (same splits):
+-- all released content
+alpha  mean    median  P(hier>=flat)  P(hier>flat)  Wilcoxon p
+0.02  +0.010  +0.000   0.93           0.07          0.15
+0.03  +0.047  +0.000   0.88           0.11          0.07
+0.04  +0.174  +0.000   0.85           0.43          2.9e-07
+0.05  +0.234  +0.074   0.82           0.77          1.3e-12
+0.06  +0.031  +0.000   0.51           0.42          0.014
+-- USABLE released content (flat orphans excluded)
+alpha  mean    median  P(hier>=flat)  P(hier>flat)  Wilcoxon p
+0.02  +0.011  +0.000   1.00           0.07          nan
+0.03  +0.053  +0.000   1.00           0.11          0.00098
+0.04  +0.192  +0.000   1.00           0.43          2.3e-13
+0.05  +0.265  +0.129   1.00           0.83          2.5e-15
+0.06  +0.048  +0.007   1.00           0.63          5.2e-12
+
+Theorem 2 (Learn-then-Test, delta = 0.1):
+  alpha=0.05: mean released FDR 0.000, splits above alpha 0%, released share 0.003
+  alpha=0.1: mean released FDR 0.034, splits above alpha 0%, released share 0.366
+Corollary 1 (section-wise levels, hierarchical):
+  allergies: alpha=0.02, risk 0.0143, released share 0.722
+  medications: alpha=0.05, risk 0.0437, released share 0.667
+Sensitivity to severity weights (hierarchical / flat released share; realised risk):
+  uniform     0.02: 0.00/0.00 (risk 0.000)  0.03: 0.07/0.00 (risk 0.004)  0.04: 0.52/0.27 (risk 0.029)  0.05: 0.76/0.71 (risk 0.046)  0.06: 0.83/0.83 (risk 0.055)
+  allergy_x2  0.02: 0.00/0.00 (risk 0.000)  0.03: 0.02/0.00 (risk 0.001)  0.04: 0.26/0.05 (risk 0.017)  0.05: 0.65/0.38 (risk 0.041)  0.06: 0.80/0.76 (risk 0.054)
+
+saved final_results_v6.json (with paired statistics and sensitivity)
+
+######## CELL clean [579s]
+Strict note check (frequencies, trap status, allergic reactions, repetition)
+  style A: clean 327/341
+  style C: clean 83/268
+  notes failing, by problem type: {'repetition': 109, 'trap': 65, 'frequency': 77, 'reaction': 19}
+  clean subset: 410 documents
+
+==================== Qwen2.5-7B-Instruct on the CLEAN subset (410 documents)
+node error by style: {'A': 0.018, 'C': 0.084}
+alpha  flat_risk hier_risk  flat_pow hier_pow
+0.01   0.000     0.000      0.000    0.004
+0.02   0.006     0.009      0.235    0.380
+0.03   0.022     0.023      0.859    0.907
+0.04   0.028     0.028      0.994    0.994
+0.05   0.029     0.029      1.000    1.000
+0.06   0.029     0.029      1.000    1.000
+0.07   0.029     0.029      1.000    1.000
+0.08   0.029     0.029      1.000    1.000
+0.09   0.029     0.029      1.000    1.000
+0.10   0.029     0.029      1.000    1.000
+max (realised risk - alpha), hierarchical: -0.0070  (<= 0 means risk controlled at every level)
+shift alpha=0.05: risk unweighted 0.029 (violations 5%) | weighted 0.025 (violations 3%)
+shift alpha=0.1: risk unweighted 0.029 (violations 0%) | weighted 0.029 (violations 0%)
+paired, USABLE content: alpha  mean gain  P(hier>=flat)  Wilcoxon p
+                         0.02  +0.153    1.00           3.7e-09
+                         0.03  +0.058    1.00           9.1e-13
+                         0.04  +0.001    1.00           nan
+                         0.05  +0.000    1.00           nan
+                         0.06  +0.000    1.00           nan
+
+==================== granite-3.3-8b-instruct on the CLEAN subset (410 documents)
+node error by style: {'A': 0.095, 'C': 0.139}
+alpha  flat_risk hier_risk  flat_pow hier_pow
+0.01   0.001     0.000      0.018    0.018
+0.02   0.001     0.001      0.028    0.031
+0.03   0.002     0.004      0.047    0.085
+0.04   0.010     0.019      0.159    0.386
+0.05   0.033     0.037      0.611    0.743
+0.06   0.045     0.045      0.850    0.871
+0.07   0.049     0.049      0.890    0.890
+0.08   0.057     0.058      0.902    0.904
+0.09   0.072     0.074      0.929    0.933
+0.10   0.089     0.090      0.958    0.960
+max (realised risk - alpha), hierarchical: -0.0095  (<= 0 means risk controlled at every level)
+shift alpha=0.05: risk unweighted 0.031 (violations 20%) | weighted 0.023 (violations 15%)
+shift alpha=0.1: risk unweighted 0.084 (violations 37%) | weighted 0.078 (violations 29%)
+paired, USABLE content: alpha  mean gain  P(hier>=flat)  Wilcoxon p
+                         0.02  +0.006    1.00           nan
+                         0.03  +0.042    1.00           nan
+                         0.04  +0.236    1.00           7.3e-12
+                         0.05  +0.147    1.00           4.5e-13
+                         0.06  +0.025    1.00           0.00049
+
+saved clean_subset_results_v6.json
+
+######## CELL revision [766s]
+
+######## Qwen2.5-7B-Instruct | all (609 documents)  [3938s]
+alpha | risk hier/flat/prune | share hier/flat/prune/hierGBM | docs whole+correct hier/prune | hier share A/C
+0.02 | 0.001/0.000/0.000 | 0.013/0.002/0.000/0.324 | 0.000/0.000 | 0.012/0.015
+0.03 | 0.003/0.001/0.001 | 0.064/0.026/0.012/0.502 | 0.008/0.000 | 0.061/0.067
+0.04 | 0.022/0.010/0.008 | 0.407/0.180/0.147/0.661 | 0.107/0.035 | 0.410/0.405
+0.05 | 0.043/0.036/0.033 | 0.753/0.619/0.575/0.800 | 0.297/0.220 | 0.768/0.738
+0.06 | 0.056/0.055/0.054 | 0.909/0.884/0.870/0.901 | 0.470/0.445 | 0.922/0.895
+paired hier - (flat+pruning): alpha  mean gain  P(>=)  P(>)
+   0.02  +0.013  1.00  0.06
+   0.03  +0.052  1.00  0.10
+   0.04  +0.260  1.00  0.48
+   0.05  +0.178  1.00  0.70
+   0.06  +0.039  1.00  0.62
+shift variants (hierarchical): config | n_cal n_eff | a=0.05 risk u/w, viol u/w | a=0.10 risk u/w, viol u/w
+  80/20 clip[0.05,20]    | 122 67 | 0.072/0.009, 85%/3% | 0.094/0.074, 38%/15%
+  90/10 clip[0.05,20]    | 122 44 | 0.088/0.004, 95%/1% | 0.098/0.059, 39%/11%
+  80/20 clip[0.01,100]   | 122 67 | 0.072/0.009, 85%/3% | 0.094/0.074, 38%/15%
+  80/20 clip[0.1,10]     | 122 67 | 0.072/0.009, 85%/3% | 0.094/0.074, 38%/15%
+
+######## Qwen2.5-7B-Instruct | clean (410 documents)  [4039s]
+alpha | risk hier/flat/prune | share hier/flat/prune/hierGBM | docs whole+correct hier/prune | hier share A/C
+0.02 | 0.007/0.004/0.004 | 0.308/0.184/0.170/0.576 | 0.161/0.096 | 0.310/0.301
+0.03 | 0.022/0.021/0.021 | 0.898/0.868/0.858/0.935 | 0.675/0.644 | 0.904/0.880
+0.04 | 0.027/0.027/0.027 | 0.997/0.997/0.996/0.997 | 0.830/0.828 | 0.997/0.995
+0.05 | 0.028/0.028/0.028 | 1.000/1.000/1.000/1.000 | 0.842/0.842 | 1.000/1.000
+0.06 | 0.028/0.028/0.028 | 1.000/1.000/1.000/1.000 | 0.842/0.842 | 1.000/1.000
+paired hier - (flat+pruning): alpha  mean gain  P(>=)  P(>)
+   0.02  +0.138  1.00  0.28
+   0.03  +0.039  1.00  0.30
+   0.04  +0.001  1.00  0.09
+   0.05  +0.000  1.00  0.00
+   0.06  +0.000  1.00  0.00
+
+######## granite-3.3-8b-instruct | all (609 documents)  [4238s]
+alpha | risk hier/flat/prune | share hier/flat/prune/hierGBM | docs whole+correct hier/prune | hier share A/C
+0.02 | 0.000/0.000/0.000 | 0.009/0.004/0.002/0.278 | 0.000/0.000 | 0.009/0.008
+0.03 | 0.002/0.001/0.000 | 0.036/0.007/0.004/0.414 | 0.002/0.000 | 0.038/0.033
+0.04 | 0.014/0.004/0.003 | 0.232/0.059/0.048/0.526 | 0.035/0.006 | 0.254/0.208
+0.05 | 0.038/0.026/0.022 | 0.596/0.377/0.343/0.623 | 0.135/0.066 | 0.646/0.542
+0.06 | 0.054/0.050/0.047 | 0.800/0.722/0.702/0.701 | 0.217/0.182 | 0.857/0.737
+paired hier - (flat+pruning): alpha  mean gain  P(>=)  P(>)
+   0.02  +0.007  1.00  0.04
+   0.03  +0.032  1.00  0.10
+   0.04  +0.184  1.00  0.39
+   0.05  +0.254  1.00  0.75
+   0.06  +0.098  1.00  0.69
+shift variants (hierarchical): config | n_cal n_eff | a=0.05 risk u/w, viol u/w | a=0.10 risk u/w, viol u/w
+  80/20 clip[0.05,20]    | 122 67 | 0.037/0.014, 35%/6% | 0.098/0.075, 50%/20%
+  90/10 clip[0.05,20]    | 122 44 | 0.045/0.010, 58%/0% | 0.108/0.066, 60%/13%
+  80/20 clip[0.01,100]   | 122 67 | 0.037/0.014, 35%/6% | 0.098/0.075, 50%/20%
+  80/20 clip[0.1,10]     | 122 67 | 0.037/0.014, 35%/6% | 0.098/0.075, 50%/20%
+
+######## granite-3.3-8b-instruct | clean (410 documents)  [4336s]
+alpha | risk hier/flat/prune | share hier/flat/prune/hierGBM | docs whole+correct hier/prune | hier share A/C
+0.02 | 0.001/0.001/0.001 | 0.024/0.023/0.020/0.394 | 0.000/0.000 | 0.026/0.019
+0.03 | 0.005/0.004/0.003 | 0.092/0.063/0.056/0.564 | 0.018/0.011 | 0.095/0.082
+0.04 | 0.018/0.012/0.010 | 0.352/0.200/0.189/0.670 | 0.103/0.053 | 0.361/0.325
+0.05 | 0.035/0.029/0.028 | 0.682/0.536/0.528/0.754 | 0.232/0.180 | 0.693/0.649
+0.06 | 0.045/0.043/0.043 | 0.855/0.811/0.806/0.814 | 0.319/0.298 | 0.867/0.819
+paired hier - (flat+pruning): alpha  mean gain  P(>=)  P(>)
+   0.02  +0.005  1.00  0.03
+   0.03  +0.036  1.00  0.06
+   0.04  +0.164  1.00  0.29
+   0.05  +0.155  1.00  0.34
+   0.06  +0.049  1.00  0.17
+
+saved revision_results_v6.json and alignment_audit_sample.csv  [4337s]
+
+######## CELL revision2 [5103s]
+
+######## Qwen2.5-7B-Instruct|all (609 documents)  [2s]
+ablation: released share (hierarchical) at alpha (0.03, 0.04, 0.05, 0.1)
+  all five               0.057  0.345  0.752  1.000
+  no self-consistency    0.076  0.247  0.652  1.000
+  no terminology         0.057  0.345  0.752  1.000
+  no grounding           0.094  0.317  0.702  1.000
+  no log-probs           0.000  0.000  0.064  0.999
+  log-probs only         0.029  0.279  0.600  1.000
+  self-consistency only  0.000  0.000  0.000  0.999
+comparators: risk / released share at alpha (0.03, 0.04, 0.05, 0.1)
+  path-min        0.003/0.057  0.018/0.345  0.042/0.752  0.079/1.000
+  entry-level     0.017/0.622  0.028/0.720  0.044/0.852  0.079/1.000
+  document-level  0.025/0.599  0.035/0.678  0.045/0.760  0.079/0.999
+  path-product    0.018/0.441  0.024/0.529  0.041/0.766  0.079/1.000
+omitted reference weight: {'all': np.float64(0.04), 'A': np.float64(0.033), 'C': np.float64(0.048)}
+alignment weight on subtree term -> node error, risk/share at 0.03 0.04 0.05
+  w=0.0: err 0.112 | 0.001/0.028  0.018/0.361  0.039/0.714
+  w=0.5: err 0.111 | 0.003/0.049  0.018/0.364  0.041/0.747
+  w=1.0: err 0.111 | 0.003/0.049  0.018/0.364  0.041/0.747
+shift: method -> mean risk / share of splits above alpha / released share
+  80/20 alpha=0.05: unweighted 0.072/85%/0.911 | estimated 0.009/3%/0.203 | oracle 0.002/0%/0.102 | target-calibrated 0.004/1%/0.061 | only-unweighted-above 82, only-weighted-above 0, sign test p=4.1e-25
+  80/20 alpha=0.1: unweighted 0.094/38%/1.000 | estimated 0.074/15%/0.922 | oracle 0.047/2%/0.712 | target-calibrated 0.073/11%/0.919 | only-unweighted-above 23, only-weighted-above 0, sign test p=2.4e-07
+  90/10 alpha=0.05: unweighted 0.088/95%/0.962 | estimated 0.004/1%/0.124 | oracle 0.002/0%/0.049 | target-calibrated 0.002/0%/0.024 | only-unweighted-above 94, only-weighted-above 0, sign test p=1.0e-28
+  90/10 alpha=0.1: unweighted 0.098/39%/1.000 | estimated 0.059/11%/0.766 | oracle 0.025/2%/0.447 | target-calibrated 0.061/3%/0.793 | only-unweighted-above 28, only-weighted-above 0, sign test p=7.5e-09
+calibration size -> Thm1 risk/share/viol at 0.05 ; Thm2 fdp/share/viol at 0.10
+  n=50: 0.021/0.360/21% ; 0.005/0.056/0%
+  n=100: 0.036/0.606/29% ; 0.014/0.179/0%
+  n=150: 0.042/0.730/35% ; 0.024/0.286/0%
+  n=200: 0.044/0.772/34% ; 0.038/0.467/0%
+review load: weighted nodes withheld per document / share of documents with any withheld node / nodes per document
+  alpha=0.03: 13.3 / 99% / 13.9
+  alpha=0.04: 9.8 / 91% / 13.9
+  alpha=0.05: 4.7 / 69% / 13.9
+  alpha=0.1: 0.0 / 0% / 13.9
+frequency weight 0: risk / released share hierarchical / flat+pruning
+  alpha=0.03: 0.003 / 0.061 / 0.006
+  alpha=0.04: 0.018 / 0.344 / 0.098
+  alpha=0.05: 0.040 / 0.741 / 0.595
+  alpha=0.1: 0.074 / 1.000 / 1.000
+
+######## Qwen2.5-7B-Instruct|clean (410 documents)  [224s]
+ablation: released share (hierarchical) at alpha (0.03, 0.04, 0.05, 0.1)
+  all five               0.893  0.997  1.000  1.000
+  no self-consistency    0.911  0.998  1.000  1.000
+  no terminology         0.893  0.997  1.000  1.000
+  no grounding           0.840  0.996  1.000  1.000
+  no log-probs           0.618  0.993  1.000  1.000
+  log-probs only         0.900  0.997  1.000  1.000
+  self-consistency only  0.409  0.942  1.000  1.000
+comparators: risk / released share at alpha (0.03, 0.04, 0.05, 0.1)
+  path-min        0.022/0.893  0.028/0.997  0.029/1.000  0.029/1.000
+  entry-level     0.024/0.950  0.028/0.997  0.029/1.000  0.029/1.000
+  document-level  0.023/0.909  0.028/0.993  0.029/1.000  0.029/1.000
+  path-product    0.022/0.924  0.028/0.996  0.029/1.000  0.029/1.000
+omitted reference weight: {'all': np.float64(0.026), 'A': np.float64(0.03), 'C': np.float64(0.012)}
+
+######## granite-3.3-8b-instruct|all (609 documents)  [299s]
+ablation: released share (hierarchical) at alpha (0.03, 0.04, 0.05, 0.1)
+  all five               0.036  0.253  0.621  0.908
+  no self-consistency    0.005  0.013  0.024  0.517
+  no terminology         0.036  0.253  0.621  0.908
+  no grounding           0.064  0.241  0.559  0.907
+  no log-probs           0.000  0.000  0.008  0.864
+  log-probs only         0.003  0.011  0.014  0.525
+  self-consistency only  0.000  0.000  0.000  0.863
+comparators: risk / released share at alpha (0.03, 0.04, 0.05, 0.1)
+  path-min        0.002/0.036  0.015/0.253  0.039/0.621  0.086/0.908
+  entry-level     0.021/0.320  0.032/0.444  0.039/0.502  0.086/0.772
+  document-level  0.022/0.297  0.028/0.350  0.033/0.383  0.092/0.714
+  path-product    0.018/0.490  0.024/0.550  0.039/0.689  0.091/0.915
+omitted reference weight: {'all': np.float64(0.082), 'A': np.float64(0.041), 'C': np.float64(0.124)}
+alignment weight on subtree term -> node error, risk/share at 0.03 0.04 0.05
+  w=0.0: err 0.159 | 0.003/0.056  0.016/0.272  0.041/0.654
+  w=0.5: err 0.159 | 0.003/0.062  0.015/0.262  0.041/0.651
+  w=1.0: err 0.159 | 0.003/0.062  0.015/0.262  0.041/0.651
+shift: method -> mean risk / share of splits above alpha / released share
+  80/20 alpha=0.05: unweighted 0.037/35%/0.504 | estimated 0.014/6%/0.216 | oracle 0.009/2%/0.149 | target-calibrated 0.012/8%/0.156 | only-unweighted-above 29, only-weighted-above 0, sign test p=3.7e-09
+  80/20 alpha=0.1: unweighted 0.098/50%/0.912 | estimated 0.075/20%/0.833 | oracle 0.063/11%/0.747 | target-calibrated 0.076/21%/0.847 | only-unweighted-above 31, only-weighted-above 1, sign test p=1.5e-08
+  90/10 alpha=0.05: unweighted 0.045/58%/0.572 | estimated 0.010/0%/0.179 | oracle 0.007/0%/0.130 | target-calibrated 0.009/6%/0.127 | only-unweighted-above 58, only-weighted-above 0, sign test p=6.9e-18
+  90/10 alpha=0.1: unweighted 0.108/60%/0.928 | estimated 0.066/13%/0.730 | oracle 0.049/4%/0.584 | target-calibrated 0.069/6%/0.795 | only-unweighted-above 48, only-weighted-above 1, sign test p=1.8e-13
+calibration size -> Thm1 risk/share/viol at 0.05 ; Thm2 fdp/share/viol at 0.10
+  n=50: 0.018/0.271/16% ; 0.004/0.032/0%
+  n=100: 0.033/0.493/39% ; 0.009/0.102/0%
+  n=150: 0.041/0.630/39% ; 0.022/0.244/0%
+  n=200: 0.044/0.679/42% ; 0.039/0.423/0%
+review load: weighted nodes withheld per document / share of documents with any withheld node / nodes per document
+  alpha=0.03: 12.4 / 100% / 12.7
+  alpha=0.04: 10.0 / 95% / 12.7
+  alpha=0.05: 5.8 / 83% / 12.7
+  alpha=0.1: 1.9 / 46% / 12.7
+frequency weight 0: risk / released share hierarchical / flat+pruning
+  alpha=0.03: 0.002 / 0.030 / 0.003
+  alpha=0.04: 0.012 / 0.194 / 0.038
+  alpha=0.05: 0.030 / 0.441 / 0.235
+  alpha=0.1: 0.078 / 0.867 / 0.865
+
+######## granite-3.3-8b-instruct|clean (410 documents)  [520s]
+ablation: released share (hierarchical) at alpha (0.03, 0.04, 0.05, 0.1)
+  all five               0.131  0.364  0.729  0.961
+  no self-consistency    0.012  0.023  0.030  0.777
+  no terminology         0.131  0.364  0.729  0.961
+  no grounding           0.097  0.376  0.705  0.959
+  no log-probs           0.018  0.099  0.427  0.947
+  log-probs only         0.011  0.016  0.021  0.755
+  self-consistency only  0.009  0.054  0.303  0.944
+comparators: risk / released share at alpha (0.03, 0.04, 0.05, 0.1)
+  path-min        0.007/0.131  0.019/0.364  0.038/0.729  0.093/0.961
+  entry-level     0.013/0.182  0.030/0.417  0.041/0.553  0.093/0.867
+  document-level  0.021/0.281  0.031/0.412  0.035/0.458  0.097/0.865
+  path-product    0.015/0.524  0.025/0.628  0.042/0.808  0.094/0.962
+omitted reference weight: {'all': np.float64(0.055), 'A': np.float64(0.039), 'C': np.float64(0.101)}
+
+saved revision2_results_v6.json  [593s]
+
+
+######## Section 4.7: scripts/revision3_analysis.py and scripts/traps_and_two_sided.py
+grid 1002
+  Qwen2.5-7B-Instruct: 20 splits [35s]
+  Qwen2.5-7B-Instruct: 40 splits [71s]
+  Qwen2.5-7B-Instruct: 60 splits [105s]
+  Qwen2.5-7B-Instruct: 80 splits [137s]
+  Qwen2.5-7B-Instruct: 100 splits [172s]
+Qwen2.5-7B-Instruct done [173s]
+  granite-3.3-8b-instruct: 20 splits [202s]
+  granite-3.3-8b-instruct: 40 splits [230s]
+  granite-3.3-8b-instruct: 60 splits [258s]
+  granite-3.3-8b-instruct: 80 splits [285s]
+  granite-3.3-8b-instruct: 100 splits [312s]
+granite-3.3-8b-instruct done [313s]
+saved <output>/revision3_results_v6.json
+Qwen2.5-7B-Instruct {
+ "traps_in_documents": 804,
+ "traps_extracted_as_current": 93,
+ "traps_extracted_share": 0.11567164179104478,
+ "traps_released_at_alpha": {
+  "0.03": {
+   "released_over_extracted": 0.07272727272727272,
+   "released_over_all_traps": 0.008355714712026261
+  },
+  "0.05": {
+   "released_over_extracted": 0.7331168831168832,
+   "released_over_all_traps": 0.08422858848105043
+  },
+  "0.1": {
+   "released_over_extracted": 1.0,
+   "released_over_all_traps": 0.11489107729036109
+  }
+ },
+ "two_sided": {
+  "0.03|0.2": {
+   "compatible_share": 0.0,
+   "L_mean_when_compatible": null,
+   "U_mean_when_compatible": null,
+   "released_share_when_compatible": null
+  },
+  "0.03|0.3": {
+   "compatible_share": 0.02,
+   "L_mean_when_compatible": 0.03995590625061683,
+   "U_mean_when_compatible": 0.301116334942949,
+   "released_share_when_compatible": 0.7087668553535286
+  },
+  "0.03|0.5": {
+   "compatible_share": 0.05,
+   "L_mean_when_compatible": 0.0327226477069826,
+   "U_mean_when_compatible": 0.3896460509635912,
+   "released_share_when_compatible": 0.6385870184151575
+  },
+  "0.05|0.2": {
+   "compatible_share": 0.53,
+   "L_mean_when_compatible": 0.05163290918837934,
+   "U_mean_when_compatible": 0.13420952589363322,
+   "released_share_when_compatible": 0.8673006633623648
+  },
+  "0.05|0.3": {
+   "compatible_share": 0.82,
+   "L_mean_when_compatible": 0.04716265446525804,
+   "U_mean_when_compatible": 0.16964656332311434,
+   "released_share_when_compatible": 0.8315604301996059
+  },
+  "0.05|0.5": {
+   "compatible_share": 0.85,
+   "L_mean_when_compatible": 0.04653003145294586,
+   "U_mean_when_compatible": 0.17634700168546363,
+   "released_share_when_compatible": 0.8256597850049068
+  },
+  "0.1|0.2": {
+   "compatible_share": 1.0,
+   "L_mean_when_compatible": 0.07868300258503974,
+   "U_mean_when_compatible": 1.3915682528190542e-05,
+   "released_share_when_compatible": 0.9999878526116884
+  },
+  "0.1|0.3": {
+   "compatible_share": 1.0,
+   "L_mean_when_compatible": 0.07868300258503974,
+   "U_mean_when_compatible": 1.3915682528190542e-05,
+   "released_share_when_compatible": 0.9999878526116884
+  },
+  "0.1|0.5": {
+   "compatible_share": 1.0,
+   "L_mean_when_compatible": 0.07868300258503974,
+   "U_mean_when_compatible": 1.3915682528190542e-05,
+   "released_share_when_compatible": 0.9999878526116884
+  }
+ }
+} [16s]
+granite-3.3-8b-instruct {
+ "traps_in_documents": 804,
+ "traps_extracted_as_current": 82,
+ "traps_extracted_share": 0.10199004975124377,
+ "traps_released_at_alpha": {
+  "0.03": {
+   "released_over_extracted": 0.06359011627906977,
+   "released_over_all_traps": 0.006527902118770516
+  },
+  "0.05": {
+   "released_over_extracted": 0.5370639534883721,
+   "released_over_all_traps": 0.055132796180244706
+  },
+  "0.1": {
+   "released_over_extracted": 0.7787063953488372,
+   "released_over_all_traps": 0.07993882423157267
+  }
+ },
+ "two_sided": {
+  "0.03|0.2": {
+   "compatible_share": 0.0,
+   "L_mean_when_compatible": null,
+   "U_mean_when_compatible": null,
+   "released_share_when_compatible": null
+  },
+  "0.03|0.3": {
+   "compatible_share": 0.01,
+   "L_mean_when_compatible": 0.06352701020493945,
+   "U_mean_when_compatible": 0.2622428784800789,
+   "released_share_when_compatible": 0.7321255257198318
+  },
+  "0.03|0.5": {
+   "compatible_share": 0.02,
+   "L_mean_when_compatible": 0.04700771695551089,
+   "U_mean_when_compatible": 0.385046385617323,
+   "released_share_when_compatible": 0.6087380198011646
+  },
+  "0.05|0.2": {
+   "compatible_share": 0.17,
+   "L_mean_when_compatible": 0.0626962462739613,
+   "U_mean_when_compatible": 0.1850163279286641,
+   "released_share_when_compatible": 0.8181944373478597
+  },
+  "0.05|0.3": {
+   "compatible_share": 0.58,
+   "L_mean_when_compatible": 0.05354387547270844,
+   "U_mean_when_compatible": 0.21572990853222104,
+   "released_share_when_compatible": 0.7809820140970778
+  },
+  "0.05|0.5": {
+   "compatible_share": 0.81,
+   "L_mean_when_compatible": 0.04809750763185448,
+   "U_mean_when_compatible": 0.25227625613096677,
+   "released_share_when_compatible": 0.7407894239869885
+  },
+  "0.1|0.2": {
+   "compatible_share": 1.0,
+   "L_mean_when_compatible": 0.090049944173465,
+   "U_mean_when_compatible": 0.08380635748841132,
+   "released_share_when_compatible": 0.9140988151708576
+  },
+  "0.1|0.3": {
+   "compatible_share": 1.0,
+   "L_mean_when_compatible": 0.090049944173465,
+   "U_mean_when_compatible": 0.08380635748841132,
+   "released_share_when_compatible": 0.9140988151708576
+  },
+  "0.1|0.5": {
+   "compatible_share": 1.0,
+   "L_mean_when_compatible": 0.090049944173465,
+   "U_mean_when_compatible": 0.08380635748841132,
+   "released_share_when_compatible": 0.9140988151708576
+  }
+ }
+} [30s]
+ALL DONE
