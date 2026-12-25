@@ -84,3 +84,7 @@ Code: MIT (`LICENSE`). Data and results: CC BY 4.0 (`LICENSE-DATA`).
 ## Citation
 
 See `CITATION.cff`. Please cite the archived version by its Zenodo DOI.
+
+### Independent benchmark: data and results (v1.4.1)
+
+`data/independent/` holds the independent cohort, notes, note check and both extractions (outputs of notebooks 4 and 5). `results/independent/independent_results.json` is the primary, locked analysis (`python scripts/evaluate_independent.py`); `results/independent/exploratory_no_extra_mentions.json` is the exploratory analysis of the 568 notes that name no listed drug or allergen absent from the record, run with the same frozen code through a wrapper that only filters documents (see Appendix E.7). The protocol and hashes were written before the notes were generated and deposited publicly in v1.4.0, after generation; `sha256sum` on the listed files reproduces the hashes in `PROTOCOL_INDEPENDENT.md`.
